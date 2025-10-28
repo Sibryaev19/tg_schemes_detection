@@ -1,0 +1,74 @@
+check_date = 2025-10-28 16:31:26.914676
+post_date = 2025-10-28 16:22:33
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27284
+post_text = Удобно видимо 🌟
+user_requested = 0
+
+check_date = 2025-10-28 16:31:27.924660
+post_date = 2025-10-28 16:13:12
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27283
+post_text = None
+user_requested = 0
+
+check_date = 2025-10-28 16:31:28.928934
+post_date = 2025-10-28 16:13:12
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27282
+post_text = None
+user_requested = 0
+
+check_date = 2025-10-28 16:31:29.941752
+post_date = 2025-10-28 16:13:12
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27281
+post_text = None
+user_requested = 0
+
+check_date = 2025-10-28 16:31:30.947044
+post_date = 2025-10-28 16:13:12
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27280
+post_text = В Японии настоящая эпидемия медведей-людоедов
+
+С начала года зафиксировано более 170 инцидентов, в которых погибло не менее 10 человек и пострадало свыше 100. Особенно тяжёлая ситуация сложилась в префектуре Акита, где власти обратились за помощью к армии для отстрела животных, а жителям рекомендовано носить шумовые устройства и усиливать защиту жилищ. Эпидемия атак, совершаемых преимущественно азиатскими чёрными медведями, привела к отмене занятий в университетах и даже переносу премьеры фильма ужасов «Бурый медведь!!» о медведе-людоеде. Специалисты связывают агрессивное поведение животных с неурожаем желудей и орехов, вынуждающим медведей искать пищу вблизи человеческого жилья перед спячкой.
+user_requested = 0
+
+check_date = 2025-10-28 16:31:31.954807
+post_date = 2025-10-28 15:34:57
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27279
+post_text = Актер Роман Попов умер после рецидива рака мозга
+user_requested = 0
+
+check_date = 2025-10-28 16:31:32.961052
+post_date = 2025-10-28 15:07:48
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27278
+post_text = Мама, пикчер в телевизоре 🌟
+user_requested = 0
+
+check_date = 2025-10-28 16:31:33.975806
+post_date = 2025-10-28 14:58:00
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27277
+post_text = Неловкий момент с Карлом III потряс Британию. Короля просили, знал ли он о связи принца Эндрю с сексуальным преступником Эпштейном.
+user_requested = 0
+
+check_date = 2025-10-28 16:31:34.991873
+post_date = 2025-10-28 14:22:30
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27276
+post_text = Обезьяна: Нифига себе!
+
+Крокодил: Опять ты?
+user_requested = 0
+
+check_date = 2025-10-28 16:31:36.005734
+post_date = 2025-10-28 13:35:40
+channel_link = https://t.me/https://t.me/cb_ai
+post_link = https://t.me/c/1364471164/27275
+post_text = Трамп станцевал перед американскими военными в Японии. Им до сих пор не выплатили зарплату после начала шатдауна.
+user_requested = 0
+
