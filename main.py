@@ -1,20 +1,25 @@
 import asyncio
-from actual.local_db.db_immitation import DB
-from core.parser import parse_channel
-from actual.core.client import create_telegram_client
+import logging
+from local_db.db_immitation import DB
+from logger_config import setup_logging
+from config import LOG_FILE_PATH, LOG_LEVEL
+from parser import TgParser
 
 
 async def main():
-    channels = await DB.get_channels()
-    client = create_telegram_client()
-    async with client:
-        me = await client.get_me()
-        print(f"Аккаунт: {me.first_name}")
+    setup_logging(LOG_FILE_PATH, LOG_LEVEL)
+    logger = logging.getLogger("tg_app.main")
 
-        for channel in channels[4:]:
-            print(channel)
-            await parse_channel(client, channel_name=channel, limit=10)
-        # await parse_channel(client, channel_name=channels[0])
+    channels = await DB.get_channels()
+    logger.info(f"Найдено каналов для парсинга: {len(channels)}")
+
+    parser = TgParser()
+
+    for channel in channels[1:2]:
+        logger.info(f"Старт парсинга канала: {channel}")
+        posts = await parser.parse_channel(channel, limit=30)
+        logger.info(f"Получено постов: {len(posts)} | канал: {channel}")
+        DB.write_posts(posts)
 
 
 if __name__ == "__main__":

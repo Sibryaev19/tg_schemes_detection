@@ -1,0 +1,10 @@
+2025-10-29 14:12:00 | INFO | tg_app.main | Найдено каналов для парсинга: 7
+2025-10-29 14:12:00 | INFO | tg_app.main | Старт парсинга канала: fa_electronics
+2025-10-29 14:12:02 | INFO | httpx | HTTP Request: GET https://t.me/s/fa_electronics "HTTP/1.1 200 OK"
+2025-10-29 14:12:04 | INFO | tg_app.parser | Посты канала fa_electronics спаршены!
+2025-10-29 14:12:04 | INFO | tg_app.main | Получено постов: 10 | канал: fa_electronics
+2025-10-29 14:12:29 | INFO | tg_app.main | Найдено каналов для парсинга: 7
+2025-10-29 14:12:29 | INFO | tg_app.main | Старт парсинга канала: fa_electronics
+2025-10-29 14:12:30 | INFO | httpx | HTTP Request: GET https://t.me/s/fa_electronics "HTTP/1.1 200 OK"
+2025-10-29 14:12:35 | INFO | tg_app.parser | Посты канала fa_electronics спаршены!
+2025-10-29 14:12:35 | INFO | tg_app.main | Получено постов: 30 | канал: fa_electronics

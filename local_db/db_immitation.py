@@ -19,5 +19,9 @@ class DBImitation:
                 file.write(f"{key} = {post_data[key]}\n")
             file.write('\n')
 
+    async def write_posts(self, post_arr):
+        for post in post_arr:
+            await self.write_post(post)
+
 
 DB = DBImitation()
