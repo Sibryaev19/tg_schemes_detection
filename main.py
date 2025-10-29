@@ -4,6 +4,7 @@ from local_db.db_immitation import DB
 from logger_config import setup_logging
 from config import LOG_FILE_PATH, LOG_LEVEL
 from parser import TgParser
+from task_manager import TaskManager
 
 
 async def main():
@@ -14,12 +15,12 @@ async def main():
     logger.info(f"Найдено каналов для парсинга: {len(channels)}")
 
     parser = TgParser()
-
-    for channel in channels[1:2]:
-        logger.info(f"Старт парсинга канала: {channel}")
-        posts = await parser.parse_channel(channel, limit=30)
-        logger.info(f"Получено постов: {len(posts)} | канал: {channel}")
-        DB.write_posts(posts)
+    task_manager = TaskManager(
+        DB,
+        parser,
+        max_posts_from_channel=10
+    )
+    await task_manager.start()
 
 
 if __name__ == "__main__":

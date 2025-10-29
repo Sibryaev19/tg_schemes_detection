@@ -1,10 +1,701 @@
-2025-10-29 14:12:00 | INFO | tg_app.main | Найдено каналов для парсинга: 7
-2025-10-29 14:12:00 | INFO | tg_app.main | Старт парсинга канала: fa_electronics
-2025-10-29 14:12:02 | INFO | httpx | HTTP Request: GET https://t.me/s/fa_electronics "HTTP/1.1 200 OK"
-2025-10-29 14:12:04 | INFO | tg_app.parser | Посты канала fa_electronics спаршены!
-2025-10-29 14:12:04 | INFO | tg_app.main | Получено постов: 10 | канал: fa_electronics
-2025-10-29 14:12:29 | INFO | tg_app.main | Найдено каналов для парсинга: 7
-2025-10-29 14:12:29 | INFO | tg_app.main | Старт парсинга канала: fa_electronics
-2025-10-29 14:12:30 | INFO | httpx | HTTP Request: GET https://t.me/s/fa_electronics "HTTP/1.1 200 OK"
-2025-10-29 14:12:35 | INFO | tg_app.parser | Посты канала fa_electronics спаршены!
-2025-10-29 14:12:35 | INFO | tg_app.main | Получено постов: 30 | канал: fa_electronics
+2025-10-29 16:51:26 | INFO | tg_app.main | Найдено каналов для парсинга: 4
+2025-10-29 16:51:26 | INFO | tg_app.parser | Найдено каналов для парсинга: 4
+2025-10-29 16:51:26 | INFO | tg_app.parser | Старт парсинга канала: divgen
+2025-10-29 16:51:28 | INFO | httpx | HTTP Request: GET https://t.me/s/divgen "HTTP/1.1 200 OK"
+2025-10-29 16:51:29 | INFO | tg_app.parser | Посты канала divgen спаршены!
+2025-10-29 16:51:29 | INFO | tg_app.parser | Получено постов: 10 | канал: divgen
+2025-10-29 16:51:29 | INFO | tg_app.parser | Старт парсинга канала: fa_electronics
+2025-10-29 16:51:29 | INFO | httpx | HTTP Request: GET https://t.me/s/fa_electronics "HTTP/1.1 200 OK"
+2025-10-29 16:51:31 | INFO | tg_app.parser | Посты канала fa_electronics спаршены!
+2025-10-29 16:51:31 | INFO | tg_app.parser | Получено постов: 10 | канал: fa_electronics
+2025-10-29 16:51:31 | INFO | tg_app.parser | Старт парсинга канала: cb_ai
+2025-10-29 16:51:32 | INFO | httpx | HTTP Request: GET https://t.me/s/cb_ai "HTTP/1.1 200 OK"
+2025-10-29 16:51:33 | INFO | tg_app.parser | Посты канала cb_ai спаршены!
+2025-10-29 16:51:33 | INFO | tg_app.parser | Получено постов: 10 | канал: cb_ai
+2025-10-29 16:51:33 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShemi
+2025-10-29 16:51:33 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShemi "HTTP/1.1 200 OK"
+2025-10-29 16:51:34 | INFO | tg_app.parser | Посты канала moshennicheskieShemi спаршены!
+2025-10-29 16:51:34 | INFO | tg_app.parser | Получено постов: 10 | канал: moshennicheskieShemi
+2025-10-29 16:51:34 | INFO | tg_app.parser | Найден новый канал: uac_ru
+2025-10-29 16:51:34 | INFO | tg_app.parser | Старт парсинга канала: uac_ru
+2025-10-29 16:51:34 | INFO | httpx | HTTP Request: GET https://t.me/s/uac_ru "HTTP/1.1 200 OK"
+2025-10-29 16:51:35 | INFO | tg_app.parser | Посты канала uac_ru спаршены!
+2025-10-29 16:51:35 | INFO | tg_app.parser | Получено постов: 10 | канал: uac_ru
+2025-10-29 16:51:35 | INFO | tg_app.parser | Найден новый канал: uecrus_officia
+2025-10-29 16:51:35 | INFO | tg_app.parser | Найден новый канал: uecrus_official
+2025-10-29 16:51:35 | INFO | tg_app.parser | Старт парсинга канала: uecrus_officia
+2025-10-29 16:51:35 | INFO | httpx | HTTP Request: GET https://t.me/s/uecrus_officia "HTTP/1.1 302 Found"
+2025-10-29 16:51:35 | INFO | httpx | HTTP Request: GET https://t.me/uecrus_officia "HTTP/1.1 200 OK"
+2025-10-29 16:51:36 | WARNING | tg_app.parser | В канале uecrus_officia найдено только 0 постов, вместо 10!
+2025-10-29 16:51:36 | INFO | tg_app.parser | Посты канала uecrus_officia спаршены!
+2025-10-29 16:51:36 | INFO | tg_app.parser | Получено постов: 0 | канал: uecrus_officia
+2025-10-29 16:51:36 | INFO | tg_app.parser | Старт парсинга канала: uecrus_official
+2025-10-29 16:51:36 | INFO | httpx | HTTP Request: GET https://t.me/s/uecrus_official "HTTP/1.1 200 OK"
+2025-10-29 16:51:37 | INFO | tg_app.parser | Посты канала uecrus_official спаршены!
+2025-10-29 16:51:37 | INFO | tg_app.parser | Получено постов: 10 | канал: uecrus_official
+2025-10-29 16:51:37 | INFO | tg_app.parser | Найден новый канал: rostecru
+2025-10-29 16:51:37 | INFO | tg_app.parser | Найден новый канал: evgeny_krivtsov
+2025-10-29 16:51:37 | INFO | tg_app.parser | Старт парсинга канала: rostecru
+2025-10-29 16:51:38 | INFO | httpx | HTTP Request: GET https://t.me/s/rostecru "HTTP/1.1 200 OK"
+2025-10-29 16:51:38 | INFO | tg_app.parser | Посты канала rostecru спаршены!
+2025-10-29 16:51:38 | INFO | tg_app.parser | Получено постов: 10 | канал: rostecru
+2025-10-29 16:51:38 | INFO | tg_app.parser | Старт парсинга канала: evgeny_krivtsov
+2025-10-29 16:51:39 | INFO | httpx | HTTP Request: GET https://t.me/s/evgeny_krivtsov "HTTP/1.1 200 OK"
+2025-10-29 16:51:40 | INFO | tg_app.parser | Посты канала evgeny_krivtsov спаршены!
+2025-10-29 16:51:40 | INFO | tg_app.parser | Получено постов: 10 | канал: evgeny_krivtsov
+2025-10-29 16:51:40 | INFO | tg_app.parser | Найден новый канал: rhc_aero
+2025-10-29 16:51:40 | INFO | tg_app.parser | Найден новый канал: ruselectronics_official
+2025-10-29 16:51:40 | INFO | tg_app.parser | Найден новый канал: ambercombine
+2025-10-29 16:51:40 | INFO | tg_app.parser | Найден новый канал: ntechlab_news
+2025-10-29 16:51:40 | INFO | tg_app.parser | Найден новый канал: shvabe_news
+2025-10-29 16:51:40 | INFO | tg_app.parser | Найден новый канал: ESD_DRUZHININAES
+2025-10-29 16:51:40 | INFO | tg_app.parser | Старт парсинга канала: rhc_aero
+2025-10-29 16:51:40 | INFO | httpx | HTTP Request: GET https://t.me/s/rhc_aero "HTTP/1.1 200 OK"
+2025-10-29 16:51:42 | INFO | tg_app.parser | Посты канала rhc_aero спаршены!
+2025-10-29 16:51:42 | INFO | tg_app.parser | Получено постов: 10 | канал: rhc_aero
+2025-10-29 16:51:42 | INFO | tg_app.parser | Старт парсинга канала: ruselectronics_official
+2025-10-29 16:51:43 | INFO | httpx | HTTP Request: GET https://t.me/s/ruselectronics_official "HTTP/1.1 200 OK"
+2025-10-29 16:51:44 | INFO | tg_app.parser | Посты канала ruselectronics_official спаршены!
+2025-10-29 16:51:44 | INFO | tg_app.parser | Получено постов: 10 | канал: ruselectronics_official
+2025-10-29 16:51:44 | INFO | tg_app.parser | Старт парсинга канала: ambercombine
+2025-10-29 16:51:44 | INFO | httpx | HTTP Request: GET https://t.me/s/ambercombine "HTTP/1.1 200 OK"
+2025-10-29 16:51:45 | INFO | tg_app.parser | Посты канала ambercombine спаршены!
+2025-10-29 16:51:45 | INFO | tg_app.parser | Получено постов: 10 | канал: ambercombine
+2025-10-29 16:51:45 | INFO | tg_app.parser | Старт парсинга канала: ntechlab_news
+2025-10-29 16:51:46 | INFO | httpx | HTTP Request: GET https://t.me/s/ntechlab_news "HTTP/1.1 200 OK"
+2025-10-29 16:51:47 | INFO | tg_app.parser | Посты канала ntechlab_news спаршены!
+2025-10-29 16:51:47 | INFO | tg_app.parser | Получено постов: 10 | канал: ntechlab_news
+2025-10-29 16:51:47 | INFO | tg_app.parser | Старт парсинга канала: shvabe_news
+2025-10-29 16:51:48 | INFO | httpx | HTTP Request: GET https://t.me/s/shvabe_news "HTTP/1.1 200 OK"
+2025-10-29 16:51:50 | INFO | tg_app.parser | Посты канала shvabe_news спаршены!
+2025-10-29 16:51:50 | INFO | tg_app.parser | Получено постов: 10 | канал: shvabe_news
+2025-10-29 16:51:50 | INFO | tg_app.parser | Старт парсинга канала: ESD_DRUZHININAES
+2025-10-29 16:51:50 | INFO | httpx | HTTP Request: GET https://t.me/s/ESD_DRUZHININAES "HTTP/1.1 200 OK"
+2025-10-29 16:51:51 | INFO | tg_app.parser | Посты канала ESD_DRUZHININAES спаршены!
+2025-10-29 16:51:51 | INFO | tg_app.parser | Получено постов: 10 | канал: ESD_DRUZHININAES
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: rustradealgeria
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: aeroservis_chita
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: minpromtorg_ru
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: roscosmos_gk
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: +AcxZYn4ZbFFhYjgy
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: vestiru
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: ao_npp_istok
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: zenitlens
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: soyuzmash1
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: yamal_airlines
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: skolkovolive
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: kommersant
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: +ROp_j3dJUX40YjA6
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: Utair
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: government_rus
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: tass_science
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: boost
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: centralbank_russia
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: +bPtk49gFbCBkYzdi
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: rustorgpred
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: anti_agi
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: YANAO_official
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: avianao
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: ao_gtlk
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: sechenov_ru
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: zenitkmz
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: polar_avia
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: rybar
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: bmstu1830
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: rybar_feedback_bot
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: rtvimain
+2025-10-29 16:51:51 | INFO | tg_app.parser | Найден новый канал: kommersant?boost
+2025-10-29 16:51:51 | INFO | tg_app.parser | Старт парсинга канала: rustradealgeria
+2025-10-29 16:51:52 | INFO | httpx | HTTP Request: GET https://t.me/s/rustradealgeria "HTTP/1.1 200 OK"
+2025-10-29 16:51:54 | INFO | tg_app.parser | Посты канала rustradealgeria спаршены!
+2025-10-29 16:51:54 | INFO | tg_app.parser | Получено постов: 10 | канал: rustradealgeria
+2025-10-29 16:51:54 | INFO | tg_app.parser | Старт парсинга канала: aeroservis_chita
+2025-10-29 16:51:54 | INFO | httpx | HTTP Request: GET https://t.me/s/aeroservis_chita "HTTP/1.1 200 OK"
+2025-10-29 16:51:55 | INFO | tg_app.parser | Посты канала aeroservis_chita спаршены!
+2025-10-29 16:51:55 | INFO | tg_app.parser | Получено постов: 10 | канал: aeroservis_chita
+2025-10-29 16:51:55 | INFO | tg_app.parser | Старт парсинга канала: minpromtorg_ru
+2025-10-29 16:51:56 | INFO | httpx | HTTP Request: GET https://t.me/s/minpromtorg_ru "HTTP/1.1 200 OK"
+2025-10-29 16:51:58 | INFO | tg_app.parser | Посты канала minpromtorg_ru спаршены!
+2025-10-29 16:51:58 | INFO | tg_app.parser | Получено постов: 10 | канал: minpromtorg_ru
+2025-10-29 16:51:58 | INFO | tg_app.parser | Старт парсинга канала: roscosmos_gk
+2025-10-29 16:51:58 | INFO | httpx | HTTP Request: GET https://t.me/s/roscosmos_gk "HTTP/1.1 200 OK"
+2025-10-29 16:51:59 | INFO | tg_app.parser | Посты канала roscosmos_gk спаршены!
+2025-10-29 16:51:59 | INFO | tg_app.parser | Получено постов: 10 | канал: roscosmos_gk
+2025-10-29 16:51:59 | INFO | tg_app.parser | Старт парсинга канала: +AcxZYn4ZbFFhYjgy
+2025-10-29 16:52:00 | INFO | httpx | HTTP Request: GET https://t.me/s/+AcxZYn4ZbFFhYjgy "HTTP/1.1 302 Found"
+2025-10-29 16:52:00 | INFO | httpx | HTTP Request: GET https://t.me/+AcxZYn4ZbFFhYjgy "HTTP/1.1 200 OK"
+2025-10-29 16:52:00 | WARNING | tg_app.parser | В канале +AcxZYn4ZbFFhYjgy найдено только 0 постов, вместо 10!
+2025-10-29 16:52:00 | INFO | tg_app.parser | Посты канала +AcxZYn4ZbFFhYjgy спаршены!
+2025-10-29 16:52:00 | INFO | tg_app.parser | Получено постов: 0 | канал: +AcxZYn4ZbFFhYjgy
+2025-10-29 16:52:00 | INFO | tg_app.parser | Старт парсинга канала: vestiru
+2025-10-29 16:52:00 | INFO | httpx | HTTP Request: GET https://t.me/s/vestiru "HTTP/1.1 200 OK"
+2025-10-29 16:52:01 | INFO | tg_app.parser | Посты канала vestiru спаршены!
+2025-10-29 16:52:01 | INFO | tg_app.parser | Получено постов: 10 | канал: vestiru
+2025-10-29 16:52:01 | INFO | tg_app.parser | Старт парсинга канала: ao_npp_istok
+2025-10-29 16:52:02 | INFO | httpx | HTTP Request: GET https://t.me/s/ao_npp_istok "HTTP/1.1 200 OK"
+2025-10-29 16:52:03 | INFO | tg_app.parser | Посты канала ao_npp_istok спаршены!
+2025-10-29 16:52:03 | INFO | tg_app.parser | Получено постов: 10 | канал: ao_npp_istok
+2025-10-29 16:52:03 | INFO | tg_app.parser | Старт парсинга канала: zenitlens
+2025-10-29 16:52:03 | INFO | httpx | HTTP Request: GET https://t.me/s/zenitlens "HTTP/1.1 200 OK"
+2025-10-29 16:52:06 | INFO | tg_app.parser | Посты канала zenitlens спаршены!
+2025-10-29 16:52:06 | INFO | tg_app.parser | Получено постов: 10 | канал: zenitlens
+2025-10-29 16:52:06 | INFO | tg_app.parser | Старт парсинга канала: soyuzmash1
+2025-10-29 16:52:06 | INFO | httpx | HTTP Request: GET https://t.me/s/soyuzmash1 "HTTP/1.1 200 OK"
+2025-10-29 16:52:08 | INFO | tg_app.parser | Посты канала soyuzmash1 спаршены!
+2025-10-29 16:52:08 | INFO | tg_app.parser | Получено постов: 10 | канал: soyuzmash1
+2025-10-29 16:52:08 | INFO | tg_app.parser | Старт парсинга канала: yamal_airlines
+2025-10-29 16:52:09 | INFO | httpx | HTTP Request: GET https://t.me/s/yamal_airlines "HTTP/1.1 200 OK"
+2025-10-29 16:52:10 | INFO | tg_app.parser | Посты канала yamal_airlines спаршены!
+2025-10-29 16:52:10 | INFO | tg_app.parser | Получено постов: 10 | канал: yamal_airlines
+2025-10-29 16:52:10 | INFO | tg_app.parser | Старт парсинга канала: skolkovolive
+2025-10-29 16:52:10 | INFO | httpx | HTTP Request: GET https://t.me/s/skolkovolive "HTTP/1.1 200 OK"
+2025-10-29 16:52:11 | INFO | tg_app.parser | Посты канала skolkovolive спаршены!
+2025-10-29 16:52:11 | INFO | tg_app.parser | Получено постов: 10 | канал: skolkovolive
+2025-10-29 16:52:11 | INFO | tg_app.parser | Старт парсинга канала: kommersant
+2025-10-29 16:52:11 | INFO | httpx | HTTP Request: GET https://t.me/s/kommersant "HTTP/1.1 200 OK"
+2025-10-29 16:52:12 | INFO | tg_app.parser | Посты канала kommersant спаршены!
+2025-10-29 16:52:12 | INFO | tg_app.parser | Получено постов: 10 | канал: kommersant
+2025-10-29 16:52:12 | INFO | tg_app.parser | Старт парсинга канала: +ROp_j3dJUX40YjA6
+2025-10-29 16:52:12 | INFO | httpx | HTTP Request: GET https://t.me/s/+ROp_j3dJUX40YjA6 "HTTP/1.1 302 Found"
+2025-10-29 16:52:13 | INFO | httpx | HTTP Request: GET https://t.me/+ROp_j3dJUX40YjA6 "HTTP/1.1 200 OK"
+2025-10-29 16:52:13 | WARNING | tg_app.parser | В канале +ROp_j3dJUX40YjA6 найдено только 0 постов, вместо 10!
+2025-10-29 16:52:13 | INFO | tg_app.parser | Посты канала +ROp_j3dJUX40YjA6 спаршены!
+2025-10-29 16:52:13 | INFO | tg_app.parser | Получено постов: 0 | канал: +ROp_j3dJUX40YjA6
+2025-10-29 16:52:13 | INFO | tg_app.parser | Старт парсинга канала: Utair
+2025-10-29 16:52:13 | INFO | httpx | HTTP Request: GET https://t.me/s/Utair "HTTP/1.1 200 OK"
+2025-10-29 16:52:14 | INFO | tg_app.parser | Посты канала Utair спаршены!
+2025-10-29 16:52:14 | INFO | tg_app.parser | Получено постов: 10 | канал: Utair
+2025-10-29 16:52:14 | INFO | tg_app.parser | Старт парсинга канала: government_rus
+2025-10-29 16:52:15 | INFO | httpx | HTTP Request: GET https://t.me/s/government_rus "HTTP/1.1 200 OK"
+2025-10-29 16:52:17 | INFO | tg_app.parser | Посты канала government_rus спаршены!
+2025-10-29 16:52:17 | INFO | tg_app.parser | Получено постов: 10 | канал: government_rus
+2025-10-29 16:52:17 | INFO | tg_app.parser | Старт парсинга канала: tass_science
+2025-10-29 16:52:17 | INFO | httpx | HTTP Request: GET https://t.me/s/tass_science "HTTP/1.1 200 OK"
+2025-10-29 16:52:18 | INFO | tg_app.parser | Посты канала tass_science спаршены!
+2025-10-29 16:52:18 | INFO | tg_app.parser | Получено постов: 10 | канал: tass_science
+2025-10-29 16:52:18 | INFO | tg_app.parser | Старт парсинга канала: boost
+2025-10-29 16:52:18 | INFO | httpx | HTTP Request: GET https://t.me/s/boost "HTTP/1.1 200 OK"
+2025-10-29 16:52:20 | INFO | tg_app.parser | Посты канала boost спаршены!
+2025-10-29 16:52:20 | INFO | tg_app.parser | Получено постов: 10 | канал: boost
+2025-10-29 16:52:20 | INFO | tg_app.parser | Старт парсинга канала: centralbank_russia
+2025-10-29 16:52:20 | INFO | httpx | HTTP Request: GET https://t.me/s/centralbank_russia "HTTP/1.1 200 OK"
+2025-10-29 16:52:22 | INFO | tg_app.parser | Посты канала centralbank_russia спаршены!
+2025-10-29 16:52:22 | INFO | tg_app.parser | Получено постов: 10 | канал: centralbank_russia
+2025-10-29 16:52:22 | INFO | tg_app.parser | Старт парсинга канала: +bPtk49gFbCBkYzdi
+2025-10-29 16:52:22 | INFO | httpx | HTTP Request: GET https://t.me/s/+bPtk49gFbCBkYzdi "HTTP/1.1 302 Found"
+2025-10-29 16:52:22 | INFO | httpx | HTTP Request: GET https://t.me/+bPtk49gFbCBkYzdi "HTTP/1.1 200 OK"
+2025-10-29 16:52:23 | WARNING | tg_app.parser | В канале +bPtk49gFbCBkYzdi найдено только 0 постов, вместо 10!
+2025-10-29 16:52:23 | INFO | tg_app.parser | Посты канала +bPtk49gFbCBkYzdi спаршены!
+2025-10-29 16:52:23 | INFO | tg_app.parser | Получено постов: 0 | канал: +bPtk49gFbCBkYzdi
+2025-10-29 16:52:23 | INFO | tg_app.parser | Старт парсинга канала: rustorgpred
+2025-10-29 16:52:23 | INFO | httpx | HTTP Request: GET https://t.me/s/rustorgpred "HTTP/1.1 200 OK"
+2025-10-29 16:52:24 | INFO | tg_app.parser | Посты канала rustorgpred спаршены!
+2025-10-29 16:52:24 | INFO | tg_app.parser | Получено постов: 10 | канал: rustorgpred
+2025-10-29 16:52:24 | INFO | tg_app.parser | Старт парсинга канала: anti_agi
+2025-10-29 16:52:24 | INFO | httpx | HTTP Request: GET https://t.me/s/anti_agi "HTTP/1.1 200 OK"
+2025-10-29 16:52:26 | INFO | tg_app.parser | Посты канала anti_agi спаршены!
+2025-10-29 16:52:26 | INFO | tg_app.parser | Получено постов: 10 | канал: anti_agi
+2025-10-29 16:52:26 | INFO | tg_app.parser | Старт парсинга канала: YANAO_official
+2025-10-29 16:52:26 | INFO | httpx | HTTP Request: GET https://t.me/s/YANAO_official "HTTP/1.1 200 OK"
+2025-10-29 16:52:28 | INFO | tg_app.parser | Посты канала YANAO_official спаршены!
+2025-10-29 16:52:28 | INFO | tg_app.parser | Получено постов: 10 | канал: YANAO_official
+2025-10-29 16:52:28 | INFO | tg_app.parser | Старт парсинга канала: avianao
+2025-10-29 16:52:28 | INFO | httpx | HTTP Request: GET https://t.me/s/avianao "HTTP/1.1 200 OK"
+2025-10-29 16:52:29 | INFO | tg_app.parser | Посты канала avianao спаршены!
+2025-10-29 16:52:29 | INFO | tg_app.parser | Получено постов: 10 | канал: avianao
+2025-10-29 16:52:29 | INFO | tg_app.parser | Старт парсинга канала: ao_gtlk
+2025-10-29 16:52:30 | INFO | httpx | HTTP Request: GET https://t.me/s/ao_gtlk "HTTP/1.1 200 OK"
+2025-10-29 16:52:31 | INFO | tg_app.parser | Посты канала ao_gtlk спаршены!
+2025-10-29 16:52:31 | INFO | tg_app.parser | Получено постов: 10 | канал: ao_gtlk
+2025-10-29 16:52:31 | INFO | tg_app.parser | Старт парсинга канала: sechenov_ru
+2025-10-29 16:52:31 | INFO | httpx | HTTP Request: GET https://t.me/s/sechenov_ru "HTTP/1.1 200 OK"
+2025-10-29 16:52:33 | INFO | tg_app.parser | Посты канала sechenov_ru спаршены!
+2025-10-29 16:52:33 | INFO | tg_app.parser | Получено постов: 10 | канал: sechenov_ru
+2025-10-29 16:52:33 | INFO | tg_app.parser | Старт парсинга канала: zenitkmz
+2025-10-29 16:52:33 | INFO | httpx | HTTP Request: GET https://t.me/s/zenitkmz "HTTP/1.1 200 OK"
+2025-10-29 16:52:35 | INFO | tg_app.parser | Посты канала zenitkmz спаршены!
+2025-10-29 16:52:35 | INFO | tg_app.parser | Получено постов: 10 | канал: zenitkmz
+2025-10-29 16:52:35 | INFO | tg_app.parser | Старт парсинга канала: polar_avia
+2025-10-29 16:52:36 | INFO | httpx | HTTP Request: GET https://t.me/s/polar_avia "HTTP/1.1 200 OK"
+2025-10-29 16:52:36 | INFO | tg_app.parser | Посты канала polar_avia спаршены!
+2025-10-29 16:52:36 | INFO | tg_app.parser | Получено постов: 10 | канал: polar_avia
+2025-10-29 16:52:36 | INFO | tg_app.parser | Старт парсинга канала: rybar
+2025-10-29 16:52:37 | INFO | httpx | HTTP Request: GET https://t.me/s/rybar "HTTP/1.1 200 OK"
+2025-10-29 16:52:39 | INFO | tg_app.parser | Посты канала rybar спаршены!
+2025-10-29 16:52:39 | INFO | tg_app.parser | Получено постов: 10 | канал: rybar
+2025-10-29 16:52:39 | INFO | tg_app.parser | Старт парсинга канала: bmstu1830
+2025-10-29 16:52:39 | INFO | httpx | HTTP Request: GET https://t.me/s/bmstu1830 "HTTP/1.1 200 OK"
+2025-10-29 16:52:40 | INFO | tg_app.parser | Посты канала bmstu1830 спаршены!
+2025-10-29 16:52:40 | INFO | tg_app.parser | Получено постов: 10 | канал: bmstu1830
+2025-10-29 16:52:40 | INFO | tg_app.parser | Старт парсинга канала: rybar_feedback_bot
+2025-10-29 16:52:40 | INFO | httpx | HTTP Request: GET https://t.me/s/rybar_feedback_bot "HTTP/1.1 302 Found"
+2025-10-29 16:52:40 | INFO | httpx | HTTP Request: GET https://t.me/rybar_feedback_bot "HTTP/1.1 200 OK"
+2025-10-29 16:52:41 | WARNING | tg_app.parser | В канале rybar_feedback_bot найдено только 0 постов, вместо 10!
+2025-10-29 16:52:41 | INFO | tg_app.parser | Посты канала rybar_feedback_bot спаршены!
+2025-10-29 16:52:41 | INFO | tg_app.parser | Получено постов: 0 | канал: rybar_feedback_bot
+2025-10-29 16:52:41 | INFO | tg_app.parser | Старт парсинга канала: rtvimain
+2025-10-29 16:52:41 | INFO | httpx | HTTP Request: GET https://t.me/s/rtvimain "HTTP/1.1 200 OK"
+2025-10-29 16:52:42 | INFO | tg_app.parser | Посты канала rtvimain спаршены!
+2025-10-29 16:52:42 | INFO | tg_app.parser | Получено постов: 10 | канал: rtvimain
+2025-10-29 16:52:42 | INFO | tg_app.parser | Старт парсинга канала: kommersant?boost
+2025-10-29 16:52:43 | INFO | httpx | HTTP Request: GET https://t.me/s/kommersant?boost "HTTP/1.1 200 OK"
+2025-10-29 16:52:44 | INFO | tg_app.parser | Посты канала kommersant?boost спаршены!
+2025-10-29 16:52:44 | INFO | tg_app.parser | Получено постов: 10 | канал: kommersant?boost
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: nrosouyz
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: appleskin_ru
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: technoparksk_news
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash81
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: sarsoyuzmash
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash26
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: kirovmash
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash55
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: rybar_in_english
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: korzovphoto
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: sredafilmlab
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: infomil_live
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: deloros
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: smrtomsk
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: rybar_mena
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: engineers2030bmstu
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: skolkovo_drive
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: Randomized
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash12
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: KHMAOSoyuzmash
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: begnarayone_channel
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash46
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: centrkrovi
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash22
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: myown_link
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: skoltech_daily
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: alexeyzubritskii
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: mosobl_soyuzmash
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: nuxaero
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: souzmashkld
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: YaNAOSoyuzmash
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: souzmash58
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: uprav_delami_yanao
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: orosmr
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: kro_smr
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: yar_smr
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: ditisyanao
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: abramchenko_channel
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: mfatechnologies
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: rusengineerbmstu
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: broSMR02
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: SMOLROSoyzMash
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: klbowling
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash74
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: kro_smr23
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmashburyatia
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: irksoyuzmach
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: vrnsmr
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash73
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: olegbarskij
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: mintrans_sakha
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: souzmash30
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash21
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: Mintrans_Russia
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: naletay_rf
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: news_kremlin
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: hNowc6WOcvA4Y2Ri
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: OlegPlatonov152
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash_tambov
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash71
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: kirill_bychkov_yakutia
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: smrpk
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: fotolabru
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: nailkhairullin
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: vrosoyuzmash
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: +sqPhdVU5M8FkMDYy
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: mger63
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: TumenSoyuzmash
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: gumchsyanao89
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: souzmashkbr
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: souzmash_lenobl
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash32
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash_tver
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: smrrostov
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmashmos
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: dagCM05
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: Smrmail_bot
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash_40
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: koryukalov_cordus
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: tass_agency
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: rectorbmstu
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash_samara
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: ggntu_official
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: souzmash_ekb
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: souzmash34
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: soyuzmash_donetsk
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: dva_majors
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: falseposi
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: minzdravru
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: yamal_sport_official
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: otello_travel
+2025-10-29 16:52:44 | INFO | tg_app.parser | Найден новый канал: souzmash_ing_06
+2025-10-29 16:52:44 | INFO | tg_app.parser | Старт парсинга канала: nrosouyz
+2025-10-29 16:52:44 | INFO | httpx | HTTP Request: GET https://t.me/s/nrosouyz "HTTP/1.1 200 OK"
+2025-10-29 16:52:47 | INFO | tg_app.parser | Посты канала nrosouyz спаршены!
+2025-10-29 16:52:47 | INFO | tg_app.parser | Получено постов: 10 | канал: nrosouyz
+2025-10-29 16:52:47 | INFO | tg_app.parser | Старт парсинга канала: appleskin_ru
+2025-10-29 16:52:47 | INFO | httpx | HTTP Request: GET https://t.me/s/appleskin_ru "HTTP/1.1 200 OK"
+2025-10-29 16:52:48 | INFO | tg_app.parser | Посты канала appleskin_ru спаршены!
+2025-10-29 16:52:48 | INFO | tg_app.parser | Получено постов: 10 | канал: appleskin_ru
+2025-10-29 16:52:48 | INFO | tg_app.parser | Старт парсинга канала: technoparksk_news
+2025-10-29 16:52:48 | INFO | httpx | HTTP Request: GET https://t.me/s/technoparksk_news "HTTP/1.1 200 OK"
+2025-10-29 16:52:50 | INFO | tg_app.parser | Посты канала technoparksk_news спаршены!
+2025-10-29 16:52:50 | INFO | tg_app.parser | Получено постов: 10 | канал: technoparksk_news
+2025-10-29 16:52:50 | INFO | tg_app.parser | Старт парсинга канала: soyuzmash81
+2025-10-29 16:52:51 | INFO | httpx | HTTP Request: GET https://t.me/s/soyuzmash81 "HTTP/1.1 200 OK"
+2025-10-29 16:52:53 | INFO | tg_app.parser | Посты канала soyuzmash81 спаршены!
+2025-10-29 16:52:53 | INFO | tg_app.parser | Получено постов: 10 | канал: soyuzmash81
+2025-10-29 16:52:53 | INFO | tg_app.parser | Старт парсинга канала: sarsoyuzmash
+2025-10-29 16:52:54 | INFO | httpx | HTTP Request: GET https://t.me/s/sarsoyuzmash "HTTP/1.1 200 OK"
+2025-10-29 16:52:56 | INFO | tg_app.parser | Посты канала sarsoyuzmash спаршены!
+2025-10-29 17:01:44 | INFO | tg_app.main | Найдено каналов для парсинга: 4
+2025-10-29 17:01:44 | INFO | tg_app.parser | Найдено каналов для парсинга: 4
+2025-10-29 17:01:44 | INFO | tg_app.parser | Старт парсинга канала: divgen
+2025-10-29 17:01:46 | INFO | httpx | HTTP Request: GET https://t.me/s/divgen "HTTP/1.1 200 OK"
+2025-10-29 17:01:47 | INFO | tg_app.parser | Посты канала divgen спаршены!
+2025-10-29 17:01:47 | INFO | tg_app.parser | Получено постов: 10 | канал: divgen
+2025-10-29 17:01:47 | INFO | tg_app.parser | Старт парсинга канала: fa_electronics
+2025-10-29 17:01:47 | INFO | httpx | HTTP Request: GET https://t.me/s/fa_electronics "HTTP/1.1 200 OK"
+2025-10-29 17:01:49 | INFO | tg_app.parser | Посты канала fa_electronics спаршены!
+2025-10-29 17:01:49 | INFO | tg_app.parser | Получено постов: 10 | канал: fa_electronics
+2025-10-29 17:01:49 | INFO | tg_app.parser | Старт парсинга канала: cb_ai
+2025-10-29 17:01:50 | INFO | httpx | HTTP Request: GET https://t.me/s/cb_ai "HTTP/1.1 200 OK"
+2025-10-29 17:01:50 | INFO | tg_app.parser | Посты канала cb_ai спаршены!
+2025-10-29 17:01:50 | INFO | tg_app.parser | Получено постов: 10 | канал: cb_ai
+2025-10-29 17:01:51 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShem
+2025-10-29 17:01:51 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShem "HTTP/1.1 302 Found"
+2025-10-29 17:01:51 | INFO | httpx | HTTP Request: GET https://t.me/moshennicheskieShem "HTTP/1.1 200 OK"
+2025-10-29 17:01:51 | WARNING | tg_app.parser | В канале moshennicheskieShem найдено только 0 постов, вместо 10!
+2025-10-29 17:01:51 | INFO | tg_app.parser | Посты канала moshennicheskieShem спаршены!
+2025-10-29 17:01:51 | INFO | tg_app.parser | Получено постов: 0 | канал: moshennicheskieShem
+2025-10-29 17:01:51 | INFO | tg_app.parser | Найден новый канал: uac_ru
+2025-10-29 17:01:51 | INFO | tg_app.parser | Старт парсинга канала: uac_ru
+2025-10-29 17:01:52 | INFO | httpx | HTTP Request: GET https://t.me/s/uac_ru "HTTP/1.1 200 OK"
+2025-10-29 17:01:53 | INFO | tg_app.parser | Посты канала uac_ru спаршены!
+2025-10-29 17:01:53 | INFO | tg_app.parser | Получено постов: 10 | канал: uac_ru
+2025-10-29 17:01:53 | INFO | tg_app.parser | Найден новый канал: uecrus_officia
+2025-10-29 17:01:53 | INFO | tg_app.parser | Найден новый канал: uecrus_official
+2025-10-29 17:01:53 | INFO | tg_app.parser | Старт парсинга канала: uecrus_officia
+2025-10-29 17:01:53 | INFO | httpx | HTTP Request: GET https://t.me/s/uecrus_officia "HTTP/1.1 302 Found"
+2025-10-29 17:01:53 | INFO | httpx | HTTP Request: GET https://t.me/uecrus_officia "HTTP/1.1 200 OK"
+2025-10-29 17:01:53 | WARNING | tg_app.parser | В канале uecrus_officia найдено только 0 постов, вместо 10!
+2025-10-29 17:01:53 | INFO | tg_app.parser | Посты канала uecrus_officia спаршены!
+2025-10-29 17:01:53 | INFO | tg_app.parser | Получено постов: 0 | канал: uecrus_officia
+2025-10-29 17:01:53 | INFO | tg_app.parser | Старт парсинга канала: uecrus_official
+2025-10-29 17:01:54 | INFO | httpx | HTTP Request: GET https://t.me/s/uecrus_official "HTTP/1.1 200 OK"
+2025-10-29 17:01:55 | INFO | tg_app.parser | Посты канала uecrus_official спаршены!
+2025-10-29 17:01:55 | INFO | tg_app.parser | Получено постов: 10 | канал: uecrus_official
+2025-10-29 17:01:55 | INFO | tg_app.parser | Найден новый канал: rostecru
+2025-10-29 17:01:55 | INFO | tg_app.parser | Найден новый канал: evgeny_krivtsov
+2025-10-29 17:01:55 | INFO | tg_app.parser | Старт парсинга канала: rostecru
+2025-10-29 17:01:55 | INFO | httpx | HTTP Request: GET https://t.me/s/rostecru "HTTP/1.1 200 OK"
+2025-10-29 17:01:56 | INFO | tg_app.parser | Посты канала rostecru спаршены!
+2025-10-29 17:01:56 | INFO | tg_app.parser | Получено постов: 10 | канал: rostecru
+2025-10-29 17:01:56 | INFO | tg_app.parser | Старт парсинга канала: evgeny_krivtsov
+2025-10-29 17:01:57 | INFO | httpx | HTTP Request: GET https://t.me/s/evgeny_krivtsov "HTTP/1.1 200 OK"
+2025-10-29 17:01:58 | INFO | tg_app.parser | Посты канала evgeny_krivtsov спаршены!
+2025-10-29 17:01:58 | INFO | tg_app.parser | Получено постов: 10 | канал: evgeny_krivtsov
+2025-10-29 17:01:58 | INFO | tg_app.parser | Найден новый канал: ambercombine
+2025-10-29 17:01:58 | INFO | tg_app.parser | Найден новый канал: ntechlab_news
+2025-10-29 17:01:58 | INFO | tg_app.parser | Найден новый канал: ESD_DRUZHININAES
+2025-10-29 17:01:58 | INFO | tg_app.parser | Найден новый канал: ruselectronics_official
+2025-10-29 17:01:58 | INFO | tg_app.parser | Найден новый канал: rhc_aero
+2025-10-29 17:01:58 | INFO | tg_app.parser | Найден новый канал: shvabe_news
+2025-10-29 17:01:58 | INFO | tg_app.parser | Старт парсинга канала: ambercombine
+2025-10-29 17:01:58 | INFO | httpx | HTTP Request: GET https://t.me/s/ambercombine "HTTP/1.1 200 OK"
+2025-10-29 17:01:59 | INFO | tg_app.parser | Посты канала ambercombine спаршены!
+2025-10-29 17:01:59 | INFO | tg_app.parser | Получено постов: 10 | канал: ambercombine
+2025-10-29 17:01:59 | INFO | tg_app.parser | Старт парсинга канала: ntechlab_news
+2025-10-29 17:01:59 | INFO | httpx | HTTP Request: GET https://t.me/s/ntechlab_news "HTTP/1.1 200 OK"
+2025-10-29 17:02:00 | INFO | tg_app.parser | Посты канала ntechlab_news спаршены!
+2025-10-29 17:02:00 | INFO | tg_app.parser | Получено постов: 10 | канал: ntechlab_news
+2025-10-29 17:02:00 | INFO | tg_app.parser | Старт парсинга канала: ESD_DRUZHININAES
+2025-10-29 17:02:01 | INFO | httpx | HTTP Request: GET https://t.me/s/ESD_DRUZHININAES "HTTP/1.1 200 OK"
+2025-10-29 17:02:02 | INFO | tg_app.parser | Посты канала ESD_DRUZHININAES спаршены!
+2025-10-29 17:02:02 | INFO | tg_app.parser | Получено постов: 10 | канал: ESD_DRUZHININAES
+2025-10-29 17:02:02 | INFO | tg_app.parser | Старт парсинга канала: ruselectronics_official
+2025-10-29 17:02:02 | INFO | httpx | HTTP Request: GET https://t.me/s/ruselectronics_official "HTTP/1.1 200 OK"
+2025-10-29 17:02:03 | INFO | tg_app.parser | Посты канала ruselectronics_official спаршены!
+2025-10-29 17:02:03 | INFO | tg_app.parser | Получено постов: 10 | канал: ruselectronics_official
+2025-10-29 17:02:03 | INFO | tg_app.parser | Старт парсинга канала: rhc_aero
+2025-10-29 17:02:04 | INFO | httpx | HTTP Request: GET https://t.me/s/rhc_aero "HTTP/1.1 200 OK"
+2025-10-29 17:02:06 | INFO | tg_app.parser | Посты канала rhc_aero спаршены!
+2025-10-29 17:02:06 | INFO | tg_app.parser | Получено постов: 10 | канал: rhc_aero
+2025-10-29 17:02:06 | INFO | tg_app.parser | Старт парсинга канала: shvabe_news
+2025-10-29 17:02:06 | INFO | httpx | HTTP Request: GET https://t.me/s/shvabe_news "HTTP/1.1 200 OK"
+2025-10-29 17:02:08 | INFO | tg_app.parser | Посты канала shvabe_news спаршены!
+2025-10-29 17:02:08 | INFO | tg_app.parser | Получено постов: 10 | канал: shvabe_news
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: rtvimain
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: +ROp_j3dJUX40YjA6
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: government_rus
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: Utair
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: +AcxZYn4ZbFFhYjgy
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: sechenov_ru
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: kommersant
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: ao_gtlk
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: zenitlens
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: kommersant?boost
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: ao_npp_istok
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: centralbank_russia
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: boost
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: polar_avia
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: soyuzmash1
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: anti_agi
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: skolkovolive
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: yamal_airlines
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: rustradealgeria
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: rybar
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: minpromtorg_ru
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: vestiru
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: YANAO_official
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: bmstu1830
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: avianao
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: tass_science
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: zenitkmz
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: +bPtk49gFbCBkYzdi
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: aeroservis_chita
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: rybar_feedback_bot
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: roscosmos_gk
+2025-10-29 17:02:08 | INFO | tg_app.parser | Найден новый канал: rustorgpred
+2025-10-29 17:02:08 | INFO | tg_app.parser | Старт парсинга канала: rtvimain
+2025-10-29 17:02:08 | INFO | httpx | HTTP Request: GET https://t.me/s/rtvimain "HTTP/1.1 200 OK"
+2025-10-29 17:02:09 | INFO | tg_app.parser | Посты канала rtvimain спаршены!
+2025-10-29 17:02:09 | INFO | tg_app.parser | Получено постов: 10 | канал: rtvimain
+2025-10-29 17:02:09 | INFO | tg_app.parser | Старт парсинга канала: +ROp_j3dJUX40YjA6
+2025-10-29 17:02:09 | INFO | httpx | HTTP Request: GET https://t.me/s/+ROp_j3dJUX40YjA6 "HTTP/1.1 302 Found"
+2025-10-29 17:02:10 | INFO | httpx | HTTP Request: GET https://t.me/+ROp_j3dJUX40YjA6 "HTTP/1.1 200 OK"
+2025-10-29 17:02:10 | WARNING | tg_app.parser | В канале +ROp_j3dJUX40YjA6 найдено только 0 постов, вместо 10!
+2025-10-29 17:02:10 | INFO | tg_app.parser | Посты канала +ROp_j3dJUX40YjA6 спаршены!
+2025-10-29 17:02:10 | INFO | tg_app.parser | Получено постов: 0 | канал: +ROp_j3dJUX40YjA6
+2025-10-29 17:02:10 | INFO | tg_app.parser | Старт парсинга канала: government_rus
+2025-10-29 17:02:10 | INFO | httpx | HTTP Request: GET https://t.me/s/government_rus "HTTP/1.1 200 OK"
+2025-10-29 17:02:12 | INFO | tg_app.parser | Посты канала government_rus спаршены!
+2025-10-29 17:02:12 | INFO | tg_app.parser | Получено постов: 10 | канал: government_rus
+2025-10-29 17:02:12 | INFO | tg_app.parser | Старт парсинга канала: Utair
+2025-10-29 17:02:13 | INFO | httpx | HTTP Request: GET https://t.me/s/Utair "HTTP/1.1 200 OK"
+2025-10-29 17:02:14 | INFO | tg_app.parser | Посты канала Utair спаршены!
+2025-10-29 17:02:14 | INFO | tg_app.parser | Получено постов: 10 | канал: Utair
+2025-10-29 17:02:14 | INFO | tg_app.parser | Старт парсинга канала: +AcxZYn4ZbFFhYjgy
+2025-10-29 17:02:14 | INFO | httpx | HTTP Request: GET https://t.me/s/+AcxZYn4ZbFFhYjgy "HTTP/1.1 302 Found"
+2025-10-29 17:02:14 | INFO | httpx | HTTP Request: GET https://t.me/+AcxZYn4ZbFFhYjgy "HTTP/1.1 200 OK"
+2025-10-29 17:02:14 | WARNING | tg_app.parser | В канале +AcxZYn4ZbFFhYjgy найдено только 0 постов, вместо 10!
+2025-10-29 17:02:14 | INFO | tg_app.parser | Посты канала +AcxZYn4ZbFFhYjgy спаршены!
+2025-10-29 17:02:14 | INFO | tg_app.parser | Получено постов: 0 | канал: +AcxZYn4ZbFFhYjgy
+2025-10-29 17:02:14 | INFO | tg_app.parser | Старт парсинга канала: sechenov_ru
+2025-10-29 17:02:15 | INFO | httpx | HTTP Request: GET https://t.me/s/sechenov_ru "HTTP/1.1 200 OK"
+2025-10-29 17:02:17 | INFO | tg_app.parser | Посты канала sechenov_ru спаршены!
+2025-10-29 17:02:17 | INFO | tg_app.parser | Получено постов: 10 | канал: sechenov_ru
+2025-10-29 17:02:17 | INFO | tg_app.parser | Старт парсинга канала: kommersant
+2025-10-29 17:02:17 | INFO | httpx | HTTP Request: GET https://t.me/s/kommersant "HTTP/1.1 200 OK"
+2025-10-29 17:02:18 | INFO | tg_app.parser | Посты канала kommersant спаршены!
+2025-10-29 17:02:18 | INFO | tg_app.parser | Получено постов: 10 | канал: kommersant
+2025-10-29 17:02:18 | INFO | tg_app.parser | Старт парсинга канала: ao_gtlk
+2025-10-29 17:02:18 | INFO | httpx | HTTP Request: GET https://t.me/s/ao_gtlk "HTTP/1.1 200 OK"
+2025-10-29 17:02:19 | INFO | tg_app.parser | Посты канала ao_gtlk спаршены!
+2025-10-29 17:02:19 | INFO | tg_app.parser | Получено постов: 10 | канал: ao_gtlk
+2025-10-29 17:02:19 | INFO | tg_app.parser | Старт парсинга канала: zenitlens
+2025-10-29 17:02:20 | INFO | httpx | HTTP Request: GET https://t.me/s/zenitlens "HTTP/1.1 200 OK"
+2025-10-29 17:02:22 | INFO | tg_app.parser | Посты канала zenitlens спаршены!
+2025-10-29 17:02:22 | INFO | tg_app.parser | Получено постов: 10 | канал: zenitlens
+2025-10-29 17:02:22 | INFO | tg_app.parser | Старт парсинга канала: kommersant?boost
+2025-10-29 17:02:23 | INFO | httpx | HTTP Request: GET https://t.me/s/kommersant?boost "HTTP/1.1 200 OK"
+2025-10-29 17:02:24 | INFO | tg_app.parser | Посты канала kommersant?boost спаршены!
+2025-10-29 17:02:24 | INFO | tg_app.parser | Получено постов: 10 | канал: kommersant?boost
+2025-10-29 17:02:24 | INFO | tg_app.parser | Старт парсинга канала: ao_npp_istok
+2025-10-29 17:02:24 | INFO | httpx | HTTP Request: GET https://t.me/s/ao_npp_istok "HTTP/1.1 200 OK"
+2025-10-29 17:02:25 | INFO | tg_app.parser | Посты канала ao_npp_istok спаршены!
+2025-10-29 17:02:25 | INFO | tg_app.parser | Получено постов: 10 | канал: ao_npp_istok
+2025-10-29 17:02:25 | INFO | tg_app.parser | Старт парсинга канала: centralbank_russia
+2025-10-29 17:02:25 | INFO | httpx | HTTP Request: GET https://t.me/s/centralbank_russia "HTTP/1.1 200 OK"
+2025-10-29 17:02:27 | INFO | tg_app.parser | Посты канала centralbank_russia спаршены!
+2025-10-29 17:02:27 | INFO | tg_app.parser | Получено постов: 10 | канал: centralbank_russia
+2025-10-29 17:02:27 | INFO | tg_app.parser | Старт парсинга канала: boost
+2025-10-29 17:02:28 | INFO | httpx | HTTP Request: GET https://t.me/s/boost "HTTP/1.1 200 OK"
+2025-10-29 17:02:29 | INFO | tg_app.parser | Посты канала boost спаршены!
+2025-10-29 17:02:29 | INFO | tg_app.parser | Получено постов: 10 | канал: boost
+2025-10-29 17:02:29 | INFO | tg_app.parser | Старт парсинга канала: polar_avia
+2025-10-29 17:02:29 | INFO | httpx | HTTP Request: GET https://t.me/s/polar_avia "HTTP/1.1 200 OK"
+2025-10-29 17:02:30 | INFO | tg_app.parser | Посты канала polar_avia спаршены!
+2025-10-29 17:02:30 | INFO | tg_app.parser | Получено постов: 10 | канал: polar_avia
+2025-10-29 17:02:30 | INFO | tg_app.parser | Старт парсинга канала: soyuzmash1
+2025-10-29 17:02:31 | INFO | httpx | HTTP Request: GET https://t.me/s/soyuzmash1 "HTTP/1.1 200 OK"
+2025-10-29 17:02:33 | INFO | tg_app.parser | Посты канала soyuzmash1 спаршены!
+2025-10-29 17:02:33 | INFO | tg_app.parser | Получено постов: 10 | канал: soyuzmash1
+2025-10-29 17:02:33 | INFO | tg_app.parser | Старт парсинга канала: anti_agi
+2025-10-29 17:02:33 | INFO | httpx | HTTP Request: GET https://t.me/s/anti_agi "HTTP/1.1 200 OK"
+2025-10-29 17:02:34 | INFO | tg_app.parser | Посты канала anti_agi спаршены!
+2025-10-29 17:02:34 | INFO | tg_app.parser | Получено постов: 10 | канал: anti_agi
+2025-10-29 17:02:34 | INFO | tg_app.parser | Старт парсинга канала: skolkovolive
+2025-10-29 17:02:35 | INFO | httpx | HTTP Request: GET https://t.me/s/skolkovolive "HTTP/1.1 200 OK"
+2025-10-29 17:02:36 | INFO | tg_app.parser | Посты канала skolkovolive спаршены!
+2025-10-29 17:02:36 | INFO | tg_app.parser | Получено постов: 10 | канал: skolkovolive
+2025-10-29 17:02:36 | INFO | tg_app.parser | Старт парсинга канала: yamal_airlines
+2025-10-29 17:02:36 | INFO | httpx | HTTP Request: GET https://t.me/s/yamal_airlines "HTTP/1.1 200 OK"
+2025-10-29 17:02:37 | INFO | tg_app.parser | Посты канала yamal_airlines спаршены!
+2025-10-29 17:02:37 | INFO | tg_app.parser | Получено постов: 10 | канал: yamal_airlines
+2025-10-29 17:02:37 | INFO | tg_app.parser | Старт парсинга канала: rustradealgeria
+2025-10-29 17:02:37 | INFO | httpx | HTTP Request: GET https://t.me/s/rustradealgeria "HTTP/1.1 200 OK"
+2025-10-29 17:02:39 | INFO | tg_app.parser | Посты канала rustradealgeria спаршены!
+2025-10-29 17:02:39 | INFO | tg_app.parser | Получено постов: 10 | канал: rustradealgeria
+2025-10-29 17:02:39 | INFO | tg_app.parser | Старт парсинга канала: rybar
+2025-10-29 17:02:40 | INFO | httpx | HTTP Request: GET https://t.me/s/rybar "HTTP/1.1 200 OK"
+2025-10-29 17:02:41 | INFO | tg_app.parser | Посты канала rybar спаршены!
+2025-10-29 17:02:41 | INFO | tg_app.parser | Получено постов: 10 | канал: rybar
+2025-10-29 17:02:41 | INFO | tg_app.parser | Старт парсинга канала: minpromtorg_ru
+2025-10-29 17:02:41 | INFO | httpx | HTTP Request: GET https://t.me/s/minpromtorg_ru "HTTP/1.1 200 OK"
+2025-10-29 17:02:43 | INFO | tg_app.parser | Посты канала minpromtorg_ru спаршены!
+2025-10-29 17:02:43 | INFO | tg_app.parser | Получено постов: 10 | канал: minpromtorg_ru
+2025-10-29 17:02:43 | INFO | tg_app.parser | Старт парсинга канала: vestiru
+2025-10-29 17:02:43 | INFO | httpx | HTTP Request: GET https://t.me/s/vestiru "HTTP/1.1 200 OK"
+2025-10-29 17:02:44 | INFO | tg_app.parser | Посты канала vestiru спаршены!
+2025-10-29 17:02:44 | INFO | tg_app.parser | Получено постов: 10 | канал: vestiru
+2025-10-29 17:02:44 | INFO | tg_app.parser | Старт парсинга канала: YANAO_official
+2025-10-29 17:02:45 | INFO | httpx | HTTP Request: GET https://t.me/s/YANAO_official "HTTP/1.1 200 OK"
+2025-10-29 17:02:47 | INFO | tg_app.parser | Посты канала YANAO_official спаршены!
+2025-10-29 17:02:47 | INFO | tg_app.parser | Получено постов: 10 | канал: YANAO_official
+2025-10-29 17:02:47 | INFO | tg_app.parser | Старт парсинга канала: bmstu1830
+2025-10-29 17:02:47 | INFO | httpx | HTTP Request: GET https://t.me/s/bmstu1830 "HTTP/1.1 200 OK"
+2025-10-29 17:02:48 | INFO | tg_app.parser | Посты канала bmstu1830 спаршены!
+2025-10-29 17:02:48 | INFO | tg_app.parser | Получено постов: 10 | канал: bmstu1830
+2025-10-29 17:02:48 | INFO | tg_app.parser | Старт парсинга канала: avianao
+2025-10-29 17:02:48 | INFO | httpx | HTTP Request: GET https://t.me/s/avianao "HTTP/1.1 200 OK"
+2025-10-29 17:02:49 | INFO | tg_app.parser | Посты канала avianao спаршены!
+2025-10-29 17:02:49 | INFO | tg_app.parser | Получено постов: 10 | канал: avianao
+2025-10-29 17:02:49 | INFO | tg_app.parser | Старт парсинга канала: tass_science
+2025-10-29 17:02:50 | INFO | httpx | HTTP Request: GET https://t.me/s/tass_science "HTTP/1.1 200 OK"
+2025-10-29 17:02:51 | INFO | tg_app.parser | Посты канала tass_science спаршены!
+2025-10-29 17:02:51 | INFO | tg_app.parser | Получено постов: 10 | канал: tass_science
+2025-10-29 17:02:51 | INFO | tg_app.parser | Старт парсинга канала: zenitkmz
+2025-10-29 17:02:51 | INFO | httpx | HTTP Request: GET https://t.me/s/zenitkmz "HTTP/1.1 200 OK"
+2025-10-29 17:02:53 | INFO | tg_app.parser | Посты канала zenitkmz спаршены!
+2025-10-29 17:02:53 | INFO | tg_app.parser | Получено постов: 10 | канал: zenitkmz
+2025-10-29 17:02:53 | INFO | tg_app.parser | Старт парсинга канала: +bPtk49gFbCBkYzdi
+2025-10-29 17:02:53 | INFO | httpx | HTTP Request: GET https://t.me/s/+bPtk49gFbCBkYzdi "HTTP/1.1 302 Found"
+2025-10-29 17:02:53 | INFO | httpx | HTTP Request: GET https://t.me/+bPtk49gFbCBkYzdi "HTTP/1.1 200 OK"
+2025-10-29 17:02:54 | WARNING | tg_app.parser | В канале +bPtk49gFbCBkYzdi найдено только 0 постов, вместо 10!
+2025-10-29 17:02:54 | INFO | tg_app.parser | Посты канала +bPtk49gFbCBkYzdi спаршены!
+2025-10-29 17:02:54 | INFO | tg_app.parser | Получено постов: 0 | канал: +bPtk49gFbCBkYzdi
+2025-10-29 17:02:54 | INFO | tg_app.parser | Старт парсинга канала: aeroservis_chita
+2025-10-29 17:02:54 | INFO | httpx | HTTP Request: GET https://t.me/s/aeroservis_chita "HTTP/1.1 200 OK"
+2025-10-29 17:02:55 | INFO | tg_app.parser | Посты канала aeroservis_chita спаршены!
+2025-10-29 17:02:55 | INFO | tg_app.parser | Получено постов: 10 | канал: aeroservis_chita
+2025-10-29 17:02:55 | INFO | tg_app.parser | Старт парсинга канала: rybar_feedback_bot
+2025-10-29 17:02:55 | INFO | httpx | HTTP Request: GET https://t.me/s/rybar_feedback_bot "HTTP/1.1 302 Found"
+2025-10-29 17:02:55 | INFO | httpx | HTTP Request: GET https://t.me/rybar_feedback_bot "HTTP/1.1 200 OK"
+2025-10-29 17:02:56 | WARNING | tg_app.parser | В канале rybar_feedback_bot найдено только 0 постов, вместо 10!
+2025-10-29 17:02:56 | INFO | tg_app.parser | Посты канала rybar_feedback_bot спаршены!
+2025-10-29 17:02:56 | INFO | tg_app.parser | Получено постов: 0 | канал: rybar_feedback_bot
+2025-10-29 17:02:56 | INFO | tg_app.parser | Старт парсинга канала: roscosmos_gk
+2025-10-29 17:02:56 | INFO | httpx | HTTP Request: GET https://t.me/s/roscosmos_gk "HTTP/1.1 200 OK"
+2025-10-29 17:02:57 | INFO | tg_app.parser | Посты канала roscosmos_gk спаршены!
+2025-10-29 17:02:57 | INFO | tg_app.parser | Получено постов: 10 | канал: roscosmos_gk
+2025-10-29 17:02:57 | INFO | tg_app.parser | Старт парсинга канала: rustorgpred
+2025-10-29 17:02:58 | INFO | httpx | HTTP Request: GET https://t.me/s/rustorgpred "HTTP/1.1 200 OK"
+2025-10-29 17:02:58 | INFO | tg_app.parser | Посты канала rustorgpred спаршены!
+2025-10-29 17:02:58 | INFO | tg_app.parser | Получено постов: 10 | канал: rustorgpred
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmashburyatia
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: souzmash_lenobl
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: mintrans_sakha
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash_40
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash26
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: tass_agency
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: nrosouyz
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: souzmashkbr
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash_samara
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: YaNAOSoyuzmash
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: technoparksk_news
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: +sqPhdVU5M8FkMDYy
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: falseposi
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: vrnsmr
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: KHMAOSoyuzmash
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: news_kremlin
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: appleskin_ru
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: rybar_mena
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: begnarayone_channel
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: OlegPlatonov152
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash46
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash_donetsk
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: ggntu_official
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: abramchenko_channel
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: orosmr
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: souzmash_ekb
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: ditisyanao
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: Mintrans_Russia
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: myown_link
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: uprav_delami_yanao
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash81
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: irksoyuzmach
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: dva_majors
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: SMOLROSoyzMash
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: otello_travel
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: engineers2030bmstu
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: mfatechnologies
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: rybar_in_english
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: souzmash_ing_06
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash21
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: rectorbmstu
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: minzdravru
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: fotolabru
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: centrkrovi
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: dagCM05
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: deloros
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: yar_smr
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: souzmashkld
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash74
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash55
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: kro_smr23
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: skoltech_daily
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: mger63
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmashmos
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash_tver
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash73
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: smrtomsk
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: yamal_sport_official
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: hNowc6WOcvA4Y2Ri
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: mosobl_soyuzmash
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash32
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: Smrmail_bot
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: kro_smr
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: infomil_live
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: TumenSoyuzmash
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: smrrostov
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: kirovmash
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: klbowling
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: nailkhairullin
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: Randomized
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: alexeyzubritskii
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: naletay_rf
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: nuxaero
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: souzmash34
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash22
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: korzovphoto
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash_tambov
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: broSMR02
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: vrosoyuzmash
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: rusengineerbmstu
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash71
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: souzmash58
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: kirill_bychkov_yakutia
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: souzmash30
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: sredafilmlab
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: smrpk
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: skolkovo_drive
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: gumchsyanao89
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: olegbarskij
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: soyuzmash12
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: koryukalov_cordus
+2025-10-29 17:02:58 | INFO | tg_app.parser | Найден новый канал: sarsoyuzmash
+2025-10-29 17:02:58 | INFO | tg_app.parser | Старт парсинга канала: soyuzmashburyatia
+2025-10-29 17:02:59 | INFO | httpx | HTTP Request: GET https://t.me/s/soyuzmashburyatia "HTTP/1.1 200 OK"
+2025-10-29 17:03:01 | INFO | tg_app.parser | Посты канала soyuzmashburyatia спаршены!
+2025-10-29 17:03:01 | INFO | tg_app.parser | Получено постов: 10 | канал: soyuzmashburyatia
+2025-10-29 17:03:01 | INFO | tg_app.parser | Старт парсинга канала: souzmash_lenobl
+2025-10-29 17:03:02 | INFO | httpx | HTTP Request: GET https://t.me/s/souzmash_lenobl "HTTP/1.1 200 OK"
+2025-10-29 17:03:04 | INFO | tg_app.parser | Посты канала souzmash_lenobl спаршены!
+2025-10-29 17:03:04 | INFO | tg_app.parser | Получено постов: 10 | канал: souzmash_lenobl
+2025-10-29 17:03:04 | INFO | tg_app.parser | Старт парсинга канала: mintrans_sakha
+2025-10-29 17:03:04 | INFO | httpx | HTTP Request: GET https://t.me/s/mintrans_sakha "HTTP/1.1 200 OK"

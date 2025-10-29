@@ -7,14 +7,34 @@ import time
 from local_db.db_immitation import DB
 logger = logging.getLogger("tg_app.parser")
 
+
+def extract_channel_name(link):
+    if link.startswith('https://t.me/'):
+        parts = link.split('/')
+        if len(parts) >= 4:
+            return parts[3]
+    return None
+
+
+def get_links_from_post(post):
+    links = post.find_all('a')
+    return [extract_channel_name(link['href']) for link in links if link.get('href')]
+
+
 class TgParser:
     def __init__(self):
-        pass
+        self.new_channels = set()
 
-    def parse_one_post(self, message):
+    def parse_one_post(self, message, channel_name):
+
+        # тут мы получаем все каналы, на которые ссылаются в данном канале, для того, чтобы потом обработать их
+        for channel in get_links_from_post(message):
+            if channel is not None and channel != channel_name:
+                self.new_channels.add(channel)
+
         # Текст сообщения
         text_elem = message.find('div', class_='tgme_widget_message_text')
-        text = text_elem.get_text(strip=True) if text_elem else ''
+        text = text_elem.get_text() if text_elem else ''
 
         # Дата сообщения
         date_elem = message.find('time', class_='time')
@@ -31,7 +51,7 @@ class TgParser:
         }
         return post
 
-    async def parse_channel(self, channel_name, limit=10):
+    async def parse_channel(self, channel_name, limit=20):
         channel_url = f"https://t.me/s/{channel_name}"
         headers = {
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
@@ -75,7 +95,7 @@ class TgParser:
 
                 post_arr = []
                 for message in messages[:limit]:
-                    post = self.parse_one_post(message)
+                    post = self.parse_one_post(message, channel_name)
                     post_arr.append(post)
                 logger.info(f"Посты канала {channel_name} спаршены!")
                 return post_arr
@@ -88,3 +108,10 @@ class TgParser:
             logger.error(f"Error fetching Telegram channel @{channel_name}: {e}", exc_info=True)
 
         return []
+
+    def get_new_channels(self):
+        if len(self.new_channels) > 0:
+            new_channels = self.new_channels
+            self.new_channels = set()
+            return new_channels
+        return None
