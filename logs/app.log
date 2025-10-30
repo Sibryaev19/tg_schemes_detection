@@ -699,3 +699,744 @@
 2025-10-29 17:03:04 | INFO | tg_app.parser | Получено постов: 10 | канал: souzmash_lenobl
 2025-10-29 17:03:04 | INFO | tg_app.parser | Старт парсинга канала: mintrans_sakha
 2025-10-29 17:03:04 | INFO | httpx | HTTP Request: GET https://t.me/s/mintrans_sakha "HTTP/1.1 200 OK"
+2025-10-30 12:12:40 | INFO | tg_app.main | Найдено каналов для парсинга: 1
+2025-10-30 12:13:13 | INFO | tg_app.main | Найдено каналов для парсинга: 1
+2025-10-30 12:13:13 | INFO | tg_app.parser | Найдено каналов для парсинга: 1
+2025-10-30 12:13:13 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShemi
+2025-10-30 12:13:14 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShemi "HTTP/1.1 200 OK"
+2025-10-30 12:13:15 | INFO | tg_app.parser | Посты канала moshennicheskieShemi спаршены!
+2025-10-30 12:13:15 | INFO | tg_app.parser | Получено постов: 5 | канал: moshennicheskieShemi
+2025-10-30 12:13:15 | INFO | tg_app.parser | Найден новый канал: sberbank_temshikam_6
+2025-10-30 12:13:15 | INFO | tg_app.parser | Найден новый канал: +k_Z9AGYLs7g5ZGUy
+2025-10-30 12:13:15 | INFO | tg_app.parser | Найден новый канал: sber_hr_manager
+2025-10-30 12:13:15 | INFO | tg_app.parser | Найден новый канал: temkapro999
+2025-10-30 12:13:15 | INFO | tg_app.parser | Найден новый канал: SberbankTemshikam
+2025-10-30 12:13:15 | INFO | tg_app.parser | Найден новый канал: platshit
+2025-10-30 12:13:15 | INFO | tg_app.parser | Найден новый канал: TVS_TEAM
+2025-10-30 12:13:15 | INFO | tg_app.parser | Старт парсинга канала: sberbank_temshikam_6
+2025-10-30 12:13:16 | INFO | httpx | HTTP Request: GET https://t.me/s/sberbank_temshikam_6 "HTTP/1.1 302 Found"
+2025-10-30 12:13:16 | INFO | httpx | HTTP Request: GET https://t.me/sberbank_temshikam_6 "HTTP/1.1 200 OK"
+2025-10-30 12:13:16 | WARNING | tg_app.parser | В канале sberbank_temshikam_6 найдено только 0 постов, вместо 20!
+2025-10-30 12:13:16 | INFO | tg_app.parser | Посты канала sberbank_temshikam_6 спаршены!
+2025-10-30 12:13:16 | INFO | tg_app.parser | Получено постов: 0 | канал: sberbank_temshikam_6
+2025-10-30 12:13:16 | INFO | tg_app.parser | Старт парсинга канала: +k_Z9AGYLs7g5ZGUy
+2025-10-30 12:13:16 | INFO | httpx | HTTP Request: GET https://t.me/s/+k_Z9AGYLs7g5ZGUy "HTTP/1.1 302 Found"
+2025-10-30 12:13:16 | INFO | httpx | HTTP Request: GET https://t.me/+k_Z9AGYLs7g5ZGUy "HTTP/1.1 200 OK"
+2025-10-30 12:13:17 | WARNING | tg_app.parser | В канале +k_Z9AGYLs7g5ZGUy найдено только 0 постов, вместо 20!
+2025-10-30 12:13:17 | INFO | tg_app.parser | Посты канала +k_Z9AGYLs7g5ZGUy спаршены!
+2025-10-30 12:13:17 | INFO | tg_app.parser | Получено постов: 0 | канал: +k_Z9AGYLs7g5ZGUy
+2025-10-30 12:13:17 | INFO | tg_app.parser | Старт парсинга канала: sber_hr_manager
+2025-10-30 12:13:17 | INFO | httpx | HTTP Request: GET https://t.me/s/sber_hr_manager "HTTP/1.1 302 Found"
+2025-10-30 12:13:17 | INFO | httpx | HTTP Request: GET https://t.me/sber_hr_manager "HTTP/1.1 200 OK"
+2025-10-30 12:13:18 | WARNING | tg_app.parser | В канале sber_hr_manager найдено только 0 постов, вместо 20!
+2025-10-30 12:13:18 | INFO | tg_app.parser | Посты канала sber_hr_manager спаршены!
+2025-10-30 12:13:18 | INFO | tg_app.parser | Получено постов: 0 | канал: sber_hr_manager
+2025-10-30 12:13:18 | INFO | tg_app.parser | Старт парсинга канала: temkapro999
+2025-10-30 12:13:18 | INFO | httpx | HTTP Request: GET https://t.me/s/temkapro999 "HTTP/1.1 200 OK"
+2025-10-30 12:13:20 | INFO | tg_app.parser | Посты канала temkapro999 спаршены!
+2025-10-30 12:13:20 | INFO | tg_app.parser | Получено постов: 0 | канал: temkapro999
+2025-10-30 12:13:20 | INFO | tg_app.parser | Старт парсинга канала: SberbankTemshikam
+2025-10-30 12:13:21 | INFO | httpx | HTTP Request: GET https://t.me/s/SberbankTemshikam "HTTP/1.1 200 OK"
+2025-10-30 12:13:23 | INFO | tg_app.parser | Посты канала SberbankTemshikam спаршены!
+2025-10-30 12:13:23 | INFO | tg_app.parser | Получено постов: 0 | канал: SberbankTemshikam
+2025-10-30 12:13:23 | INFO | tg_app.parser | Старт парсинга канала: platshit
+2025-10-30 12:13:23 | INFO | httpx | HTTP Request: GET https://t.me/s/platshit "HTTP/1.1 200 OK"
+2025-10-30 12:13:24 | INFO | tg_app.parser | Посты канала platshit спаршены!
+2025-10-30 12:13:24 | INFO | tg_app.parser | Получено постов: 0 | канал: platshit
+2025-10-30 12:13:24 | INFO | tg_app.parser | Старт парсинга канала: TVS_TEAM
+2025-10-30 12:13:24 | INFO | httpx | HTTP Request: GET https://t.me/s/TVS_TEAM "HTTP/1.1 200 OK"
+2025-10-30 12:13:25 | INFO | tg_app.parser | Посты канала TVS_TEAM спаршены!
+2025-10-30 12:13:25 | INFO | tg_app.parser | Получено постов: 0 | канал: TVS_TEAM
+2025-10-30 12:18:58 | INFO | tg_app.main | Найдено каналов для парсинга: 8
+2025-10-30 12:18:58 | INFO | tg_app.parser | Найдено каналов для парсинга: 8
+2025-10-30 12:18:58 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShemi
+2025-10-30 12:18:58 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShemi "HTTP/1.1 200 OK"
+2025-10-30 12:18:59 | INFO | tg_app.parser | Посты канала moshennicheskieShemi спаршены!
+2025-10-30 12:18:59 | INFO | tg_app.parser | Получено постов: 5 | канал: moshennicheskieShemi
+2025-10-30 12:18:59 | INFO | tg_app.parser | Старт парсинга канала: sberbank_temshikam_6
+2025-10-30 12:19:00 | INFO | httpx | HTTP Request: GET https://t.me/s/sberbank_temshikam_6 "HTTP/1.1 302 Found"
+2025-10-30 12:19:00 | INFO | httpx | HTTP Request: GET https://t.me/sberbank_temshikam_6 "HTTP/1.1 200 OK"
+2025-10-30 12:19:00 | WARNING | tg_app.parser | В канале sberbank_temshikam_6 найдено только 0 постов, вместо 20!
+2025-10-30 12:19:00 | INFO | tg_app.parser | Посты канала sberbank_temshikam_6 спаршены!
+2025-10-30 12:19:00 | INFO | tg_app.parser | Получено постов: 0 | канал: sberbank_temshikam_6
+2025-10-30 12:19:00 | INFO | tg_app.parser | Старт парсинга канала: +k_Z9AGYLs7g5ZGUy
+2025-10-30 12:19:00 | INFO | httpx | HTTP Request: GET https://t.me/s/+k_Z9AGYLs7g5ZGUy "HTTP/1.1 302 Found"
+2025-10-30 12:19:00 | INFO | httpx | HTTP Request: GET https://t.me/+k_Z9AGYLs7g5ZGUy "HTTP/1.1 200 OK"
+2025-10-30 12:19:01 | WARNING | tg_app.parser | В канале +k_Z9AGYLs7g5ZGUy найдено только 0 постов, вместо 20!
+2025-10-30 12:19:01 | INFO | tg_app.parser | Посты канала +k_Z9AGYLs7g5ZGUy спаршены!
+2025-10-30 12:19:01 | INFO | tg_app.parser | Получено постов: 0 | канал: +k_Z9AGYLs7g5ZGUy
+2025-10-30 12:19:01 | INFO | tg_app.parser | Старт парсинга канала: sber_hr_manager
+2025-10-30 12:19:01 | INFO | httpx | HTTP Request: GET https://t.me/s/sber_hr_manager "HTTP/1.1 302 Found"
+2025-10-30 12:19:01 | INFO | httpx | HTTP Request: GET https://t.me/sber_hr_manager "HTTP/1.1 200 OK"
+2025-10-30 12:19:18 | INFO | tg_app.main | Найдено каналов для парсинга: 1
+2025-10-30 12:19:18 | INFO | tg_app.parser | Найдено каналов для парсинга: 1
+2025-10-30 12:19:18 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShemi
+2025-10-30 12:19:19 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShemi "HTTP/1.1 200 OK"
+2025-10-30 12:19:20 | INFO | tg_app.parser | Посты канала moshennicheskieShemi спаршены!
+2025-10-30 12:19:20 | INFO | tg_app.parser | Получено постов: 5 | канал: moshennicheskieShemi
+2025-10-30 12:19:20 | INFO | tg_app.parser | Найден новый канал: sber_hr_manager
+2025-10-30 12:19:20 | INFO | tg_app.parser | Найден новый канал: platshit
+2025-10-30 12:19:20 | INFO | tg_app.parser | Найден новый канал: TVS_TEAM
+2025-10-30 12:19:20 | INFO | tg_app.parser | Найден новый канал: SberbankTemshikam
+2025-10-30 12:19:20 | INFO | tg_app.parser | Найден новый канал: sberbank_temshikam_6
+2025-10-30 12:19:20 | INFO | tg_app.parser | Найден новый канал: temkapro999
+2025-10-30 12:19:20 | INFO | tg_app.parser | Старт парсинга канала: sber_hr_manager
+2025-10-30 12:19:20 | INFO | httpx | HTTP Request: GET https://t.me/s/sber_hr_manager "HTTP/1.1 302 Found"
+2025-10-30 12:19:20 | INFO | httpx | HTTP Request: GET https://t.me/sber_hr_manager "HTTP/1.1 200 OK"
+2025-10-30 12:19:20 | WARNING | tg_app.parser | В канале sber_hr_manager найдено только 0 постов, вместо 20!
+2025-10-30 12:19:20 | INFO | tg_app.parser | Посты канала sber_hr_manager спаршены!
+2025-10-30 12:19:20 | INFO | tg_app.parser | Получено постов: 0 | канал: sber_hr_manager
+2025-10-30 12:19:20 | INFO | tg_app.parser | Старт парсинга канала: platshit
+2025-10-30 12:19:21 | INFO | httpx | HTTP Request: GET https://t.me/s/platshit "HTTP/1.1 200 OK"
+2025-10-30 12:19:22 | INFO | tg_app.parser | Посты канала platshit спаршены!
+2025-10-30 12:19:22 | INFO | tg_app.parser | Получено постов: 0 | канал: platshit
+2025-10-30 12:19:22 | INFO | tg_app.parser | Старт парсинга канала: TVS_TEAM
+2025-10-30 12:19:22 | INFO | httpx | HTTP Request: GET https://t.me/s/TVS_TEAM "HTTP/1.1 200 OK"
+2025-10-30 12:19:23 | INFO | tg_app.parser | Посты канала TVS_TEAM спаршены!
+2025-10-30 12:19:23 | INFO | tg_app.parser | Получено постов: 0 | канал: TVS_TEAM
+2025-10-30 12:19:23 | INFO | tg_app.parser | Старт парсинга канала: SberbankTemshikam
+2025-10-30 12:19:23 | INFO | httpx | HTTP Request: GET https://t.me/s/SberbankTemshikam "HTTP/1.1 200 OK"
+2025-10-30 12:19:25 | INFO | tg_app.parser | Посты канала SberbankTemshikam спаршены!
+2025-10-30 12:19:25 | INFO | tg_app.parser | Получено постов: 0 | канал: SberbankTemshikam
+2025-10-30 12:19:25 | INFO | tg_app.parser | Старт парсинга канала: sberbank_temshikam_6
+2025-10-30 12:19:25 | INFO | httpx | HTTP Request: GET https://t.me/s/sberbank_temshikam_6 "HTTP/1.1 302 Found"
+2025-10-30 12:19:26 | INFO | httpx | HTTP Request: GET https://t.me/sberbank_temshikam_6 "HTTP/1.1 200 OK"
+2025-10-30 12:19:26 | WARNING | tg_app.parser | В канале sberbank_temshikam_6 найдено только 0 постов, вместо 20!
+2025-10-30 12:19:26 | INFO | tg_app.parser | Посты канала sberbank_temshikam_6 спаршены!
+2025-10-30 12:19:26 | INFO | tg_app.parser | Получено постов: 0 | канал: sberbank_temshikam_6
+2025-10-30 12:19:26 | INFO | tg_app.parser | Старт парсинга канала: temkapro999
+2025-10-30 12:19:26 | INFO | httpx | HTTP Request: GET https://t.me/s/temkapro999 "HTTP/1.1 200 OK"
+2025-10-30 12:19:29 | INFO | tg_app.parser | Посты канала temkapro999 спаршены!
+2025-10-30 12:19:29 | INFO | tg_app.parser | Получено постов: 0 | канал: temkapro999
+2025-10-30 12:22:29 | INFO | tg_app.main | Найдено каналов для парсинга: 1
+2025-10-30 12:22:29 | INFO | tg_app.parser | Найдено каналов для парсинга: 1
+2025-10-30 12:22:29 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShemi
+2025-10-30 12:22:30 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShemi "HTTP/1.1 200 OK"
+2025-10-30 12:22:31 | INFO | tg_app.parser | Посты канала moshennicheskieShemi спаршены!
+2025-10-30 12:22:31 | INFO | tg_app.parser | Получено постов: 6 | канал: moshennicheskieShemi
+2025-10-30 12:22:31 | INFO | tg_app.parser | Найден новый канал: sberbank_temshikam_6
+2025-10-30 12:22:31 | INFO | tg_app.parser | Найден новый канал: sber_hr_manager
+2025-10-30 12:22:31 | INFO | tg_app.parser | Найден новый канал: TVS_TEAM
+2025-10-30 12:22:31 | INFO | tg_app.parser | Найден новый канал: SberbankTemshikam
+2025-10-30 12:22:31 | INFO | tg_app.parser | Найден новый канал: temkapro999
+2025-10-30 12:22:31 | INFO | tg_app.parser | Найден новый канал: platshit
+2025-10-30 12:22:31 | INFO | tg_app.parser | Старт парсинга канала: sberbank_temshikam_6
+2025-10-30 12:22:31 | INFO | httpx | HTTP Request: GET https://t.me/s/sberbank_temshikam_6 "HTTP/1.1 302 Found"
+2025-10-30 12:22:31 | INFO | httpx | HTTP Request: GET https://t.me/sberbank_temshikam_6 "HTTP/1.1 200 OK"
+2025-10-30 12:22:32 | WARNING | tg_app.parser | В канале sberbank_temshikam_6 найдено только 0 постов, вместо 20!
+2025-10-30 12:22:32 | INFO | tg_app.parser | Посты канала sberbank_temshikam_6 спаршены!
+2025-10-30 12:22:32 | INFO | tg_app.parser | Получено постов: 0 | канал: sberbank_temshikam_6
+2025-10-30 12:22:32 | INFO | tg_app.parser | Старт парсинга канала: sber_hr_manager
+2025-10-30 12:22:32 | INFO | httpx | HTTP Request: GET https://t.me/s/sber_hr_manager "HTTP/1.1 302 Found"
+2025-10-30 12:22:32 | INFO | httpx | HTTP Request: GET https://t.me/sber_hr_manager "HTTP/1.1 200 OK"
+2025-10-30 12:22:32 | WARNING | tg_app.parser | В канале sber_hr_manager найдено только 0 постов, вместо 20!
+2025-10-30 12:22:32 | INFO | tg_app.parser | Посты канала sber_hr_manager спаршены!
+2025-10-30 12:22:32 | INFO | tg_app.parser | Получено постов: 0 | канал: sber_hr_manager
+2025-10-30 12:22:32 | INFO | tg_app.parser | Старт парсинга канала: TVS_TEAM
+2025-10-30 12:22:33 | INFO | httpx | HTTP Request: GET https://t.me/s/TVS_TEAM "HTTP/1.1 200 OK"
+2025-10-30 12:22:34 | INFO | tg_app.parser | Посты канала TVS_TEAM спаршены!
+2025-10-30 12:22:34 | INFO | tg_app.parser | Получено постов: 0 | канал: TVS_TEAM
+2025-10-30 12:22:34 | INFO | tg_app.parser | Старт парсинга канала: SberbankTemshikam
+2025-10-30 12:22:34 | INFO | httpx | HTTP Request: GET https://t.me/s/SberbankTemshikam "HTTP/1.1 200 OK"
+2025-10-30 12:22:36 | INFO | tg_app.parser | Посты канала SberbankTemshikam спаршены!
+2025-10-30 12:22:36 | INFO | tg_app.parser | Получено постов: 1 | канал: SberbankTemshikam
+2025-10-30 12:22:36 | INFO | tg_app.parser | Старт парсинга канала: temkapro999
+2025-10-30 12:22:36 | INFO | httpx | HTTP Request: GET https://t.me/s/temkapro999 "HTTP/1.1 200 OK"
+2025-10-30 12:22:39 | INFO | tg_app.parser | Посты канала temkapro999 спаршены!
+2025-10-30 12:22:39 | INFO | tg_app.parser | Получено постов: 0 | канал: temkapro999
+2025-10-30 12:22:39 | INFO | tg_app.parser | Старт парсинга канала: platshit
+2025-10-30 12:22:39 | INFO | httpx | HTTP Request: GET https://t.me/s/platshit "HTTP/1.1 200 OK"
+2025-10-30 12:22:40 | INFO | tg_app.parser | Посты канала platshit спаршены!
+2025-10-30 12:22:40 | INFO | tg_app.parser | Получено постов: 0 | канал: platshit
+2025-10-30 12:22:40 | INFO | tg_app.parser | Найден новый канал: pentester777
+2025-10-30 12:22:40 | INFO | tg_app.parser | Найден новый канал: SharkTeamleadBot
+2025-10-30 12:22:40 | INFO | tg_app.parser | Найден новый канал: Drag0nM0ther
+2025-10-30 12:22:40 | INFO | tg_app.parser | Найден новый канал: WHS_XSS_SENATOR
+2025-10-30 12:22:40 | INFO | tg_app.parser | Найден новый канал: devilcasher
+2025-10-30 12:22:40 | INFO | tg_app.parser | Найден новый канал: blackassa
+2025-10-30 12:22:40 | INFO | tg_app.parser | Старт парсинга канала: pentester777
+2025-10-30 12:22:40 | INFO | httpx | HTTP Request: GET https://t.me/s/pentester777 "HTTP/1.1 302 Found"
+2025-10-30 12:22:40 | INFO | httpx | HTTP Request: GET https://t.me/pentester777 "HTTP/1.1 200 OK"
+2025-10-30 12:22:41 | WARNING | tg_app.parser | В канале pentester777 найдено только 0 постов, вместо 20!
+2025-10-30 12:22:41 | INFO | tg_app.parser | Посты канала pentester777 спаршены!
+2025-10-30 12:22:41 | INFO | tg_app.parser | Получено постов: 0 | канал: pentester777
+2025-10-30 12:22:41 | INFO | tg_app.parser | Старт парсинга канала: SharkTeamleadBot
+2025-10-30 12:22:41 | INFO | httpx | HTTP Request: GET https://t.me/s/SharkTeamleadBot "HTTP/1.1 302 Found"
+2025-10-30 12:22:41 | INFO | httpx | HTTP Request: GET https://t.me/SharkTeamleadBot "HTTP/1.1 200 OK"
+2025-10-30 12:22:41 | WARNING | tg_app.parser | В канале SharkTeamleadBot найдено только 0 постов, вместо 20!
+2025-10-30 12:22:41 | INFO | tg_app.parser | Посты канала SharkTeamleadBot спаршены!
+2025-10-30 12:22:41 | INFO | tg_app.parser | Получено постов: 0 | канал: SharkTeamleadBot
+2025-10-30 12:22:41 | INFO | tg_app.parser | Старт парсинга канала: Drag0nM0ther
+2025-10-30 12:22:42 | INFO | httpx | HTTP Request: GET https://t.me/s/Drag0nM0ther "HTTP/1.1 302 Found"
+2025-10-30 12:22:42 | INFO | httpx | HTTP Request: GET https://t.me/Drag0nM0ther "HTTP/1.1 200 OK"
+2025-10-30 12:22:42 | WARNING | tg_app.parser | В канале Drag0nM0ther найдено только 0 постов, вместо 20!
+2025-10-30 12:22:42 | INFO | tg_app.parser | Посты канала Drag0nM0ther спаршены!
+2025-10-30 12:22:42 | INFO | tg_app.parser | Получено постов: 0 | канал: Drag0nM0ther
+2025-10-30 12:22:42 | INFO | tg_app.parser | Старт парсинга канала: WHS_XSS_SENATOR
+2025-10-30 12:22:42 | INFO | httpx | HTTP Request: GET https://t.me/s/WHS_XSS_SENATOR "HTTP/1.1 302 Found"
+2025-10-30 12:22:42 | INFO | httpx | HTTP Request: GET https://t.me/WHS_XSS_SENATOR "HTTP/1.1 200 OK"
+2025-10-30 12:22:43 | WARNING | tg_app.parser | В канале WHS_XSS_SENATOR найдено только 0 постов, вместо 20!
+2025-10-30 12:22:43 | INFO | tg_app.parser | Посты канала WHS_XSS_SENATOR спаршены!
+2025-10-30 12:22:43 | INFO | tg_app.parser | Получено постов: 0 | канал: WHS_XSS_SENATOR
+2025-10-30 12:22:43 | INFO | tg_app.parser | Старт парсинга канала: devilcasher
+2025-10-30 12:22:43 | INFO | httpx | HTTP Request: GET https://t.me/s/devilcasher "HTTP/1.1 302 Found"
+2025-10-30 12:22:43 | INFO | httpx | HTTP Request: GET https://t.me/devilcasher "HTTP/1.1 200 OK"
+2025-10-30 12:22:43 | WARNING | tg_app.parser | В канале devilcasher найдено только 0 постов, вместо 20!
+2025-10-30 12:22:43 | INFO | tg_app.parser | Посты канала devilcasher спаршены!
+2025-10-30 12:22:43 | INFO | tg_app.parser | Получено постов: 0 | канал: devilcasher
+2025-10-30 12:22:43 | INFO | tg_app.parser | Старт парсинга канала: blackassa
+2025-10-30 12:22:44 | INFO | httpx | HTTP Request: GET https://t.me/s/blackassa "HTTP/1.1 302 Found"
+2025-10-30 12:22:44 | INFO | httpx | HTTP Request: GET https://t.me/blackassa "HTTP/1.1 200 OK"
+2025-10-30 12:22:44 | WARNING | tg_app.parser | В канале blackassa найдено только 0 постов, вместо 20!
+2025-10-30 12:22:44 | INFO | tg_app.parser | Посты канала blackassa спаршены!
+2025-10-30 12:22:44 | INFO | tg_app.parser | Получено постов: 0 | канал: blackassa
+2025-10-30 14:05:01 | INFO | tg_app.main | Найдено каналов для парсинга: 1
+2025-10-30 14:05:01 | INFO | tg_app.parser | Найдено каналов для парсинга: 1
+2025-10-30 14:05:01 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShemi
+2025-10-30 14:05:02 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShemi "HTTP/1.1 200 OK"
+2025-10-30 14:05:03 | INFO | tg_app.parser | Посты канала moshennicheskieShemi спаршены!
+2025-10-30 14:05:03 | INFO | tg_app.parser | Получено постов: 6 | канал: moshennicheskieShemi
+2025-10-30 14:05:03 | INFO | tg_app.parser | Найден новый канал: platshit
+2025-10-30 14:05:03 | INFO | tg_app.parser | Найден новый канал: temkapro999
+2025-10-30 14:05:03 | INFO | tg_app.parser | Найден новый канал: sberbank_temshikam_6
+2025-10-30 14:05:03 | INFO | tg_app.parser | Найден новый канал: SberbankTemshikam
+2025-10-30 14:05:03 | INFO | tg_app.parser | Найден новый канал: TVS_TEAM
+2025-10-30 14:05:03 | INFO | tg_app.parser | Найден новый канал: sber_hr_manager
+2025-10-30 14:05:03 | INFO | tg_app.parser | Старт парсинга канала: platshit
+2025-10-30 14:05:04 | INFO | httpx | HTTP Request: GET https://t.me/s/platshit "HTTP/1.1 200 OK"
+2025-10-30 14:05:04 | INFO | tg_app.parser | Посты канала platshit спаршены!
+2025-10-30 14:05:04 | INFO | tg_app.parser | Получено постов: 0 | канал: platshit
+2025-10-30 14:05:04 | INFO | tg_app.parser | Старт парсинга канала: temkapro999
+2025-10-30 14:05:05 | INFO | httpx | HTTP Request: GET https://t.me/s/temkapro999 "HTTP/1.1 200 OK"
+2025-10-30 14:05:07 | INFO | tg_app.parser | Посты канала temkapro999 спаршены!
+2025-10-30 14:05:07 | INFO | tg_app.parser | Получено постов: 0 | канал: temkapro999
+2025-10-30 14:05:07 | INFO | tg_app.parser | Старт парсинга канала: sberbank_temshikam_6
+2025-10-30 14:05:08 | INFO | httpx | HTTP Request: GET https://t.me/s/sberbank_temshikam_6 "HTTP/1.1 302 Found"
+2025-10-30 14:05:08 | INFO | httpx | HTTP Request: GET https://t.me/sberbank_temshikam_6 "HTTP/1.1 200 OK"
+2025-10-30 14:05:08 | INFO | tg_app.parser | Канал sberbank_temshikam_6 недоступен или не является каналом!
+2025-10-30 14:05:08 | INFO | tg_app.parser | Старт парсинга канала: SberbankTemshikam
+2025-10-30 14:05:08 | INFO | httpx | HTTP Request: GET https://t.me/s/SberbankTemshikam "HTTP/1.1 200 OK"
+2025-10-30 14:05:10 | INFO | tg_app.parser | Посты канала SberbankTemshikam спаршены!
+2025-10-30 14:05:10 | INFO | tg_app.parser | Получено постов: 1 | канал: SberbankTemshikam
+2025-10-30 14:05:10 | INFO | tg_app.parser | Старт парсинга канала: TVS_TEAM
+2025-10-30 14:05:11 | INFO | httpx | HTTP Request: GET https://t.me/s/TVS_TEAM "HTTP/1.1 200 OK"
+2025-10-30 14:05:12 | INFO | tg_app.parser | Посты канала TVS_TEAM спаршены!
+2025-10-30 14:05:12 | INFO | tg_app.parser | Получено постов: 0 | канал: TVS_TEAM
+2025-10-30 14:05:12 | INFO | tg_app.parser | Старт парсинга канала: sber_hr_manager
+2025-10-30 14:05:12 | INFO | httpx | HTTP Request: GET https://t.me/s/sber_hr_manager "HTTP/1.1 302 Found"
+2025-10-30 14:05:12 | INFO | httpx | HTTP Request: GET https://t.me/sber_hr_manager "HTTP/1.1 200 OK"
+2025-10-30 14:05:12 | INFO | tg_app.parser | Канал sber_hr_manager недоступен или не является каналом!
+2025-10-30 14:05:13 | INFO | tg_app.parser | Найден новый канал: WHS_XSS_SENATOR
+2025-10-30 14:05:13 | INFO | tg_app.parser | Найден новый канал: Drag0nM0ther
+2025-10-30 14:05:13 | INFO | tg_app.parser | Найден новый канал: devilcasher
+2025-10-30 14:05:13 | INFO | tg_app.parser | Найден новый канал: pentester777
+2025-10-30 14:05:13 | INFO | tg_app.parser | Найден новый канал: SharkTeamleadBot
+2025-10-30 14:05:13 | INFO | tg_app.parser | Найден новый канал: blackassa
+2025-10-30 14:05:13 | INFO | tg_app.parser | Старт парсинга канала: WHS_XSS_SENATOR
+2025-10-30 14:05:13 | INFO | httpx | HTTP Request: GET https://t.me/s/WHS_XSS_SENATOR "HTTP/1.1 302 Found"
+2025-10-30 14:05:13 | INFO | httpx | HTTP Request: GET https://t.me/WHS_XSS_SENATOR "HTTP/1.1 200 OK"
+2025-10-30 14:05:13 | INFO | tg_app.parser | Канал WHS_XSS_SENATOR недоступен или не является каналом!
+2025-10-30 14:05:13 | INFO | tg_app.parser | Старт парсинга канала: Drag0nM0ther
+2025-10-30 14:05:13 | INFO | httpx | HTTP Request: GET https://t.me/s/Drag0nM0ther "HTTP/1.1 302 Found"
+2025-10-30 14:05:14 | INFO | httpx | HTTP Request: GET https://t.me/Drag0nM0ther "HTTP/1.1 200 OK"
+2025-10-30 14:05:14 | INFO | tg_app.parser | Канал Drag0nM0ther недоступен или не является каналом!
+2025-10-30 14:05:14 | INFO | tg_app.parser | Старт парсинга канала: devilcasher
+2025-10-30 14:05:14 | INFO | httpx | HTTP Request: GET https://t.me/s/devilcasher "HTTP/1.1 302 Found"
+2025-10-30 14:05:14 | INFO | httpx | HTTP Request: GET https://t.me/devilcasher "HTTP/1.1 200 OK"
+2025-10-30 14:05:15 | INFO | tg_app.parser | Канал devilcasher недоступен или не является каналом!
+2025-10-30 14:05:15 | INFO | tg_app.parser | Старт парсинга канала: pentester777
+2025-10-30 14:05:15 | INFO | httpx | HTTP Request: GET https://t.me/s/pentester777 "HTTP/1.1 302 Found"
+2025-10-30 14:05:15 | INFO | httpx | HTTP Request: GET https://t.me/pentester777 "HTTP/1.1 200 OK"
+2025-10-30 14:05:15 | INFO | tg_app.parser | Канал pentester777 недоступен или не является каналом!
+2025-10-30 14:05:15 | INFO | tg_app.parser | Старт парсинга канала: SharkTeamleadBot
+2025-10-30 14:05:16 | INFO | httpx | HTTP Request: GET https://t.me/s/SharkTeamleadBot "HTTP/1.1 302 Found"
+2025-10-30 14:05:16 | INFO | httpx | HTTP Request: GET https://t.me/SharkTeamleadBot "HTTP/1.1 200 OK"
+2025-10-30 14:05:16 | INFO | tg_app.parser | Канал SharkTeamleadBot недоступен или не является каналом!
+2025-10-30 14:05:16 | INFO | tg_app.parser | Старт парсинга канала: blackassa
+2025-10-30 14:05:16 | INFO | httpx | HTTP Request: GET https://t.me/s/blackassa "HTTP/1.1 302 Found"
+2025-10-30 14:05:16 | INFO | httpx | HTTP Request: GET https://t.me/blackassa "HTTP/1.1 200 OK"
+2025-10-30 14:05:17 | INFO | tg_app.parser | Канал blackassa недоступен или не является каналом!
+2025-10-30 14:06:36 | INFO | tg_app.main | Найдено каналов для парсинга: 1
+2025-10-30 14:06:36 | INFO | tg_app.parser | Найдено каналов для парсинга: 1
+2025-10-30 14:06:36 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShemi
+2025-10-30 14:06:36 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShemi "HTTP/1.1 200 OK"
+2025-10-30 14:06:37 | INFO | tg_app.parser | Посты канала moshennicheskieShemi спаршены!
+2025-10-30 14:06:37 | INFO | tg_app.parser | Получено постов: 6 | канал: moshennicheskieShemi
+2025-10-30 14:06:37 | INFO | tg_app.parser | Найден новый канал: sber_hr_manager
+2025-10-30 14:06:37 | INFO | tg_app.parser | Найден новый канал: platshit
+2025-10-30 14:06:37 | INFO | tg_app.parser | Найден новый канал: SberbankTemshikam
+2025-10-30 14:06:37 | INFO | tg_app.parser | Найден новый канал: TVS_TEAM
+2025-10-30 14:06:37 | INFO | tg_app.parser | Найден новый канал: sberbank_temshikam_6
+2025-10-30 14:06:37 | INFO | tg_app.parser | Найден новый канал: temkapro999
+2025-10-30 14:06:37 | INFO | tg_app.parser | Старт парсинга канала: sber_hr_manager
+2025-10-30 14:06:38 | INFO | httpx | HTTP Request: GET https://t.me/s/sber_hr_manager "HTTP/1.1 302 Found"
+2025-10-30 14:06:38 | INFO | httpx | HTTP Request: GET https://t.me/sber_hr_manager "HTTP/1.1 200 OK"
+2025-10-30 14:06:38 | INFO | tg_app.parser | Канал sber_hr_manager недоступен или не является каналом!
+2025-10-30 14:06:38 | INFO | tg_app.parser | Старт парсинга канала: platshit
+2025-10-30 14:06:38 | INFO | httpx | HTTP Request: GET https://t.me/s/platshit "HTTP/1.1 200 OK"
+2025-10-30 14:06:39 | INFO | tg_app.parser | Посты канала platshit спаршены!
+2025-10-30 14:06:39 | INFO | tg_app.parser | Получено постов: 0 | канал: platshit
+2025-10-30 14:06:39 | INFO | tg_app.parser | Старт парсинга канала: SberbankTemshikam
+2025-10-30 14:06:40 | INFO | httpx | HTTP Request: GET https://t.me/s/SberbankTemshikam "HTTP/1.1 200 OK"
+2025-10-30 14:06:42 | INFO | tg_app.parser | Посты канала SberbankTemshikam спаршены!
+2025-10-30 14:06:42 | INFO | tg_app.parser | Получено постов: 1 | канал: SberbankTemshikam
+2025-10-30 14:06:42 | INFO | tg_app.parser | Старт парсинга канала: TVS_TEAM
+2025-10-30 14:06:42 | INFO | httpx | HTTP Request: GET https://t.me/s/TVS_TEAM "HTTP/1.1 200 OK"
+2025-10-30 14:06:43 | INFO | tg_app.parser | Посты канала TVS_TEAM спаршены!
+2025-10-30 14:06:43 | INFO | tg_app.parser | Получено постов: 0 | канал: TVS_TEAM
+2025-10-30 14:06:43 | INFO | tg_app.parser | Старт парсинга канала: sberbank_temshikam_6
+2025-10-30 14:06:44 | INFO | httpx | HTTP Request: GET https://t.me/s/sberbank_temshikam_6 "HTTP/1.1 302 Found"
+2025-10-30 14:06:44 | INFO | httpx | HTTP Request: GET https://t.me/sberbank_temshikam_6 "HTTP/1.1 200 OK"
+2025-10-30 14:06:44 | INFO | tg_app.parser | Канал sberbank_temshikam_6 недоступен или не является каналом!
+2025-10-30 14:06:44 | INFO | tg_app.parser | Старт парсинга канала: temkapro999
+2025-10-30 14:06:44 | INFO | httpx | HTTP Request: GET https://t.me/s/temkapro999 "HTTP/1.1 200 OK"
+2025-10-30 14:06:47 | INFO | tg_app.parser | Посты канала temkapro999 спаршены!
+2025-10-30 14:06:47 | INFO | tg_app.parser | Получено постов: 0 | канал: temkapro999
+2025-10-30 14:06:47 | INFO | tg_app.parser | Найден новый канал: SharkTeamleadBot
+2025-10-30 14:06:47 | INFO | tg_app.parser | Найден новый канал: WHS_XSS_SENATOR
+2025-10-30 14:06:47 | INFO | tg_app.parser | Найден новый канал: devilcasher
+2025-10-30 14:06:47 | INFO | tg_app.parser | Найден новый канал: pentester777
+2025-10-30 14:06:47 | INFO | tg_app.parser | Найден новый канал: blackassa
+2025-10-30 14:06:47 | INFO | tg_app.parser | Найден новый канал: Drag0nM0ther
+2025-10-30 14:06:47 | INFO | tg_app.parser | Старт парсинга канала: SharkTeamleadBot
+2025-10-30 14:06:47 | INFO | httpx | HTTP Request: GET https://t.me/s/SharkTeamleadBot "HTTP/1.1 302 Found"
+2025-10-30 14:06:47 | INFO | httpx | HTTP Request: GET https://t.me/SharkTeamleadBot "HTTP/1.1 200 OK"
+2025-10-30 14:06:47 | INFO | tg_app.parser | Канал SharkTeamleadBot недоступен или не является каналом!
+2025-10-30 14:06:47 | INFO | tg_app.parser | Старт парсинга канала: WHS_XSS_SENATOR
+2025-10-30 14:06:48 | INFO | httpx | HTTP Request: GET https://t.me/s/WHS_XSS_SENATOR "HTTP/1.1 302 Found"
+2025-10-30 14:06:48 | INFO | httpx | HTTP Request: GET https://t.me/WHS_XSS_SENATOR "HTTP/1.1 200 OK"
+2025-10-30 14:06:48 | INFO | tg_app.parser | Канал WHS_XSS_SENATOR недоступен или не является каналом!
+2025-10-30 14:06:48 | INFO | tg_app.parser | Старт парсинга канала: devilcasher
+2025-10-30 14:06:48 | INFO | httpx | HTTP Request: GET https://t.me/s/devilcasher "HTTP/1.1 302 Found"
+2025-10-30 14:06:48 | INFO | httpx | HTTP Request: GET https://t.me/devilcasher "HTTP/1.1 200 OK"
+2025-10-30 14:06:49 | INFO | tg_app.parser | Канал devilcasher недоступен или не является каналом!
+2025-10-30 14:06:49 | INFO | tg_app.parser | Старт парсинга канала: pentester777
+2025-10-30 14:06:49 | INFO | httpx | HTTP Request: GET https://t.me/s/pentester777 "HTTP/1.1 302 Found"
+2025-10-30 14:06:49 | INFO | httpx | HTTP Request: GET https://t.me/pentester777 "HTTP/1.1 200 OK"
+2025-10-30 14:06:49 | INFO | tg_app.parser | Канал pentester777 недоступен или не является каналом!
+2025-10-30 14:06:49 | INFO | tg_app.parser | Старт парсинга канала: blackassa
+2025-10-30 14:06:50 | INFO | httpx | HTTP Request: GET https://t.me/s/blackassa "HTTP/1.1 302 Found"
+2025-10-30 14:06:50 | INFO | httpx | HTTP Request: GET https://t.me/blackassa "HTTP/1.1 200 OK"
+2025-10-30 14:06:50 | INFO | tg_app.parser | Канал blackassa недоступен или не является каналом!
+2025-10-30 14:06:50 | INFO | tg_app.parser | Старт парсинга канала: Drag0nM0ther
+2025-10-30 14:06:50 | INFO | httpx | HTTP Request: GET https://t.me/s/Drag0nM0ther "HTTP/1.1 302 Found"
+2025-10-30 14:06:50 | INFO | httpx | HTTP Request: GET https://t.me/Drag0nM0ther "HTTP/1.1 200 OK"
+2025-10-30 14:06:51 | INFO | tg_app.parser | Канал Drag0nM0ther недоступен или не является каналом!
+2025-10-30 14:53:13 | INFO | tg_app.main | Найдено каналов для парсинга: 1
+2025-10-30 14:53:13 | INFO | tg_app.parser | Найдено каналов для парсинга: 1
+2025-10-30 14:53:13 | INFO | tg_app.parser | Старт парсинга канала: moshennicheskieShemi
+2025-10-30 14:53:14 | INFO | httpx | HTTP Request: GET https://t.me/s/moshennicheskieShemi "HTTP/1.1 200 OK"
+2025-10-30 14:53:15 | INFO | tg_app.parser | Посты канала moshennicheskieShemi спаршены!
+2025-10-30 14:53:15 | INFO | tg_app.parser | Получено постов: 11 | канал: moshennicheskieShemi
+2025-10-30 14:53:15 | INFO | tg_app.parser | Найден новый канал: temkapro999
+2025-10-30 14:53:15 | INFO | tg_app.parser | Найден новый канал: sber_hr_manager
+2025-10-30 14:53:15 | INFO | tg_app.parser | Найден новый канал: SberbankTemshikam
+2025-10-30 14:53:15 | INFO | tg_app.parser | Найден новый канал: sberbank_temshikam_6
+2025-10-30 14:53:15 | INFO | tg_app.parser | Найден новый канал: TVS_TEAM
+2025-10-30 14:53:15 | INFO | tg_app.parser | Найден новый канал: platshit
+2025-10-30 14:53:15 | INFO | tg_app.parser | Старт парсинга канала: temkapro999
+2025-10-30 14:53:15 | INFO | httpx | HTTP Request: GET https://t.me/s/temkapro999 "HTTP/1.1 200 OK"
+2025-10-30 14:53:18 | INFO | tg_app.parser | Посты канала temkapro999 спаршены!
+2025-10-30 14:53:18 | INFO | tg_app.parser | Получено постов: 0 | канал: temkapro999
+2025-10-30 14:53:18 | INFO | tg_app.parser | Старт парсинга канала: sber_hr_manager
+2025-10-30 14:53:18 | INFO | httpx | HTTP Request: GET https://t.me/s/sber_hr_manager "HTTP/1.1 302 Found"
+2025-10-30 14:53:18 | INFO | httpx | HTTP Request: GET https://t.me/sber_hr_manager "HTTP/1.1 200 OK"
+2025-10-30 14:53:19 | INFO | tg_app.parser | Канал sber_hr_manager недоступен или не является каналом!
+2025-10-30 14:53:19 | INFO | tg_app.parser | Старт парсинга канала: SberbankTemshikam
+2025-10-30 14:53:19 | INFO | httpx | HTTP Request: GET https://t.me/s/SberbankTemshikam "HTTP/1.1 200 OK"
+2025-10-30 14:53:21 | INFO | tg_app.parser | Посты канала SberbankTemshikam спаршены!
+2025-10-30 14:53:21 | INFO | tg_app.parser | Получено постов: 8 | канал: SberbankTemshikam
+2025-10-30 14:53:21 | INFO | tg_app.parser | Старт парсинга канала: sberbank_temshikam_6
+2025-10-30 14:53:21 | INFO | httpx | HTTP Request: GET https://t.me/s/sberbank_temshikam_6 "HTTP/1.1 302 Found"
+2025-10-30 14:53:21 | INFO | httpx | HTTP Request: GET https://t.me/sberbank_temshikam_6 "HTTP/1.1 200 OK"
+2025-10-30 14:53:22 | INFO | tg_app.parser | Канал sberbank_temshikam_6 недоступен или не является каналом!
+2025-10-30 14:53:22 | INFO | tg_app.parser | Старт парсинга канала: TVS_TEAM
+2025-10-30 14:53:22 | INFO | httpx | HTTP Request: GET https://t.me/s/TVS_TEAM "HTTP/1.1 200 OK"
+2025-10-30 14:53:23 | INFO | tg_app.parser | Посты канала TVS_TEAM спаршены!
+2025-10-30 14:53:23 | INFO | tg_app.parser | Получено постов: 2 | канал: TVS_TEAM
+2025-10-30 14:53:23 | INFO | tg_app.parser | Старт парсинга канала: platshit
+2025-10-30 14:53:23 | INFO | httpx | HTTP Request: GET https://t.me/s/platshit "HTTP/1.1 200 OK"
+2025-10-30 14:53:24 | INFO | tg_app.parser | Посты канала platshit спаршены!
+2025-10-30 14:53:24 | INFO | tg_app.parser | Получено постов: 2 | канал: platshit
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: SharkTeamleadBot
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: platshitsng
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: WHS_XSS_SENATOR
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: pentester777
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: Drag0nM0ther
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: wallet
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: devilcasher
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: blackassa
+2025-10-30 14:53:24 | INFO | tg_app.parser | Найден новый канал: cocoon
+2025-10-30 14:53:24 | INFO | tg_app.parser | Старт парсинга канала: SharkTeamleadBot
+2025-10-30 14:53:24 | INFO | httpx | HTTP Request: GET https://t.me/s/SharkTeamleadBot "HTTP/1.1 302 Found"
+2025-10-30 14:53:25 | INFO | httpx | HTTP Request: GET https://t.me/SharkTeamleadBot "HTTP/1.1 200 OK"
+2025-10-30 14:53:25 | INFO | tg_app.parser | Канал SharkTeamleadBot недоступен или не является каналом!
+2025-10-30 14:53:25 | INFO | tg_app.parser | Старт парсинга канала: platshitsng
+2025-10-30 14:53:25 | INFO | httpx | HTTP Request: GET https://t.me/s/platshitsng "HTTP/1.1 200 OK"
+2025-10-30 14:53:26 | INFO | tg_app.parser | В канале platshitsng найдено только 17 постов, вместо 20!
+2025-10-30 14:53:26 | INFO | tg_app.parser | Посты канала platshitsng спаршены!
+2025-10-30 14:53:26 | INFO | tg_app.parser | Получено постов: 3 | канал: platshitsng
+2025-10-30 14:53:26 | INFO | tg_app.parser | Старт парсинга канала: WHS_XSS_SENATOR
+2025-10-30 14:53:27 | INFO | httpx | HTTP Request: GET https://t.me/s/WHS_XSS_SENATOR "HTTP/1.1 302 Found"
+2025-10-30 14:53:27 | INFO | httpx | HTTP Request: GET https://t.me/WHS_XSS_SENATOR "HTTP/1.1 200 OK"
+2025-10-30 14:53:27 | INFO | tg_app.parser | Канал WHS_XSS_SENATOR недоступен или не является каналом!
+2025-10-30 14:53:27 | INFO | tg_app.parser | Старт парсинга канала: pentester777
+2025-10-30 14:53:27 | INFO | httpx | HTTP Request: GET https://t.me/s/pentester777 "HTTP/1.1 302 Found"
+2025-10-30 14:53:28 | INFO | httpx | HTTP Request: GET https://t.me/pentester777 "HTTP/1.1 200 OK"
+2025-10-30 14:53:28 | INFO | tg_app.parser | Канал pentester777 недоступен или не является каналом!
+2025-10-30 14:53:28 | INFO | tg_app.parser | Старт парсинга канала: Drag0nM0ther
+2025-10-30 14:53:28 | INFO | httpx | HTTP Request: GET https://t.me/s/Drag0nM0ther "HTTP/1.1 302 Found"
+2025-10-30 14:53:28 | INFO | httpx | HTTP Request: GET https://t.me/Drag0nM0ther "HTTP/1.1 200 OK"
+2025-10-30 14:53:29 | INFO | tg_app.parser | Канал Drag0nM0ther недоступен или не является каналом!
+2025-10-30 14:53:29 | INFO | tg_app.parser | Старт парсинга канала: wallet
+2025-10-30 14:53:29 | INFO | httpx | HTTP Request: GET https://t.me/s/wallet "HTTP/1.1 302 Found"
+2025-10-30 14:53:29 | INFO | httpx | HTTP Request: GET https://t.me/wallet "HTTP/1.1 200 OK"
+2025-10-30 14:53:29 | INFO | tg_app.parser | Канал wallet недоступен или не является каналом!
+2025-10-30 14:53:29 | INFO | tg_app.parser | Старт парсинга канала: devilcasher
+2025-10-30 14:53:30 | INFO | httpx | HTTP Request: GET https://t.me/s/devilcasher "HTTP/1.1 302 Found"
+2025-10-30 14:53:30 | INFO | httpx | HTTP Request: GET https://t.me/devilcasher "HTTP/1.1 200 OK"
+2025-10-30 14:53:30 | INFO | tg_app.parser | Канал devilcasher недоступен или не является каналом!
+2025-10-30 14:53:30 | INFO | tg_app.parser | Старт парсинга канала: blackassa
+2025-10-30 14:53:30 | INFO | httpx | HTTP Request: GET https://t.me/s/blackassa "HTTP/1.1 302 Found"
+2025-10-30 14:53:30 | INFO | httpx | HTTP Request: GET https://t.me/blackassa "HTTP/1.1 200 OK"
+2025-10-30 14:53:31 | INFO | tg_app.parser | Канал blackassa недоступен или не является каналом!
+2025-10-30 14:53:31 | INFO | tg_app.parser | Старт парсинга канала: cocoon
+2025-10-30 14:53:31 | INFO | httpx | HTTP Request: GET https://t.me/s/cocoon "HTTP/1.1 200 OK"
+2025-10-30 14:53:35 | INFO | tg_app.parser | Посты канала cocoon спаршены!
+2025-10-30 14:53:35 | INFO | tg_app.parser | Получено постов: 0 | канал: cocoon
+2025-10-30 15:08:42 | INFO | tg_app.main | Найдено каналов для парсинга: 7
+2025-10-30 15:08:42 | INFO | tg_app.parser | Найдено каналов для парсинга: 7
+2025-10-30 15:08:42 | INFO | tg_app.parser | Старт парсинга канала: narodnyj_proekt
+2025-10-30 15:08:43 | INFO | httpx | HTTP Request: GET https://t.me/s/narodnyj_proekt "HTTP/1.1 200 OK"
+2025-10-30 15:08:48 | INFO | tg_app.parser | Посты канала narodnyj_proekt спаршены!
+2025-10-30 15:08:48 | INFO | tg_app.parser | Получено постов: 7 | канал: narodnyj_proekt
+2025-10-30 15:08:48 | INFO | tg_app.parser | Старт парсинга канала: temch_i_k
+2025-10-30 15:08:49 | INFO | httpx | HTTP Request: GET https://t.me/s/temch_i_k "HTTP/1.1 200 OK"
+2025-10-30 15:08:50 | INFO | tg_app.parser | Посты канала temch_i_k спаршены!
+2025-10-30 15:08:50 | INFO | tg_app.parser | Получено постов: 5 | канал: temch_i_k
+2025-10-30 15:08:50 | INFO | tg_app.parser | Старт парсинга канала: abuzclubs
+2025-10-30 15:08:51 | INFO | httpx | HTTP Request: GET https://t.me/s/abuzclubs "HTTP/1.1 200 OK"
+2025-10-30 15:08:53 | INFO | tg_app.parser | Посты канала abuzclubs спаршены!
+2025-10-30 15:08:53 | INFO | tg_app.parser | Получено постов: 2 | канал: abuzclubs
+2025-10-30 15:08:53 | INFO | tg_app.parser | Старт парсинга канала: blackbox_channel
+2025-10-30 15:08:54 | INFO | httpx | HTTP Request: GET https://t.me/s/blackbox_channel "HTTP/1.1 200 OK"
+2025-10-30 15:08:55 | INFO | tg_app.parser | Посты канала blackbox_channel спаршены!
+2025-10-30 15:08:55 | INFO | tg_app.parser | Получено постов: 0 | канал: blackbox_channel
+2025-10-30 15:08:55 | INFO | tg_app.parser | Старт парсинга канала: bankiclub
+2025-10-30 15:08:56 | INFO | httpx | HTTP Request: GET https://t.me/s/bankiclub "HTTP/1.1 200 OK"
+2025-10-30 15:08:58 | INFO | tg_app.parser | Посты канала bankiclub спаршены!
+2025-10-30 15:08:58 | INFO | tg_app.parser | Получено постов: 19 | канал: bankiclub
+2025-10-30 15:08:58 | INFO | tg_app.parser | Старт парсинга канала: hranidengi
+2025-10-30 15:08:59 | INFO | httpx | HTTP Request: GET https://t.me/s/hranidengi "HTTP/1.1 200 OK"
+2025-10-30 15:09:01 | INFO | tg_app.parser | Посты канала hranidengi спаршены!
+2025-10-30 15:09:01 | INFO | tg_app.parser | Получено постов: 13 | канал: hranidengi
+2025-10-30 15:09:01 | INFO | tg_app.parser | Старт парсинга канала: t_mamont
+2025-10-30 15:09:02 | INFO | httpx | HTTP Request: GET https://t.me/s/t_mamont "HTTP/1.1 200 OK"
+2025-10-30 15:09:04 | INFO | tg_app.parser | Посты канала t_mamont спаршены!
+2025-10-30 15:09:04 | INFO | tg_app.parser | Получено постов: 0 | канал: t_mamont
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: abuzclubss
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: podkrilombankira_bot
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: starsy_zarabotox_bot?start=1076748204
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: FinPodbor_Chat
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: Random
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: mestniiadmin
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: nft
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: StarsovEarnBot?start=awXeUiJ6i
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: flamestarsbot?start=1076748204
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: hdcomment
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: KapiKesh
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: AbuzClubs
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: NFT_frina
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: smsmmnt_bot?start=l_hak1dar025
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: GetVPN_xbot?start=ref1076748204
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: narodnyjbankir_chat
+2025-10-30 15:09:04 | INFO | tg_app.parser | Найден новый канал: mestnyitemchik
+2025-10-30 15:09:04 | INFO | tg_app.parser | Старт парсинга канала: abuzclubss
+2025-10-30 15:09:04 | INFO | httpx | HTTP Request: GET https://t.me/s/abuzclubss "HTTP/1.1 302 Found"
+2025-10-30 15:09:04 | INFO | httpx | HTTP Request: GET https://t.me/abuzclubss "HTTP/1.1 200 OK"
+2025-10-30 15:09:04 | INFO | tg_app.parser | Канал abuzclubss недоступен или не является каналом!
+2025-10-30 15:09:04 | INFO | tg_app.parser | Старт парсинга канала: podkrilombankira_bot
+2025-10-30 15:09:05 | INFO | httpx | HTTP Request: GET https://t.me/s/podkrilombankira_bot "HTTP/1.1 302 Found"
+2025-10-30 15:09:05 | INFO | httpx | HTTP Request: GET https://t.me/podkrilombankira_bot "HTTP/1.1 200 OK"
+2025-10-30 15:09:05 | INFO | tg_app.parser | Канал podkrilombankira_bot недоступен или не является каналом!
+2025-10-30 15:09:05 | INFO | tg_app.parser | Старт парсинга канала: starsy_zarabotox_bot?start=1076748204
+2025-10-30 15:09:05 | INFO | httpx | HTTP Request: GET https://t.me/s/starsy_zarabotox_bot?start=1076748204 "HTTP/1.1 302 Found"
+2025-10-30 15:09:05 | INFO | httpx | HTTP Request: GET https://t.me/starsy_zarabotox_bot "HTTP/1.1 200 OK"
+2025-10-30 15:09:06 | INFO | tg_app.parser | Канал starsy_zarabotox_bot?start=1076748204 недоступен или не является каналом!
+2025-10-30 15:09:06 | INFO | tg_app.parser | Старт парсинга канала: FinPodbor_Chat
+2025-10-30 15:09:06 | INFO | httpx | HTTP Request: GET https://t.me/s/FinPodbor_Chat "HTTP/1.1 302 Found"
+2025-10-30 15:09:06 | INFO | httpx | HTTP Request: GET https://t.me/FinPodbor_Chat "HTTP/1.1 200 OK"
+2025-10-30 15:09:06 | INFO | tg_app.parser | Канал FinPodbor_Chat недоступен или не является каналом!
+2025-10-30 15:09:06 | INFO | tg_app.parser | Старт парсинга канала: Random
+2025-10-30 15:09:07 | INFO | httpx | HTTP Request: GET https://t.me/s/Random "HTTP/1.1 302 Found"
+2025-10-30 15:09:07 | INFO | httpx | HTTP Request: GET https://t.me/Random "HTTP/1.1 200 OK"
+2025-10-30 15:09:07 | INFO | tg_app.parser | Канал Random недоступен или не является каналом!
+2025-10-30 15:09:07 | INFO | tg_app.parser | Старт парсинга канала: mestniiadmin
+2025-10-30 15:09:07 | INFO | httpx | HTTP Request: GET https://t.me/s/mestniiadmin "HTTP/1.1 302 Found"
+2025-10-30 15:09:07 | INFO | httpx | HTTP Request: GET https://t.me/mestniiadmin "HTTP/1.1 200 OK"
+2025-10-30 15:09:08 | INFO | tg_app.parser | Канал mestniiadmin недоступен или не является каналом!
+2025-10-30 15:09:08 | INFO | tg_app.parser | Старт парсинга канала: nft
+2025-10-30 15:09:08 | INFO | httpx | HTTP Request: GET https://t.me/s/nft "HTTP/1.1 200 OK"
+2025-10-30 15:09:16 | INFO | tg_app.parser | Посты канала nft спаршены!
+2025-10-30 15:09:16 | INFO | tg_app.parser | Получено постов: 0 | канал: nft
+2025-10-30 15:09:16 | INFO | tg_app.parser | Старт парсинга канала: StarsovEarnBot?start=awXeUiJ6i
+2025-10-30 15:09:16 | INFO | httpx | HTTP Request: GET https://t.me/s/StarsovEarnBot?start=awXeUiJ6i "HTTP/1.1 302 Found"
+2025-10-30 15:09:16 | INFO | httpx | HTTP Request: GET https://t.me/StarsovEarnBot "HTTP/1.1 200 OK"
+2025-10-30 15:09:16 | INFO | tg_app.parser | Канал StarsovEarnBot?start=awXeUiJ6i недоступен или не является каналом!
+2025-10-30 15:09:16 | INFO | tg_app.parser | Старт парсинга канала: flamestarsbot?start=1076748204
+2025-10-30 15:09:16 | INFO | httpx | HTTP Request: GET https://t.me/s/flamestarsbot?start=1076748204 "HTTP/1.1 302 Found"
+2025-10-30 15:09:17 | INFO | httpx | HTTP Request: GET https://t.me/flamestarsbot "HTTP/1.1 200 OK"
+2025-10-30 15:09:17 | INFO | tg_app.parser | Канал flamestarsbot?start=1076748204 недоступен или не является каналом!
+2025-10-30 15:09:17 | INFO | tg_app.parser | Старт парсинга канала: hdcomment
+2025-10-30 15:09:17 | INFO | httpx | HTTP Request: GET https://t.me/s/hdcomment "HTTP/1.1 302 Found"
+2025-10-30 15:09:17 | INFO | httpx | HTTP Request: GET https://t.me/hdcomment "HTTP/1.1 200 OK"
+2025-10-30 15:09:18 | INFO | tg_app.parser | Канал hdcomment недоступен или не является каналом!
+2025-10-30 15:09:18 | INFO | tg_app.parser | Старт парсинга канала: KapiKesh
+2025-10-30 15:09:18 | INFO | httpx | HTTP Request: GET https://t.me/s/KapiKesh "HTTP/1.1 200 OK"
+2025-10-30 15:09:19 | INFO | tg_app.parser | Посты канала KapiKesh спаршены!
+2025-10-30 15:09:19 | INFO | tg_app.parser | Получено постов: 4 | канал: KapiKesh
+2025-10-30 15:09:19 | INFO | tg_app.parser | Старт парсинга канала: AbuzClubs
+2025-10-30 15:09:19 | INFO | httpx | HTTP Request: GET https://t.me/s/AbuzClubs "HTTP/1.1 200 OK"
+2025-10-30 15:09:21 | INFO | tg_app.parser | Посты канала AbuzClubs спаршены!
+2025-10-30 15:09:21 | INFO | tg_app.parser | Получено постов: 2 | канал: AbuzClubs
+2025-10-30 15:09:21 | INFO | tg_app.parser | Старт парсинга канала: NFT_frina
+2025-10-30 15:09:22 | INFO | httpx | HTTP Request: GET https://t.me/s/NFT_frina "HTTP/1.1 200 OK"
+2025-10-30 15:09:24 | INFO | tg_app.parser | Посты канала NFT_frina спаршены!
+2025-10-30 15:09:24 | INFO | tg_app.parser | Получено постов: 0 | канал: NFT_frina
+2025-10-30 15:09:24 | INFO | tg_app.parser | Старт парсинга канала: smsmmnt_bot?start=l_hak1dar025
+2025-10-30 15:09:24 | INFO | httpx | HTTP Request: GET https://t.me/s/smsmmnt_bot?start=l_hak1dar025 "HTTP/1.1 302 Found"
+2025-10-30 15:09:24 | INFO | httpx | HTTP Request: GET https://t.me/smsmmnt_bot "HTTP/1.1 200 OK"
+2025-10-30 15:09:25 | INFO | tg_app.parser | Канал smsmmnt_bot?start=l_hak1dar025 недоступен или не является каналом!
+2025-10-30 15:09:25 | INFO | tg_app.parser | Старт парсинга канала: GetVPN_xbot?start=ref1076748204
+2025-10-30 15:09:25 | INFO | httpx | HTTP Request: GET https://t.me/s/GetVPN_xbot?start=ref1076748204 "HTTP/1.1 302 Found"
+2025-10-30 15:09:25 | INFO | httpx | HTTP Request: GET https://t.me/GetVPN_xbot "HTTP/1.1 200 OK"
+2025-10-30 15:09:25 | INFO | tg_app.parser | Канал GetVPN_xbot?start=ref1076748204 недоступен или не является каналом!
+2025-10-30 15:09:25 | INFO | tg_app.parser | Старт парсинга канала: narodnyjbankir_chat
+2025-10-30 15:09:26 | INFO | httpx | HTTP Request: GET https://t.me/s/narodnyjbankir_chat "HTTP/1.1 302 Found"
+2025-10-30 15:09:26 | INFO | httpx | HTTP Request: GET https://t.me/narodnyjbankir_chat "HTTP/1.1 200 OK"
+2025-10-30 15:09:26 | INFO | tg_app.parser | Канал narodnyjbankir_chat недоступен или не является каналом!
+2025-10-30 15:09:26 | INFO | tg_app.parser | Старт парсинга канала: mestnyitemchik
+2025-10-30 15:09:26 | INFO | httpx | HTTP Request: GET https://t.me/s/mestnyitemchik "HTTP/1.1 302 Found"
+2025-10-30 15:09:26 | INFO | httpx | HTTP Request: GET https://t.me/mestnyitemchik "HTTP/1.1 200 OK"
+2025-10-30 15:09:27 | INFO | tg_app.parser | Канал mestnyitemchik недоступен или не является каналом!
+2025-10-30 15:12:25 | INFO | tg_app.main | Найдено каналов для парсинга: 11
+2025-10-30 15:12:25 | INFO | tg_app.parser | Найдено каналов для парсинга: 11
+2025-10-30 15:12:25 | INFO | tg_app.parser | Старт парсинга канала: temch_i_k
+2025-10-30 15:12:26 | INFO | httpx | HTTP Request: GET https://t.me/s/temch_i_k "HTTP/1.1 200 OK"
+2025-10-30 15:12:28 | INFO | tg_app.parser | Посты канала temch_i_k спаршены!
+2025-10-30 15:12:28 | INFO | tg_app.parser | Получено постов: 7 | канал: temch_i_k
+2025-10-30 15:12:28 | INFO | tg_app.parser | Старт парсинга канала: hranidengi
+2025-10-30 15:12:29 | INFO | httpx | HTTP Request: GET https://t.me/s/hranidengi "HTTP/1.1 200 OK"
+2025-10-30 15:12:32 | INFO | tg_app.parser | Посты канала hranidengi спаршены!
+2025-10-30 15:12:32 | INFO | tg_app.parser | Получено постов: 28 | канал: hranidengi
+2025-10-30 15:12:32 | INFO | tg_app.parser | Старт парсинга канала: abuzclubs
+2025-10-30 15:12:33 | INFO | httpx | HTTP Request: GET https://t.me/s/abuzclubs "HTTP/1.1 200 OK"
+2025-10-30 15:12:36 | INFO | tg_app.parser | Посты канала abuzclubs спаршены!
+2025-10-30 15:12:36 | INFO | tg_app.parser | Получено постов: 4 | канал: abuzclubs
+2025-10-30 15:12:36 | INFO | tg_app.parser | Старт парсинга канала: nft
+2025-10-30 15:12:36 | INFO | httpx | HTTP Request: GET https://t.me/s/nft "HTTP/1.1 200 OK"
+2025-10-30 15:12:51 | INFO | tg_app.parser | Посты канала nft спаршены!
+2025-10-30 15:12:51 | INFO | tg_app.parser | Получено постов: 0 | канал: nft
+2025-10-30 15:12:51 | INFO | tg_app.parser | Старт парсинга канала: t_mamont
+2025-10-30 15:12:52 | INFO | httpx | HTTP Request: GET https://t.me/s/t_mamont "HTTP/1.1 200 OK"
+2025-10-30 15:12:55 | INFO | tg_app.parser | Посты канала t_mamont спаршены!
+2025-10-30 15:12:55 | INFO | tg_app.parser | Получено постов: 0 | канал: t_mamont
+2025-10-30 15:12:55 | INFO | tg_app.parser | Старт парсинга канала: bankiclub
+2025-10-30 15:12:55 | INFO | httpx | HTTP Request: GET https://t.me/s/bankiclub "HTTP/1.1 200 OK"
+2025-10-30 15:13:00 | INFO | tg_app.parser | Посты канала bankiclub спаршены!
+2025-10-30 15:13:00 | INFO | tg_app.parser | Получено постов: 37 | канал: bankiclub
+2025-10-30 15:13:00 | INFO | tg_app.parser | Старт парсинга канала: KapiKesh
+2025-10-30 15:13:00 | INFO | httpx | HTTP Request: GET https://t.me/s/KapiKesh "HTTP/1.1 200 OK"
+2025-10-30 15:13:02 | INFO | tg_app.parser | Посты канала KapiKesh спаршены!
+2025-10-30 15:13:02 | INFO | tg_app.parser | Получено постов: 5 | канал: KapiKesh
+2025-10-30 15:13:02 | INFO | tg_app.parser | Старт парсинга канала: blackbox_channel
+2025-10-30 15:13:03 | INFO | httpx | HTTP Request: GET https://t.me/s/blackbox_channel "HTTP/1.1 200 OK"
+2025-10-30 15:13:05 | INFO | tg_app.parser | Посты канала blackbox_channel спаршены!
+2025-10-30 15:13:05 | INFO | tg_app.parser | Получено постов: 2 | канал: blackbox_channel
+2025-10-30 15:13:05 | INFO | tg_app.parser | Старт парсинга канала: AbuzClubs
+2025-10-30 15:13:06 | INFO | httpx | HTTP Request: GET https://t.me/s/AbuzClubs "HTTP/1.1 200 OK"
+2025-10-30 15:13:09 | INFO | tg_app.parser | Посты канала AbuzClubs спаршены!
+2025-10-30 15:13:09 | INFO | tg_app.parser | Получено постов: 4 | канал: AbuzClubs
+2025-10-30 15:13:09 | INFO | tg_app.parser | Старт парсинга канала: narodnyj_proekt
+2025-10-30 15:13:09 | INFO | httpx | HTTP Request: GET https://t.me/s/narodnyj_proekt "HTTP/1.1 200 OK"
+2025-10-30 15:13:20 | INFO | tg_app.parser | Посты канала narodnyj_proekt спаршены!
+2025-10-30 15:13:20 | INFO | tg_app.parser | Получено постов: 14 | канал: narodnyj_proekt
+2025-10-30 15:13:20 | INFO | tg_app.parser | Старт парсинга канала: NFT_frina
+2025-10-30 15:13:20 | INFO | httpx | HTTP Request: GET https://t.me/s/NFT_frina "HTTP/1.1 200 OK"
+2025-10-30 15:13:23 | INFO | tg_app.parser | Посты канала NFT_frina спаршены!
+2025-10-30 15:13:23 | INFO | tg_app.parser | Получено постов: 0 | канал: NFT_frina
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: tmamont
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: FinPodbor_Chat
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: hdcomment
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: FastSMSpro_Bot?start=l_hakim
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: mestniiadmin
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: ABUZCLUBBOT_BOT
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: CartWinBot?start=c_e7dfa67e-f696-4925-8c9c-a82396757978
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: CartWinBot?start=1076748204
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: wallet
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: podkrilombankira_bot
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: cpa_rumors
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: GetVPN_xbot?start=ref1076748204
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: StarsovEarnBot?start=awXeUiJ6i
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: Angedaniyapro_bot
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: black_list_traffic
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: Random
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: narodnyjbankir_chat
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: content_tm_bot
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: smsmmnt_bot?start=l_hak1dar020
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: hak1dar
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: re_fee_bot?start=tEsRDpm
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: mestnyitemchik
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: VPNo4ka_Robot
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: spambot
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: Angedaniya
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: abuzclubss
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: flamestarsbot?start=1076748204
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: starsy_zarabotox_bot?start=1076748204
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: cpa_love
+2025-10-30 15:13:23 | INFO | tg_app.parser | Найден новый канал: smsmmnt_bot?start=l_hak1dar025
+2025-10-30 15:13:23 | INFO | tg_app.parser | Старт парсинга канала: tmamont
+2025-10-30 15:13:24 | INFO | httpx | HTTP Request: GET https://t.me/s/tmamont "HTTP/1.1 200 OK"
+2025-10-30 15:13:27 | INFO | tg_app.parser | Посты канала tmamont спаршены!
+2025-10-30 15:13:27 | INFO | tg_app.parser | Получено постов: 4 | канал: tmamont
+2025-10-30 15:13:27 | INFO | tg_app.parser | Старт парсинга канала: FinPodbor_Chat
+2025-10-30 15:13:27 | INFO | httpx | HTTP Request: GET https://t.me/s/FinPodbor_Chat "HTTP/1.1 302 Found"
+2025-10-30 15:13:27 | INFO | httpx | HTTP Request: GET https://t.me/FinPodbor_Chat "HTTP/1.1 200 OK"
+2025-10-30 15:13:27 | INFO | tg_app.parser | Канал FinPodbor_Chat недоступен или не является каналом!
+2025-10-30 15:13:27 | INFO | tg_app.parser | Старт парсинга канала: hdcomment
+2025-10-30 15:13:28 | INFO | httpx | HTTP Request: GET https://t.me/s/hdcomment "HTTP/1.1 302 Found"
+2025-10-30 15:13:28 | INFO | httpx | HTTP Request: GET https://t.me/hdcomment "HTTP/1.1 200 OK"
+2025-10-30 15:13:28 | INFO | tg_app.parser | Канал hdcomment недоступен или не является каналом!
+2025-10-30 15:13:28 | INFO | tg_app.parser | Старт парсинга канала: FastSMSpro_Bot?start=l_hakim
+2025-10-30 15:13:28 | INFO | httpx | HTTP Request: GET https://t.me/s/FastSMSpro_Bot?start=l_hakim "HTTP/1.1 302 Found"
+2025-10-30 15:13:28 | INFO | httpx | HTTP Request: GET https://t.me/FastSMSpro_Bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:29 | INFO | tg_app.parser | Канал FastSMSpro_Bot?start=l_hakim недоступен или не является каналом!
+2025-10-30 15:13:29 | INFO | tg_app.parser | Старт парсинга канала: mestniiadmin
+2025-10-30 15:13:29 | INFO | httpx | HTTP Request: GET https://t.me/s/mestniiadmin "HTTP/1.1 302 Found"
+2025-10-30 15:13:29 | INFO | httpx | HTTP Request: GET https://t.me/mestniiadmin "HTTP/1.1 200 OK"
+2025-10-30 15:13:29 | INFO | tg_app.parser | Канал mestniiadmin недоступен или не является каналом!
+2025-10-30 15:13:29 | INFO | tg_app.parser | Старт парсинга канала: ABUZCLUBBOT_BOT
+2025-10-30 15:13:30 | INFO | httpx | HTTP Request: GET https://t.me/s/ABUZCLUBBOT_BOT "HTTP/1.1 302 Found"
+2025-10-30 15:13:30 | INFO | httpx | HTTP Request: GET https://t.me/ABUZCLUBBOT_BOT "HTTP/1.1 200 OK"
+2025-10-30 15:13:30 | INFO | tg_app.parser | Канал ABUZCLUBBOT_BOT недоступен или не является каналом!
+2025-10-30 15:13:30 | INFO | tg_app.parser | Старт парсинга канала: CartWinBot?start=c_e7dfa67e-f696-4925-8c9c-a82396757978
+2025-10-30 15:13:30 | INFO | httpx | HTTP Request: GET https://t.me/s/CartWinBot?start=c_e7dfa67e-f696-4925-8c9c-a82396757978 "HTTP/1.1 302 Found"
+2025-10-30 15:13:31 | INFO | httpx | HTTP Request: GET https://t.me/CartWinBot "HTTP/1.1 200 OK"
+2025-10-30 15:13:31 | INFO | tg_app.parser | Канал CartWinBot?start=c_e7dfa67e-f696-4925-8c9c-a82396757978 недоступен или не является каналом!
+2025-10-30 15:13:31 | INFO | tg_app.parser | Старт парсинга канала: CartWinBot?start=1076748204
+2025-10-30 15:13:31 | INFO | httpx | HTTP Request: GET https://t.me/s/CartWinBot?start=1076748204 "HTTP/1.1 302 Found"
+2025-10-30 15:13:31 | INFO | httpx | HTTP Request: GET https://t.me/CartWinBot "HTTP/1.1 200 OK"
+2025-10-30 15:13:32 | INFO | tg_app.parser | Канал CartWinBot?start=1076748204 недоступен или не является каналом!
+2025-10-30 15:13:32 | INFO | tg_app.parser | Старт парсинга канала: wallet
+2025-10-30 15:13:32 | INFO | httpx | HTTP Request: GET https://t.me/s/wallet "HTTP/1.1 302 Found"
+2025-10-30 15:13:32 | INFO | httpx | HTTP Request: GET https://t.me/wallet "HTTP/1.1 200 OK"
+2025-10-30 15:13:32 | INFO | tg_app.parser | Канал wallet недоступен или не является каналом!
+2025-10-30 15:13:32 | INFO | tg_app.parser | Старт парсинга канала: podkrilombankira_bot
+2025-10-30 15:13:33 | INFO | httpx | HTTP Request: GET https://t.me/s/podkrilombankira_bot "HTTP/1.1 302 Found"
+2025-10-30 15:13:33 | INFO | httpx | HTTP Request: GET https://t.me/podkrilombankira_bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:33 | INFO | tg_app.parser | Канал podkrilombankira_bot недоступен или не является каналом!
+2025-10-30 15:13:33 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-10-30 15:13:33 | INFO | httpx | HTTP Request: GET https://t.me/s/cpa_rumors "HTTP/1.1 200 OK"
+2025-10-30 15:13:37 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-10-30 15:13:37 | INFO | tg_app.parser | Получено постов: 0 | канал: cpa_rumors
+2025-10-30 15:13:37 | INFO | tg_app.parser | Старт парсинга канала: GetVPN_xbot?start=ref1076748204
+2025-10-30 15:13:37 | INFO | httpx | HTTP Request: GET https://t.me/s/GetVPN_xbot?start=ref1076748204 "HTTP/1.1 302 Found"
+2025-10-30 15:13:37 | INFO | httpx | HTTP Request: GET https://t.me/GetVPN_xbot "HTTP/1.1 200 OK"
+2025-10-30 15:13:38 | INFO | tg_app.parser | Канал GetVPN_xbot?start=ref1076748204 недоступен или не является каналом!
+2025-10-30 15:13:38 | INFO | tg_app.parser | Старт парсинга канала: StarsovEarnBot?start=awXeUiJ6i
+2025-10-30 15:13:38 | INFO | httpx | HTTP Request: GET https://t.me/s/StarsovEarnBot?start=awXeUiJ6i "HTTP/1.1 302 Found"
+2025-10-30 15:13:38 | INFO | httpx | HTTP Request: GET https://t.me/StarsovEarnBot "HTTP/1.1 200 OK"
+2025-10-30 15:13:39 | INFO | tg_app.parser | Канал StarsovEarnBot?start=awXeUiJ6i недоступен или не является каналом!
+2025-10-30 15:13:39 | INFO | tg_app.parser | Старт парсинга канала: Angedaniyapro_bot
+2025-10-30 15:13:39 | INFO | httpx | HTTP Request: GET https://t.me/s/Angedaniyapro_bot "HTTP/1.1 302 Found"
+2025-10-30 15:13:39 | INFO | httpx | HTTP Request: GET https://t.me/Angedaniyapro_bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:39 | INFO | tg_app.parser | Канал Angedaniyapro_bot недоступен или не является каналом!
+2025-10-30 15:13:39 | INFO | tg_app.parser | Старт парсинга канала: black_list_traffic
+2025-10-30 15:13:40 | INFO | httpx | HTTP Request: GET https://t.me/s/black_list_traffic "HTTP/1.1 200 OK"
+2025-10-30 15:13:44 | INFO | tg_app.parser | Посты канала black_list_traffic спаршены!
+2025-10-30 15:13:44 | INFO | tg_app.parser | Получено постов: 0 | канал: black_list_traffic
+2025-10-30 15:13:44 | INFO | tg_app.parser | Старт парсинга канала: Random
+2025-10-30 15:13:45 | INFO | httpx | HTTP Request: GET https://t.me/s/Random "HTTP/1.1 302 Found"
+2025-10-30 15:13:45 | INFO | httpx | HTTP Request: GET https://t.me/Random "HTTP/1.1 200 OK"
+2025-10-30 15:13:45 | INFO | tg_app.parser | Канал Random недоступен или не является каналом!
+2025-10-30 15:13:45 | INFO | tg_app.parser | Старт парсинга канала: narodnyjbankir_chat
+2025-10-30 15:13:45 | INFO | httpx | HTTP Request: GET https://t.me/s/narodnyjbankir_chat "HTTP/1.1 302 Found"
+2025-10-30 15:13:45 | INFO | httpx | HTTP Request: GET https://t.me/narodnyjbankir_chat "HTTP/1.1 200 OK"
+2025-10-30 15:13:46 | INFO | tg_app.parser | Канал narodnyjbankir_chat недоступен или не является каналом!
+2025-10-30 15:13:46 | INFO | tg_app.parser | Старт парсинга канала: content_tm_bot
+2025-10-30 15:13:46 | INFO | httpx | HTTP Request: GET https://t.me/s/content_tm_bot "HTTP/1.1 302 Found"
+2025-10-30 15:13:46 | INFO | httpx | HTTP Request: GET https://t.me/content_tm_bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:47 | INFO | tg_app.parser | Канал content_tm_bot недоступен или не является каналом!
+2025-10-30 15:13:47 | INFO | tg_app.parser | Старт парсинга канала: smsmmnt_bot?start=l_hak1dar020
+2025-10-30 15:13:47 | INFO | httpx | HTTP Request: GET https://t.me/s/smsmmnt_bot?start=l_hak1dar020 "HTTP/1.1 302 Found"
+2025-10-30 15:13:47 | INFO | httpx | HTTP Request: GET https://t.me/smsmmnt_bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:47 | INFO | tg_app.parser | Канал smsmmnt_bot?start=l_hak1dar020 недоступен или не является каналом!
+2025-10-30 15:13:47 | INFO | tg_app.parser | Старт парсинга канала: hak1dar
+2025-10-30 15:13:48 | INFO | httpx | HTTP Request: GET https://t.me/s/hak1dar "HTTP/1.1 302 Found"
+2025-10-30 15:13:48 | INFO | httpx | HTTP Request: GET https://t.me/hak1dar "HTTP/1.1 200 OK"
+2025-10-30 15:13:48 | INFO | tg_app.parser | Канал hak1dar недоступен или не является каналом!
+2025-10-30 15:13:48 | INFO | tg_app.parser | Старт парсинга канала: re_fee_bot?start=tEsRDpm
+2025-10-30 15:13:48 | INFO | httpx | HTTP Request: GET https://t.me/s/re_fee_bot?start=tEsRDpm "HTTP/1.1 302 Found"
+2025-10-30 15:13:48 | INFO | httpx | HTTP Request: GET https://t.me/re_fee_bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:49 | INFO | tg_app.parser | Канал re_fee_bot?start=tEsRDpm недоступен или не является каналом!
+2025-10-30 15:13:49 | INFO | tg_app.parser | Старт парсинга канала: mestnyitemchik
+2025-10-30 15:13:49 | INFO | httpx | HTTP Request: GET https://t.me/s/mestnyitemchik "HTTP/1.1 302 Found"
+2025-10-30 15:13:49 | INFO | httpx | HTTP Request: GET https://t.me/mestnyitemchik "HTTP/1.1 200 OK"
+2025-10-30 15:13:49 | INFO | tg_app.parser | Канал mestnyitemchik недоступен или не является каналом!
+2025-10-30 15:13:49 | INFO | tg_app.parser | Старт парсинга канала: VPNo4ka_Robot
+2025-10-30 15:13:50 | INFO | httpx | HTTP Request: GET https://t.me/s/VPNo4ka_Robot "HTTP/1.1 302 Found"
+2025-10-30 15:13:50 | INFO | httpx | HTTP Request: GET https://t.me/VPNo4ka_Robot "HTTP/1.1 200 OK"
+2025-10-30 15:13:50 | INFO | tg_app.parser | Канал VPNo4ka_Robot недоступен или не является каналом!
+2025-10-30 15:13:50 | INFO | tg_app.parser | Старт парсинга канала: spambot
+2025-10-30 15:13:51 | INFO | httpx | HTTP Request: GET https://t.me/s/spambot "HTTP/1.1 302 Found"
+2025-10-30 15:13:51 | INFO | httpx | HTTP Request: GET https://t.me/spambot "HTTP/1.1 200 OK"
+2025-10-30 15:13:51 | INFO | tg_app.parser | Канал spambot недоступен или не является каналом!
+2025-10-30 15:13:51 | INFO | tg_app.parser | Старт парсинга канала: Angedaniya
+2025-10-30 15:13:51 | INFO | httpx | HTTP Request: GET https://t.me/s/Angedaniya "HTTP/1.1 302 Found"
+2025-10-30 15:13:51 | INFO | httpx | HTTP Request: GET https://t.me/Angedaniya "HTTP/1.1 200 OK"
+2025-10-30 15:13:52 | INFO | tg_app.parser | Канал Angedaniya недоступен или не является каналом!
+2025-10-30 15:13:52 | INFO | tg_app.parser | Старт парсинга канала: abuzclubss
+2025-10-30 15:13:52 | INFO | httpx | HTTP Request: GET https://t.me/s/abuzclubss "HTTP/1.1 302 Found"
+2025-10-30 15:13:52 | INFO | httpx | HTTP Request: GET https://t.me/abuzclubss "HTTP/1.1 200 OK"
+2025-10-30 15:13:52 | INFO | tg_app.parser | Канал abuzclubss недоступен или не является каналом!
+2025-10-30 15:13:52 | INFO | tg_app.parser | Старт парсинга канала: flamestarsbot?start=1076748204
+2025-10-30 15:13:53 | INFO | httpx | HTTP Request: GET https://t.me/s/flamestarsbot?start=1076748204 "HTTP/1.1 302 Found"
+2025-10-30 15:13:53 | INFO | httpx | HTTP Request: GET https://t.me/flamestarsbot "HTTP/1.1 200 OK"
+2025-10-30 15:13:53 | INFO | tg_app.parser | Канал flamestarsbot?start=1076748204 недоступен или не является каналом!
+2025-10-30 15:13:53 | INFO | tg_app.parser | Старт парсинга канала: starsy_zarabotox_bot?start=1076748204
+2025-10-30 15:13:53 | INFO | httpx | HTTP Request: GET https://t.me/s/starsy_zarabotox_bot?start=1076748204 "HTTP/1.1 302 Found"
+2025-10-30 15:13:54 | INFO | httpx | HTTP Request: GET https://t.me/starsy_zarabotox_bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:54 | INFO | tg_app.parser | Канал starsy_zarabotox_bot?start=1076748204 недоступен или не является каналом!
+2025-10-30 15:13:54 | INFO | tg_app.parser | Старт парсинга канала: cpa_love
+2025-10-30 15:13:54 | INFO | httpx | HTTP Request: GET https://t.me/s/cpa_love "HTTP/1.1 200 OK"
+2025-10-30 15:13:57 | INFO | tg_app.parser | Посты канала cpa_love спаршены!
+2025-10-30 15:13:57 | INFO | tg_app.parser | Получено постов: 0 | канал: cpa_love
+2025-10-30 15:13:57 | INFO | tg_app.parser | Старт парсинга канала: smsmmnt_bot?start=l_hak1dar025
+2025-10-30 15:13:57 | INFO | httpx | HTTP Request: GET https://t.me/s/smsmmnt_bot?start=l_hak1dar025 "HTTP/1.1 302 Found"
+2025-10-30 15:13:57 | INFO | httpx | HTTP Request: GET https://t.me/smsmmnt_bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:58 | INFO | tg_app.parser | Канал smsmmnt_bot?start=l_hak1dar025 недоступен или не является каналом!
+2025-10-30 15:13:58 | INFO | tg_app.parser | Найден новый канал: Probiv_o4ka_robot?start=_ref_juG9DH_uKhb7p
+2025-10-30 15:13:58 | INFO | tg_app.parser | Найден новый канал: Skubidu_bot
+2025-10-30 15:13:58 | INFO | tg_app.parser | Найден новый канал: tg_molot
+2025-10-30 15:13:58 | INFO | tg_app.parser | Найден новый канал: rock_stars_bot
+2025-10-30 15:13:58 | INFO | tg_app.parser | Найден новый канал: rock_stars_bot?start=fnal1PBPmX
+2025-10-30 15:13:58 | INFO | tg_app.parser | Старт парсинга канала: Probiv_o4ka_robot?start=_ref_juG9DH_uKhb7p
+2025-10-30 15:13:58 | INFO | httpx | HTTP Request: GET https://t.me/s/Probiv_o4ka_robot?start=_ref_juG9DH_uKhb7p "HTTP/1.1 302 Found"
+2025-10-30 15:13:58 | INFO | httpx | HTTP Request: GET https://t.me/Probiv_o4ka_robot "HTTP/1.1 200 OK"
+2025-10-30 15:13:58 | INFO | tg_app.parser | Канал Probiv_o4ka_robot?start=_ref_juG9DH_uKhb7p недоступен или не является каналом!
+2025-10-30 15:13:58 | INFO | tg_app.parser | Старт парсинга канала: Skubidu_bot
+2025-10-30 15:13:59 | INFO | httpx | HTTP Request: GET https://t.me/s/Skubidu_bot "HTTP/1.1 302 Found"
+2025-10-30 15:13:59 | INFO | httpx | HTTP Request: GET https://t.me/Skubidu_bot "HTTP/1.1 200 OK"
+2025-10-30 15:13:59 | INFO | tg_app.parser | Канал Skubidu_bot недоступен или не является каналом!
+2025-10-30 15:13:59 | INFO | tg_app.parser | Старт парсинга канала: tg_molot
+2025-10-30 15:14:00 | INFO | httpx | HTTP Request: GET https://t.me/s/tg_molot "HTTP/1.1 200 OK"
+2025-10-30 15:14:03 | INFO | tg_app.parser | Посты канала tg_molot спаршены!
+2025-10-30 15:14:03 | INFO | tg_app.parser | Получено постов: 0 | канал: tg_molot
+2025-10-30 15:14:03 | INFO | tg_app.parser | Старт парсинга канала: rock_stars_bot
+2025-10-30 15:14:03 | INFO | httpx | HTTP Request: GET https://t.me/s/rock_stars_bot "HTTP/1.1 302 Found"
+2025-10-30 15:14:03 | INFO | httpx | HTTP Request: GET https://t.me/rock_stars_bot "HTTP/1.1 200 OK"
+2025-10-30 15:14:03 | INFO | tg_app.parser | Канал rock_stars_bot недоступен или не является каналом!
+2025-10-30 15:14:03 | INFO | tg_app.parser | Старт парсинга канала: rock_stars_bot?start=fnal1PBPmX
+2025-10-30 15:14:04 | INFO | httpx | HTTP Request: GET https://t.me/s/rock_stars_bot?start=fnal1PBPmX "HTTP/1.1 302 Found"
+2025-10-30 15:14:04 | INFO | httpx | HTTP Request: GET https://t.me/rock_stars_bot "HTTP/1.1 200 OK"
+2025-10-30 15:14:04 | INFO | tg_app.parser | Канал rock_stars_bot?start=fnal1PBPmX недоступен или не является каналом!

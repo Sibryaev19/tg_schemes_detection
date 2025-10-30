@@ -3,6 +3,8 @@ import requests
 import httpx
 import logging
 import time
+import re
+import ahocorasick
 
 from local_db.db_immitation import DB
 logger = logging.getLogger("tg_app.parser")
@@ -12,7 +14,9 @@ def extract_channel_name(link):
     if link.startswith('https://t.me/'):
         parts = link.split('/')
         if len(parts) >= 4:
-            return parts[3]
+            channel_name = parts[3]
+            if channel_name[0] != '+':
+                return channel_name
     return None
 
 
@@ -21,20 +25,40 @@ def get_links_from_post(post):
     return [extract_channel_name(link['href']) for link in links if link.get('href')]
 
 
+def create_searcher(keywords):
+    automaton = ahocorasick.Automaton()
+    for idx, word in enumerate(keywords):
+        automaton.add_word(word, word)
+    automaton.make_automaton()
+    return automaton
+
+
+def create_keywords_pattern(keywords):
+    patterns = []
+    for key_arr in keywords:
+        pattern = create_searcher(key_arr)
+        patterns.append(pattern)
+    return patterns
+
+
 class TgParser:
-    def __init__(self):
+    def __init__(self, keywords):
+        self.patterns = create_keywords_pattern(keywords)
+
         self.new_channels = set()
 
-    def parse_one_post(self, message, channel_name):
+    def parse_one_post(self, message, channel_name, new_channels):
 
         # тут мы получаем все каналы, на которые ссылаются в данном канале, для того, чтобы потом обработать их
         for channel in get_links_from_post(message):
             if channel is not None and channel != channel_name:
-                self.new_channels.add(channel)
+                new_channels.add(channel)
 
         # Текст сообщения
         text_elem = message.find('div', class_='tgme_widget_message_text')
         text = text_elem.get_text() if text_elem else ''
+        if not self.check_text(text):
+            return {}, False
 
         # Дата сообщения
         date_elem = message.find('time', class_='time')
@@ -49,7 +73,13 @@ class TgParser:
             "date": date,
             "views": views
         }
-        return post
+        return post, True
+
+    def check_text(self, text):
+        for pattern in self.patterns:
+            if not any(True for _ in pattern.iter(text)):
+                return False
+        return True
 
     async def parse_channel(self, channel_name, limit=20):
         channel_url = f"https://t.me/s/{channel_name}"
@@ -85,7 +115,11 @@ class TgParser:
                     soup = BeautifulSoup(response.text, 'html.parser')
                     new_posts = soup.find_all('div', class_='tgme_widget_message')
                     if len(new_posts) == 0:
-                        logger.warning(f"В канале {channel_name} найдено только {len(messages)} постов, вместо {limit}!")
+                        if len(messages) == 0:
+                            logger.info(f"Канал {channel_name} недоступен или не является каналом!")
+                            return None
+                        else:
+                            logger.info(f"В канале {channel_name} найдено только {len(messages)} постов, вместо {limit}!")
                         break
                     messages += new_posts[::-1]
                     prev_link = soup.find('a', class_='tme_messages_more')
@@ -94,10 +128,14 @@ class TgParser:
                     time.sleep(0.5)
 
                 post_arr = []
+                new_channels = set()
                 for message in messages[:limit]:
-                    post = self.parse_one_post(message, channel_name)
-                    post_arr.append(post)
+                    post, is_fraud = self.parse_one_post(message, channel_name, new_channels)
+                    if is_fraud:
+                        post_arr.append(post)
                 logger.info(f"Посты канала {channel_name} спаршены!")
+                if len(post_arr) > 0:
+                    self.new_channels.update(new_channels)
                 return post_arr
 
         except httpx.HTTPStatusError as e:
@@ -114,4 +152,4 @@ class TgParser:
             new_channels = self.new_channels
             self.new_channels = set()
             return new_channels
-        return None
+        return []
