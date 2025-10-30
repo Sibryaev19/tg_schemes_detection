@@ -41,6 +41,20 @@ def create_keywords_pattern(keywords):
     return patterns
 
 
+def sum_reactions_from_text(text):
+    import re
+    parts = re.findall(r'(\d+\.?\d*)[kKmM]?', text)
+    total_react = 0
+    for part in parts:
+        if part[-1].lower() == 'k':
+            total_react += int(float(part[:-1]) * 1000)
+        elif part[-1].lower() == 'm':
+            total_react += int(float(part[:-1])*1000000)
+        else:
+            total_react += int(part)
+    return total_react
+
+
 class TgParser:
     def __init__(self, keywords):
         self.patterns = create_keywords_pattern(keywords)
@@ -68,10 +82,21 @@ class TgParser:
         views_elem = message.find('span', class_='tgme_widget_message_views')
         views = views_elem.get_text(strip=True) if views_elem else ''
 
+        link_elem = message.find('a', class_='tgme_widget_message_date')
+        link = link_elem.get('href') if link_elem else ''
+
+        reactions_elem = message.find('div', class_='tgme_widget_message_reactions')
+        reactions = -1
+        if reactions_elem is not None:
+            reactions = sum_reactions_from_text(reactions_elem.text)
+
+
         post = {
             "text": text,
             "date": date,
-            "views": views
+            "views": views,
+            "link": link,
+            "reactions": reactions
         }
         return post, True
 
