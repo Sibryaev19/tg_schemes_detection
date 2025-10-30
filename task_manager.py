@@ -48,6 +48,5 @@ class TaskManager:
                 logger.info(f"Найден новый канал: {channel}")
                 new_uniq_channels.append(channel)
 
-        await self.DB.add_channels(new_uniq_channels)
         self.channels += new_uniq_channels
         self.queue += new_uniq_channels
