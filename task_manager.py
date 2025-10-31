@@ -24,7 +24,7 @@ class TaskManager:
         if len(self.bad_channels) > 0:
             new_list = list(set(self.channels) - set(self.bad_channels))
             self.DB.rewrite_channels(new_list)
-        self.DB.stop()
+        self.DB.close_connection()
 
     async def start(self):
         self.channels = await self.DB.get_channels()
@@ -81,5 +81,5 @@ class TaskManager:
             for i in range(len(result_arr)):
                 if result_arr[i]:
                     fraud_posts.append(self.posts_with_key_words[i])
-            await self.DB.write_posts(fraud_posts)
+            self.DB.insert_posts(fraud_posts)
         self.posts_with_key_words = []

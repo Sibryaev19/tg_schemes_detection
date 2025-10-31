@@ -5,6 +5,7 @@ import logging
 import time
 import ahocorasick
 import re
+import hashlib
 from datetime import datetime, timedelta
 
 logger = logging.getLogger("tg_app.parser")
@@ -109,19 +110,23 @@ class TgParser:
         if reactions_elem is not None:
             reactions = sum_reactions_from_text(reactions_elem.text)
 
+        text_concat_url = text + link
+        hash_object = hashlib.md5(text_concat_url.encode('utf-8'))
+        post_id = hash_object.hexdigest()
+
         post = {
-            "id": "",
-            "date": date,
+            "id": post_id,
+            "dttm": date,
             "hub": "telegram.org",
-            "category": "тг-канал",
-            "link": link,
-            "message_type": "пост",
+            "category_name": "тг-канал",
+            "url": link,
+            "type": "пост",
             "title": title,
             "text": text,
-            "views": views,
-            "likes": reactions,
-            'forwards': None,
-            'comments': None,
+            "views_count": views,
+            "like_count": reactions,
+            'repost_count': None,
+            'comments_count': None,
             'rating': None
         }
         return post, True
