@@ -4,14 +4,25 @@ import re
 logger = logging.getLogger("tg_app.parser")
 
 class TaskManager:
-    def __init__(self, DB, parser, max_posts_from_channel=30):
+    def __init__(self, DB, parser, giga_module, max_posts_from_channel=30):
         self.DB = DB
         self.parser = parser
+        self.giga_module = giga_module
         self.max_posts_from_channel = max_posts_from_channel
 
         self.channels = None
         self.bad_channels = []
         self.queue = None
+
+        self.posts_with_key_words = []
+
+    async def end(self):
+        if len(self.posts_with_key_words) > 0:
+            await self.gigachat_check()
+        if len(self.bad_channels) > 0:
+            new_list = list(set(self.channels) - set(self.bad_channels))
+            self.DB.rewrite_channels(new_list)
+        self.DB.stop()
 
     async def start(self):
         self.channels = await self.DB.get_channels()
@@ -28,15 +39,15 @@ class TaskManager:
                     self.bad_channels.append(channel)
                 else:
                     logger.info(f"Получено постов: {len(posts)} | канал: {channel}")
-                    await self.DB.write_posts(posts)
+                    if len(posts) > 0:
+                        self.posts_with_key_words += posts
+                        if len(self.posts_with_key_words) >= 10:
+                            await self.gigachat_check()
 
                 if len(self.queue) == 0:
                     await self.check_new_channels()
         finally:
-            if len(self.bad_channels) > 0:
-                new_list = list(set(self.channels) - set(self.bad_channels))
-                self.DB.rewrite_channels(new_list)
-            self.DB.stop()
+            await self.end()
 
     async def check_new_channels(self):
         new_channels = self.parser.get_new_channels()
@@ -50,3 +61,22 @@ class TaskManager:
 
         self.channels += new_uniq_channels
         self.queue += new_uniq_channels
+
+    async def gigachat_check(self):
+        text_arr = []
+        result_arr = []
+        for post in self.posts_with_key_words:
+            text_arr.append(post["text"])
+            if len(text_arr) == 5:
+                result_arr.append(self.giga_module.detect_fraud(text_arr))
+                text_arr = []
+        if len(text_arr) > 0:
+            result_arr.append(self.giga_module.detect_fraud(text_arr))
+
+        if any(result_arr):
+            fraud_posts = []
+            for i in range(len(result_arr)):
+                if result_arr[i]:
+                    fraud_posts.append(self.posts_with_key_words[i])
+            await self.DB.write_posts(fraud_posts)
+        self.posts_with_key_words = []

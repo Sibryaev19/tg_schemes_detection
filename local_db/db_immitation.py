@@ -1,4 +1,7 @@
 import os
+import logging
+
+logger = logging.getLogger("tg_app.DB")
 
 class DBImitation:
     def __init__(self):
@@ -7,7 +10,7 @@ class DBImitation:
         self._channels_file_name = os.path.join(current_dir, 'test_channels.txt')
 
     async def connect(self):
-        print("Типа создалось подключение к БД)")
+        logger.info(f"Типа создано подключение к БД!")
 
     async def get_channels(self):
         channels_list = []
@@ -96,7 +99,7 @@ class DBImitation:
         return result
 
     def stop(self):
-        print("Типа подключение к БД было остановлено)")
+        logger.info(f"Типа подключение к БД было остановлено)")
 
 
 DB = DBImitation()

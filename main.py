@@ -1,29 +1,33 @@
 import asyncio
 import logging
-import re
 
 from local_db.db_immitation import DB
-from logger_config import setup_logging
-from config import LOG_FILE_PATH, LOG_LEVEL
+from logger_config import setup_logger
 from parser import TgParser
 from task_manager import TaskManager
+from gigachat_module import FraudClassifier
 
+from config import PARSER_LOG_FILE_PATH, LOG_LEVEL
+from config import GIGA_API_KEY
+
+setup_logger("tg_app", PARSER_LOG_FILE_PATH, LOG_LEVEL)
 
 async def main():
-    setup_logging(LOG_FILE_PATH, LOG_LEVEL)
-    logger = logging.getLogger("tg_app.main")
-
     await DB.connect()
-
-    channels = await DB.get_channels()
-    logger.info(f"Найдено каналов для парсинга: {len(channels)}")
+    await asyncio.sleep(0.5)
 
     keywords = DB.get_key_words()
 
     parser = TgParser(keywords)
+    giga_module = FraudClassifier(
+        GIGA_API_KEY,
+        imitation=True
+    )
+    giga_module.connect()
     task_manager = TaskManager(
         DB,
         parser,
+        giga_module,
         max_posts_from_channel=40
     )
     await task_manager.start()

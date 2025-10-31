@@ -3,10 +3,8 @@ import requests
 import httpx
 import logging
 import time
-import re
 import ahocorasick
 
-from local_db.db_immitation import DB
 logger = logging.getLogger("tg_app.parser")
 
 
@@ -89,7 +87,6 @@ class TgParser:
         reactions = -1
         if reactions_elem is not None:
             reactions = sum_reactions_from_text(reactions_elem.text)
-
 
         post = {
             "text": text,
