@@ -1,5 +1,5 @@
 import logging
-import re
+from datetime import datetime
 
 logger = logging.getLogger("tg_app.parser")
 
@@ -15,8 +15,10 @@ class TaskManager:
         self.queue = None
 
         self.posts_with_key_words = []
+        self._start_dttm = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
     async def end(self):
+        self.DB.write_last_dttm(self._start_dttm)
         if len(self.posts_with_key_words) > 0:
             await self.gigachat_check()
         if len(self.bad_channels) > 0:
@@ -45,6 +47,7 @@ class TaskManager:
                             await self.gigachat_check()
 
                 if len(self.queue) == 0:
+                    self.parser.is_new_channel = True
                     await self.check_new_channels()
         finally:
             await self.end()

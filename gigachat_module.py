@@ -42,7 +42,6 @@ class FraudClassifier:
             try:
                 response = self.client.chat(prompt)
                 response = response.choices[0].message.content
-                print(response)
                 for char in response:
                     if char == '1':
                         result.append(True)

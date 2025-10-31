@@ -4,6 +4,8 @@ import httpx
 import logging
 import time
 import ahocorasick
+import re
+from datetime import datetime, timedelta
 
 logger = logging.getLogger("tg_app.parser")
 
@@ -40,7 +42,6 @@ def create_keywords_pattern(keywords):
 
 
 def sum_reactions_from_text(text):
-    import re
     parts = re.findall(r'(\d+\.?\d*)[kKmM]?', text)
     total_react = 0
     for part in parts:
@@ -54,10 +55,12 @@ def sum_reactions_from_text(text):
 
 
 class TgParser:
-    def __init__(self, keywords):
+    def __init__(self, keywords, last_dttm):
         self.patterns = create_keywords_pattern(keywords)
+        self.last_dttm = last_dttm
 
         self.new_channels = set()
+        self.is_new_channels = False
 
     def parse_one_post(self, message, channel_name, new_channels):
 
@@ -72,13 +75,31 @@ class TgParser:
         if not self.check_text(text):
             return {}, False
 
+        title = ''
+        try:
+            br_next = text_elem.find('br').previous_element.text
+            title = text.split(br_next)[0]
+        except Exception:
+            pass
+
         # Дата сообщения
         date_elem = message.find('time', class_='time')
         date = date_elem.get('datetime') if date_elem else ''
+        if date != '':
+            date = datetime.fromisoformat(date) + timedelta(hours=4)
+            date = date.strftime("%Y-%m-%d %H:%M:%S")
+
+        if not self.is_new_channels and date < self.last_dttm:
+            return {}, False
 
         # Количество просмотров
         views_elem = message.find('span', class_='tgme_widget_message_views')
-        views = views_elem.get_text(strip=True) if views_elem else ''
+        views = views_elem.get_text(strip=True) if views_elem else 0
+        if views != 0:
+            if views[-1].lower() in ('k', 'm'):
+                views = int(float(views[:-1]) * 1000 if views[-1].lower() == 'k' else 1000000)
+            else:
+                views = int(views)
 
         link_elem = message.find('a', class_='tgme_widget_message_date')
         link = link_elem.get('href') if link_elem else ''
@@ -89,11 +110,19 @@ class TgParser:
             reactions = sum_reactions_from_text(reactions_elem.text)
 
         post = {
-            "text": text,
+            "id": "",
             "date": date,
-            "views": views,
+            "hub": "telegram.org",
+            "category": "тг-канал",
             "link": link,
-            "reactions": reactions
+            "message_type": "пост",
+            "title": title,
+            "text": text,
+            "views": views,
+            "likes": reactions,
+            'forwards': None,
+            'comments': None,
+            'rating': None
         }
         return post, True
 

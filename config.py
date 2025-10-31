@@ -6,3 +6,5 @@ GIGACHAT_LOG_FILE_PATH = os.path.join(os.path.dirname(__file__), "logs", "giga.l
 LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO").upper()
 
 GIGA_API_KEY = ""
+
+CHECK_DTTM_LAST_SEARCH = False

@@ -1,5 +1,6 @@
 import os
 import logging
+from dateutil import parser as dttm_parser
 
 logger = logging.getLogger("tg_app.DB")
 
@@ -8,6 +9,7 @@ class DBImitation:
         current_dir = os.path.dirname(os.path.abspath(__file__))
         self._posts_file_name = os.path.join(current_dir, 'result.txt')
         self._channels_file_name = os.path.join(current_dir, 'test_channels.txt')
+        self._dttm_file = os.path.join(current_dir, 'dttm.txt')
 
     async def connect(self):
         logger.info(f"Типа создано подключение к БД!")
@@ -39,12 +41,25 @@ class DBImitation:
         for post in post_arr:
             await self.write_post(post)
 
+    def get_last_dtime(self):
+        try:
+            with open(self._dttm_file, 'r', encoding='utf-8') as file:
+                dttm = file.readline().strip()
+                dttm_parser.parse(dttm)
+                return dttm
+        except Exception:
+            return "1984-01-01 01:01:01"
+
+    def write_last_dttm(self, last_date):
+        with open(self._dttm_file, 'w', encoding='utf-8') as file:
+            file.write(f"{last_date}")
+
     def get_key_words(self):
         key_must = ["сбер", "sber", "мегамарке", "okko", "окко", 'банк', 'bank']
         keywords = [
 
             # специальные
-            "₽", "ставк", "бесплатн", "бабк", "абуз", "баг", "дюп", "хак",
+            "₽", "ставк", "бесплатн", "бабк", "абуз", "баг", "дюп", "хак", "заработ"
 
             # Финансовые действия
             "заблокирован", "разблокировк", "приостановлен", "ограничен",
