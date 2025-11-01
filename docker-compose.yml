@@ -1,0 +1,33 @@
+﻿services:
+  app:
+    build: .
+    volumes:
+      - .:/app
+      - ./logs:/app/logs
+      - ./local_db:/app/local_db
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONPATH=/app
+      - ENVIRONMENT=development
+    depends_on:
+      - postgres
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: telegram_posts
+      POSTGRES_USER: user                    # Изменяем на 'user' вместо 'postgres'
+      POSTGRES_PASSWORD: password           # Изменяем пароль
+      POSTGRES_HOST_AUTH_METHOD: trust      # Разрешаем подключения
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
