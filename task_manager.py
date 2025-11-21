@@ -1,14 +1,17 @@
 import logging
 from datetime import datetime
+import csv
 
 logger = logging.getLogger("tg_app.parser")
 
+
 class TaskManager:
-    def __init__(self, DB, parser, giga_module, max_posts_from_channel=30):
+    def __init__(self, DB, parser, giga_module, email_sender, max_posts_from_channel=30):
         self.DB = DB
         self.parser = parser
         self.giga_module = giga_module
         self.max_posts_from_channel = max_posts_from_channel
+        self.email_sender = email_sender
 
         self.channels = None
         self.bad_channels = []
@@ -18,13 +21,16 @@ class TaskManager:
         self._start_dttm = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
     async def end(self):
-        self.DB.write_last_dttm(self._start_dttm)
+        logger.info(f"Завершение работы программы.....")
+        self.DB.write_last_check_dttm(self._start_dttm)
         if len(self.posts_with_key_words) > 0:
             await self.gigachat_check()
         if len(self.bad_channels) > 0:
             new_list = list(set(self.channels) - set(self.bad_channels))
             self.DB.rewrite_channels(new_list)
+        self.send_results_on_email()
         self.DB.close_connection()
+        self.email_sender.disconnect()
 
     async def start(self):
         self.channels = await self.DB.get_channels()
@@ -83,3 +89,37 @@ class TaskManager:
                     fraud_posts.append(self.posts_with_key_words[i])
             self.DB.insert_posts(fraud_posts)
         self.posts_with_key_words = []
+
+    def send_results_on_email(self):
+        if self.email_sender.imitation:
+            return 0
+        # проверяем, что прошло 2 недели с последней отправки данных
+        last_send_dttm = self.DB.get_last_send_email_dtime()
+        last_send_date = datetime.strptime(last_send_dttm.split(' ')[0], "%Y-%m-%d")
+        current_dttm = datetime.now()
+        delta = abs((current_dttm - last_send_date).days)
+
+        if delta >= 14:
+            posts = self.DB.get_posts(last_send_dttm)
+            if posts is None:
+                logger.info(f"Посты не получены!")
+                return 0
+            headers = posts['headers']
+            rows = posts['rows']
+
+            with open("local_db/data_send.csv", "w", newline='', encoding="utf-8") as csvfile:
+                writer = csv.writer(csvfile)
+                writer.writerow(headers)
+                writer.writerows(rows)
+                logger.info("Данные успешно записаны в файл")
+
+            is_send = self.email_sender.send_email(
+                to_email="yegor.sibryayev@gmail.com",
+                subject=f"Найденные посты моешнничества за {str(datetime.now()).split(' ')[0]}",
+                body="Воть:",
+                file_path="local_db/data_send.csv"
+            )
+
+            if is_send:
+                self.DB.write_last_send_email_dttm(str(current_dttm))
+

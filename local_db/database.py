@@ -4,15 +4,24 @@ from dateutil import parser as dttm_parser
 import psycopg2
 from psycopg2.extensions import ISOLATION_LEVEL_AUTOCOMMIT
 from datetime import datetime
+import json
 
 logger = logging.getLogger("tg_app.DB")
+
+def save_dict_to_json(data_dict, filename):
+    with open(filename, 'w', encoding='utf-8') as f:
+        json.dump(data_dict, f, ensure_ascii=False, indent=4)
+
+def load_dict_from_json(filename):
+    with open(filename, 'r', encoding='utf-8') as f:
+        return json.load(f)
 
 class DBImitation:
     def __init__(self, dbname, user, password, host="localhost", port="5432"):
         current_dir = os.path.dirname(os.path.abspath(__file__))
         self._posts_file_name = os.path.join(current_dir, 'result.txt')
         self._channels_file_name = os.path.join(current_dir, 'test_channels.txt')
-        self._dttm_file = os.path.join(current_dir, 'dttm.txt')
+        self._save_states_file = os.path.join(current_dir, 'params.txt')
 
         self.db_params = {
             'dbname': dbname,
@@ -21,6 +30,10 @@ class DBImitation:
             'host': host,
             'port': port
         }
+
+        if not os.path.isfile(self._save_states_file):
+            with open(self._save_states_file, "w", encoding="utf-8") as f:
+                json.dump({}, f)
         self.connection = None
 
     def connect(self):
@@ -59,18 +72,37 @@ class DBImitation:
     #     for post in post_arr:
     #         await self.write_post(post)
 
-    def get_last_dtime(self):
+    def get_last_check_dtime(self):
         try:
-            with open(self._dttm_file, 'r', encoding='utf-8') as file:
-                dttm = file.readline().strip()
-                dttm_parser.parse(dttm)
-                return dttm
-        except Exception:
-            return "1984-01-01 01:01:01"
+            states = load_dict_from_json(self._save_states_file)
+            return states.get('last_check_dtime', '1970-01-01 00:00:00')
+        except Exception as e:
+            logger.critical(f"Ошибка получения параметров: {e}")
+            return '1970-01-01 00:00:00'
 
-    def write_last_dttm(self, last_date):
-        with open(self._dttm_file, 'w', encoding='utf-8') as file:
-            file.write(f"{last_date}")
+    def write_last_check_dttm(self, last_date):
+        try:
+            states = load_dict_from_json(self._save_states_file)
+            states['last_check_dtime'] = last_date
+            save_dict_to_json(states, self._save_states_file)
+        except Exception as e:
+            logger.critical(f"Ошибка при записи даты: {e}")
+
+    def get_last_send_email_dtime(self):
+        try:
+            states = load_dict_from_json(self._save_states_file)
+            return states.get('last_send_email_dtime', '1970-01-01 00:00:00')
+        except Exception as e:
+            logger.critical(f"Ошибка получения параметров: {e}")
+            return '1970-01-01 00:00:00'
+
+    def write_last_send_email_dttm(self, last_date):
+        try:
+            states = load_dict_from_json(self._save_states_file)
+            states['last_send_email_dtime'] = last_date
+            save_dict_to_json(states, self._save_states_file)
+        except Exception as e:
+            logger.critical(f"Ошибка при записи даты: {e}")
 
     def create_database(self):
         """Создание базы данных если она не существует"""
@@ -281,6 +313,22 @@ class DBImitation:
 
         except Exception as e:
             logger.error(f"Ошибка при получении поста: {e}")
+            return None
+
+    def get_posts(self, min_dttm='1970-01-01 00:00:00'):
+        try:
+            cursor = self.connection.cursor()
+            cursor.execute("SELECT * FROM posts WHERE created_at >= %s", (min_dttm,))
+
+            result = {
+                "rows": cursor.fetchall(),
+                "headers": [desc[0] for desc in cursor.description]
+            }
+            cursor.close()
+            logger.info(f"Получено {len(result['rows'])} постов!")
+            return result
+        except Exception as e:
+            logger.error(f"Ошибка при получении постов: {e}")
             return None
 
     def close_connection(self):

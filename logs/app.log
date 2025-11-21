@@ -896,3 +896,596 @@ connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection re
 2025-11-01 11:09:53 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
 2025-11-01 11:09:53 | INFO | tg_app.parser | Получено постов: 0 | канал: cpa_rumors
 2025-11-01 11:09:53 | INFO | tg_app.parser | Старт парсинга канала: narodnyj_proekt
+2025-11-21 13:28:21 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:28:21 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:28:21 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:28:21 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:28:22 | CRITICAL | tg_app.DB | Ошибка получения параметров: [Errno 2] No such file or directory: 'C:\\ROOT\\job\\tg_parser\\tg_schemes\\tg_schemes_detection\\local_db\\params.txt'
+2025-11-21 13:28:22 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:28:22 | INFO | tg_app.EmailSender | Режим имитации отправки сообщений!
+2025-11-21 13:28:22 | INFO | tg_app.parser | Найдено каналов для парсинга: 18
+2025-11-21 13:28:22 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:28:27 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-11-21 13:28:27 | INFO | tg_app.parser | Получено постов: 1 | канал: cpa_rumors
+2025-11-21 13:28:27 | INFO | tg_app.parser | Старт парсинга канала: narodnyj_proekt
+2025-11-21 13:28:27 | CRITICAL | tg_app.DB | Ошибка при записи даты: [Errno 2] No such file or directory: 'C:\\ROOT\\job\\tg_parser\\tg_schemes\\tg_schemes_detection\\local_db\\params.txt'
+2025-11-21 13:28:27 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:28:27 | INFO | tg_app.DB | Успешно добавлено/обновлено 1 постов
+2025-11-21 13:28:27 | INFO | tg_app.DB | Соединение с БД закрыто
+2025-11-21 13:28:27 | INFO | tg_app.EmailSender | Имитация завершения подключения к почте!
+2025-11-21 13:28:59 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:28:59 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:28:59 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:28:59 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:29:00 | CRITICAL | tg_app.DB | Ошибка получения параметров: [Errno 2] No such file or directory: 'C:\\ROOT\\job\\tg_parser\\tg_schemes\\tg_schemes_detection\\local_db\\params.txt'
+2025-11-21 13:29:00 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:29:01 | INFO | tg_app.EmailSender | Успешное подключение к почте!
+2025-11-21 13:29:01 | INFO | tg_app.parser | Найдено каналов для парсинга: 18
+2025-11-21 13:29:01 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:29:05 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-11-21 13:29:05 | INFO | tg_app.parser | Получено постов: 1 | канал: cpa_rumors
+2025-11-21 13:29:05 | INFO | tg_app.parser | Старт парсинга канала: narodnyj_proekt
+2025-11-21 13:34:34 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:34:34 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:34:34 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:34:34 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:34:35 | CRITICAL | tg_app.DB | Ошибка получения параметров: 'NoneType' object has no attribute 'get'
+2025-11-21 13:34:35 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:34:36 | INFO | tg_app.EmailSender | Успешное подключение к почте!
+2025-11-21 13:34:36 | INFO | tg_app.parser | Найдено каналов для парсинга: 18
+2025-11-21 13:34:36 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:34:40 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-11-21 13:34:40 | CRITICAL | tg_app.DB | Ошибка при записи даты: 'NoneType' object does not support item assignment
+2025-11-21 13:34:40 | CRITICAL | tg_app.DB | Ошибка получения параметров: 'NoneType' object has no attribute 'get'
+2025-11-21 13:36:50 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:36:50 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:36:50 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:36:50 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:36:51 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:36:52 | INFO | tg_app.EmailSender | Успешное подключение к почте!
+2025-11-21 13:36:52 | INFO | tg_app.parser | Найдено каналов для парсинга: 18
+2025-11-21 13:36:52 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:36:56 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-11-21 13:36:56 | INFO | tg_app.parser | Получено постов: 1 | канал: cpa_rumors
+2025-11-21 13:36:56 | INFO | tg_app.parser | Старт парсинга канала: narodnyj_proekt
+2025-11-21 13:37:07 | INFO | tg_app.parser | Посты канала narodnyj_proekt спаршены!
+2025-11-21 13:37:07 | INFO | tg_app.parser | Получено постов: 14 | канал: narodnyj_proekt
+2025-11-21 13:37:07 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:07 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:07 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:07 | INFO | tg_app.DB | Успешно добавлено/обновлено 3 постов
+2025-11-21 13:37:07 | INFO | tg_app.parser | Старт парсинга канала: blackbox_channel
+2025-11-21 13:37:12 | INFO | tg_app.parser | Посты канала blackbox_channel спаршены!
+2025-11-21 13:37:12 | INFO | tg_app.parser | Получено постов: 2 | канал: blackbox_channel
+2025-11-21 13:37:12 | INFO | tg_app.parser | Старт парсинга канала: dengi202i35
+2025-11-21 13:37:15 | INFO | tg_app.parser | Посты канала dengi202i35 спаршены!
+2025-11-21 13:37:15 | INFO | tg_app.parser | Получено постов: 0 | канал: dengi202i35
+2025-11-21 13:37:15 | INFO | tg_app.parser | Старт парсинга канала: imperator_stawit
+2025-11-21 13:37:17 | INFO | tg_app.parser | Посты канала imperator_stawit спаршены!
+2025-11-21 13:37:17 | INFO | tg_app.parser | Получено постов: 0 | канал: imperator_stawit
+2025-11-21 13:37:17 | INFO | tg_app.parser | Старт парсинга канала: black_list_traffic
+2025-11-21 13:37:24 | INFO | tg_app.parser | Посты канала black_list_traffic спаршены!
+2025-11-21 13:37:24 | INFO | tg_app.parser | Получено постов: 0 | канал: black_list_traffic
+2025-11-21 13:37:24 | INFO | tg_app.parser | Старт парсинга канала: abuzclubs
+2025-11-21 13:37:28 | INFO | tg_app.parser | Посты канала abuzclubs спаршены!
+2025-11-21 13:37:28 | INFO | tg_app.parser | Получено постов: 5 | канал: abuzclubs
+2025-11-21 13:37:28 | INFO | tg_app.parser | Старт парсинга канала: KapiKesh
+2025-11-21 13:37:30 | INFO | tg_app.parser | Посты канала KapiKesh спаршены!
+2025-11-21 13:37:30 | INFO | tg_app.parser | Получено постов: 10 | канал: KapiKesh
+2025-11-21 13:37:30 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:30 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:30 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:30 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:30 | INFO | tg_app.DB | Успешно добавлено/обновлено 4 постов
+2025-11-21 13:37:30 | INFO | tg_app.parser | Старт парсинга канала: t_mamont
+2025-11-21 13:37:34 | INFO | tg_app.parser | Посты канала t_mamont спаршены!
+2025-11-21 13:37:34 | INFO | tg_app.parser | Получено постов: 0 | канал: t_mamont
+2025-11-21 13:37:34 | INFO | tg_app.parser | Старт парсинга канала: NFT_frina
+2025-11-21 13:37:36 | INFO | tg_app.parser | Посты канала NFT_frina спаршены!
+2025-11-21 13:37:36 | INFO | tg_app.parser | Получено постов: 0 | канал: NFT_frina
+2025-11-21 13:37:36 | INFO | tg_app.parser | Старт парсинга канала: cpa_love
+2025-11-21 13:37:41 | INFO | tg_app.parser | Посты канала cpa_love спаршены!
+2025-11-21 13:37:41 | INFO | tg_app.parser | Получено постов: 0 | канал: cpa_love
+2025-11-21 13:37:41 | INFO | tg_app.parser | Старт парсинга канала: tg_molot
+2025-11-21 13:37:45 | INFO | tg_app.parser | Посты канала tg_molot спаршены!
+2025-11-21 13:37:45 | INFO | tg_app.parser | Получено постов: 0 | канал: tg_molot
+2025-11-21 13:37:45 | INFO | tg_app.parser | Старт парсинга канала: temch_i_k
+2025-11-21 13:37:48 | INFO | tg_app.parser | Посты канала temch_i_k спаршены!
+2025-11-21 13:37:48 | INFO | tg_app.parser | Получено постов: 7 | канал: temch_i_k
+2025-11-21 13:37:48 | INFO | tg_app.parser | Старт парсинга канала: hranidengi
+2025-11-21 13:37:55 | ERROR | tg_app.parser | Error fetching Telegram channel @hranidengi: invalid literal for int() with base 10: '1.17'
+Traceback (most recent call last):
+  File "C:\ROOT\job\tg_parser\tg_schemes\tg_schemes_detection\parser.py", line 189, in parse_channel
+    post, is_fraud = self.parse_one_post(message, channel_name, new_channels)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ROOT\job\tg_parser\tg_schemes\tg_schemes_detection\parser.py", line 111, in parse_one_post
+    reactions = sum_reactions_from_text(reactions_elem.text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ROOT\job\tg_parser\tg_schemes\tg_schemes_detection\parser.py", line 54, in sum_reactions_from_text
+    total_react += int(part)
+                   ^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1.17'
+2025-11-21 13:37:55 | INFO | tg_app.parser | Получено постов: 0 | канал: hranidengi
+2025-11-21 13:37:55 | INFO | tg_app.parser | Старт парсинга канала: tmamont
+2025-11-21 13:37:58 | INFO | tg_app.parser | Посты канала tmamont спаршены!
+2025-11-21 13:37:58 | INFO | tg_app.parser | Получено постов: 4 | канал: tmamont
+2025-11-21 13:37:58 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:58 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:58 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:37:58 | INFO | tg_app.DB | Успешно добавлено/обновлено 3 постов
+2025-11-21 13:37:58 | INFO | tg_app.parser | Старт парсинга канала: bankiclub
+2025-11-21 13:38:02 | INFO | tg_app.parser | Посты канала bankiclub спаршены!
+2025-11-21 13:38:02 | INFO | tg_app.parser | Получено постов: 37 | канал: bankiclub
+2025-11-21 13:38:02 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:38:02 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:38:02 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:38:02 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:38:02 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:38:02 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:38:02 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:38:02 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:38:02 | INFO | tg_app.DB | Успешно добавлено/обновлено 8 постов
+2025-11-21 13:38:02 | INFO | tg_app.parser | Старт парсинга канала: AbuzClubs
+2025-11-21 13:38:06 | INFO | tg_app.parser | Посты канала AbuzClubs спаршены!
+2025-11-21 13:38:06 | INFO | tg_app.parser | Получено постов: 5 | канал: AbuzClubs
+2025-11-21 13:38:06 | INFO | tg_app.parser | Старт парсинга канала: nft
+2025-11-21 13:38:23 | INFO | tg_app.parser | Посты канала nft спаршены!
+2025-11-21 13:38:23 | INFO | tg_app.parser | Получено постов: 0 | канал: nft
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: rotkormil_bot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: works_affiliate
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: mestniiadmin
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: intermigrode_bot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: send?start=r-pb3wg
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: starsy_zarabotox_bot?start=1076748204
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: Batikhan_N1
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: abuzclubss
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: works_cpa
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: flamestarsbot?start=1076748204
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: podkrilombankira_bot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: hr_affiliate
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: n1partnersinsider
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: nishebot_nishebot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: FinPodbor_Chat
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: N1_Roman
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: PzDep
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: GetVPN_xbot?start=ref1076748204
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: Vikking_n1
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: MonetkaVpn
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: VPNo4ka_Robot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: aff_job
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: RStars_bot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: ABUZYCLYGI
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: marketarbuz_bot?start=good_82253
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: n1pavel
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: oblako_simvolov
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: izvestia
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: spambot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: Monetkavpnn_bot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: Stars_Franchise_bot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: rock_stars_bot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: narodnyjbankir_chat
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: ABUZCLUBBOT_BOT
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: Probiv_o4ka_robot?start=_ref_juG9DH_uKhb7p
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: StarsovEarnBot?start=awXeUiJ6i
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: Random
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: nishebot_bot
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: pswallet_bot?startapp=check-7a1b1786-318a-40f0-8a6c-3ad8e7190dd4-121243
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: rock_stars_bot?start=fnal1PBPmX
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: gusman_N1
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: smsmmnt_bot?start=l_hak1dar025
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: mestnyitemchik
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: pswallet?startapp=REF-JuEvaXJ5v0
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: hak1dar
+2025-11-21 13:38:23 | INFO | tg_app.parser | Найден новый канал: adsburnerofficial
+2025-11-21 13:38:23 | INFO | tg_app.parser | Старт парсинга канала: rotkormil_bot
+2025-11-21 13:38:24 | INFO | tg_app.parser | Канал rotkormil_bot недоступен или не является каналом!
+2025-11-21 13:38:24 | INFO | tg_app.parser | Старт парсинга канала: works_affiliate
+2025-11-21 13:38:26 | INFO | tg_app.parser | Посты канала works_affiliate спаршены!
+2025-11-21 13:38:26 | INFO | tg_app.parser | Получено постов: 0 | канал: works_affiliate
+2025-11-21 13:38:26 | INFO | tg_app.parser | Старт парсинга канала: mestniiadmin
+2025-11-21 13:38:27 | INFO | tg_app.parser | Канал mestniiadmin недоступен или не является каналом!
+2025-11-21 13:38:27 | INFO | tg_app.parser | Старт парсинга канала: intermigrode_bot
+2025-11-21 13:38:28 | INFO | tg_app.parser | Канал intermigrode_bot недоступен или не является каналом!
+2025-11-21 13:38:28 | INFO | tg_app.parser | Старт парсинга канала: send?start=r-pb3wg
+2025-11-21 13:38:28 | INFO | tg_app.parser | Канал send?start=r-pb3wg недоступен или не является каналом!
+2025-11-21 13:38:28 | INFO | tg_app.parser | Старт парсинга канала: starsy_zarabotox_bot?start=1076748204
+2025-11-21 13:38:29 | INFO | tg_app.parser | Канал starsy_zarabotox_bot?start=1076748204 недоступен или не является каналом!
+2025-11-21 13:38:29 | INFO | tg_app.parser | Старт парсинга канала: Batikhan_N1
+2025-11-21 13:38:30 | INFO | tg_app.parser | Канал Batikhan_N1 недоступен или не является каналом!
+2025-11-21 13:38:30 | INFO | tg_app.parser | Старт парсинга канала: abuzclubss
+2025-11-21 13:38:30 | INFO | tg_app.parser | Канал abuzclubss недоступен или не является каналом!
+2025-11-21 13:38:30 | INFO | tg_app.parser | Старт парсинга канала: works_cpa
+2025-11-21 13:38:33 | INFO | tg_app.parser | Посты канала works_cpa спаршены!
+2025-11-21 13:38:33 | INFO | tg_app.parser | Получено постов: 0 | канал: works_cpa
+2025-11-21 13:38:33 | INFO | tg_app.parser | Старт парсинга канала: flamestarsbot?start=1076748204
+2025-11-21 13:38:34 | INFO | tg_app.parser | Канал flamestarsbot?start=1076748204 недоступен или не является каналом!
+2025-11-21 13:38:34 | INFO | tg_app.parser | Старт парсинга канала: podkrilombankira_bot
+2025-11-21 13:38:35 | INFO | tg_app.parser | Канал podkrilombankira_bot недоступен или не является каналом!
+2025-11-21 13:38:35 | INFO | tg_app.parser | Старт парсинга канала: hr_affiliate
+2025-11-21 13:38:37 | INFO | tg_app.parser | Посты канала hr_affiliate спаршены!
+2025-11-21 13:38:37 | INFO | tg_app.parser | Получено постов: 1 | канал: hr_affiliate
+2025-11-21 13:38:37 | INFO | tg_app.parser | Старт парсинга канала: n1partnersinsider
+2025-11-21 13:38:42 | INFO | tg_app.parser | Посты канала n1partnersinsider спаршены!
+2025-11-21 13:38:42 | INFO | tg_app.parser | Получено постов: 0 | канал: n1partnersinsider
+2025-11-21 13:38:42 | INFO | tg_app.parser | Старт парсинга канала: nishebot_nishebot
+2025-11-21 13:38:43 | INFO | tg_app.parser | Канал nishebot_nishebot недоступен или не является каналом!
+2025-11-21 13:38:43 | INFO | tg_app.parser | Старт парсинга канала: FinPodbor_Chat
+2025-11-21 13:38:44 | INFO | tg_app.parser | Канал FinPodbor_Chat недоступен или не является каналом!
+2025-11-21 13:38:44 | INFO | tg_app.parser | Старт парсинга канала: N1_Roman
+2025-11-21 13:38:44 | INFO | tg_app.parser | Канал N1_Roman недоступен или не является каналом!
+2025-11-21 13:38:44 | INFO | tg_app.parser | Старт парсинга канала: PzDep
+2025-11-21 13:38:45 | INFO | tg_app.parser | Канал PzDep недоступен или не является каналом!
+2025-11-21 13:38:45 | INFO | tg_app.parser | Старт парсинга канала: GetVPN_xbot?start=ref1076748204
+2025-11-21 13:38:46 | INFO | tg_app.parser | Канал GetVPN_xbot?start=ref1076748204 недоступен или не является каналом!
+2025-11-21 13:38:46 | INFO | tg_app.parser | Старт парсинга канала: Vikking_n1
+2025-11-21 13:38:47 | INFO | tg_app.parser | Канал Vikking_n1 недоступен или не является каналом!
+2025-11-21 13:38:47 | INFO | tg_app.parser | Старт парсинга канала: MonetkaVpn
+2025-11-21 13:38:51 | INFO | tg_app.parser | Посты канала MonetkaVpn спаршены!
+2025-11-21 13:38:51 | INFO | tg_app.parser | Получено постов: 0 | канал: MonetkaVpn
+2025-11-21 13:38:51 | INFO | tg_app.parser | Старт парсинга канала: VPNo4ka_Robot
+2025-11-21 13:38:51 | INFO | tg_app.parser | Канал VPNo4ka_Robot недоступен или не является каналом!
+2025-11-21 13:38:51 | INFO | tg_app.parser | Старт парсинга канала: aff_job
+2025-11-21 13:38:54 | INFO | tg_app.parser | Посты канала aff_job спаршены!
+2025-11-21 13:38:54 | INFO | tg_app.parser | Получено постов: 1 | канал: aff_job
+2025-11-21 13:38:54 | INFO | tg_app.parser | Старт парсинга канала: RStars_bot
+2025-11-21 13:38:54 | INFO | tg_app.parser | Канал RStars_bot недоступен или не является каналом!
+2025-11-21 13:38:54 | INFO | tg_app.parser | Старт парсинга канала: ABUZYCLYGI
+2025-11-21 13:38:55 | INFO | tg_app.parser | Канал ABUZYCLYGI недоступен или не является каналом!
+2025-11-21 13:38:55 | INFO | tg_app.parser | Старт парсинга канала: marketarbuz_bot?start=good_82253
+2025-11-21 13:38:56 | INFO | tg_app.parser | Канал marketarbuz_bot?start=good_82253 недоступен или не является каналом!
+2025-11-21 13:38:56 | INFO | tg_app.parser | Старт парсинга канала: n1pavel
+2025-11-21 13:38:57 | INFO | tg_app.parser | Канал n1pavel недоступен или не является каналом!
+2025-11-21 13:38:57 | INFO | tg_app.parser | Старт парсинга канала: oblako_simvolov
+2025-11-21 13:39:01 | INFO | tg_app.parser | Посты канала oblako_simvolov спаршены!
+2025-11-21 13:39:01 | INFO | tg_app.parser | Получено постов: 0 | канал: oblako_simvolov
+2025-11-21 13:39:01 | INFO | tg_app.parser | Старт парсинга канала: izvestia
+2025-11-21 13:39:03 | INFO | tg_app.parser | Посты канала izvestia спаршены!
+2025-11-21 13:39:03 | INFO | tg_app.parser | Получено постов: 0 | канал: izvestia
+2025-11-21 13:39:03 | INFO | tg_app.parser | Старт парсинга канала: spambot
+2025-11-21 13:39:04 | INFO | tg_app.parser | Канал spambot недоступен или не является каналом!
+2025-11-21 13:39:04 | INFO | tg_app.parser | Старт парсинга канала: Monetkavpnn_bot
+2025-11-21 13:39:04 | INFO | tg_app.parser | Канал Monetkavpnn_bot недоступен или не является каналом!
+2025-11-21 13:39:04 | INFO | tg_app.parser | Старт парсинга канала: Stars_Franchise_bot
+2025-11-21 13:39:05 | INFO | tg_app.parser | Канал Stars_Franchise_bot недоступен или не является каналом!
+2025-11-21 13:39:05 | INFO | tg_app.parser | Старт парсинга канала: rock_stars_bot
+2025-11-21 13:39:06 | INFO | tg_app.parser | Канал rock_stars_bot недоступен или не является каналом!
+2025-11-21 13:39:06 | INFO | tg_app.parser | Старт парсинга канала: narodnyjbankir_chat
+2025-11-21 13:39:06 | INFO | tg_app.parser | Канал narodnyjbankir_chat недоступен или не является каналом!
+2025-11-21 13:39:06 | INFO | tg_app.parser | Старт парсинга канала: ABUZCLUBBOT_BOT
+2025-11-21 13:39:07 | INFO | tg_app.parser | Канал ABUZCLUBBOT_BOT недоступен или не является каналом!
+2025-11-21 13:39:07 | INFO | tg_app.parser | Старт парсинга канала: Probiv_o4ka_robot?start=_ref_juG9DH_uKhb7p
+2025-11-21 13:39:08 | INFO | tg_app.parser | Канал Probiv_o4ka_robot?start=_ref_juG9DH_uKhb7p недоступен или не является каналом!
+2025-11-21 13:39:08 | INFO | tg_app.parser | Старт парсинга канала: StarsovEarnBot?start=awXeUiJ6i
+2025-11-21 13:39:09 | INFO | tg_app.parser | Канал StarsovEarnBot?start=awXeUiJ6i недоступен или не является каналом!
+2025-11-21 13:39:09 | INFO | tg_app.parser | Старт парсинга канала: Random
+2025-11-21 13:39:09 | INFO | tg_app.parser | Канал Random недоступен или не является каналом!
+2025-11-21 13:39:09 | INFO | tg_app.parser | Старт парсинга канала: nishebot_bot
+2025-11-21 13:39:10 | INFO | tg_app.parser | Канал nishebot_bot недоступен или не является каналом!
+2025-11-21 13:39:10 | INFO | tg_app.parser | Старт парсинга канала: pswallet_bot?startapp=check-7a1b1786-318a-40f0-8a6c-3ad8e7190dd4-121243
+2025-11-21 13:39:11 | INFO | tg_app.parser | Канал pswallet_bot?startapp=check-7a1b1786-318a-40f0-8a6c-3ad8e7190dd4-121243 недоступен или не является каналом!
+2025-11-21 13:39:11 | INFO | tg_app.parser | Старт парсинга канала: rock_stars_bot?start=fnal1PBPmX
+2025-11-21 13:39:11 | INFO | tg_app.parser | Канал rock_stars_bot?start=fnal1PBPmX недоступен или не является каналом!
+2025-11-21 13:39:11 | INFO | tg_app.parser | Старт парсинга канала: gusman_N1
+2025-11-21 13:39:12 | INFO | tg_app.parser | Канал gusman_N1 недоступен или не является каналом!
+2025-11-21 13:39:12 | INFO | tg_app.parser | Старт парсинга канала: smsmmnt_bot?start=l_hak1dar025
+2025-11-21 13:39:13 | INFO | tg_app.parser | Канал smsmmnt_bot?start=l_hak1dar025 недоступен или не является каналом!
+2025-11-21 13:39:13 | INFO | tg_app.parser | Старт парсинга канала: mestnyitemchik
+2025-11-21 13:39:14 | INFO | tg_app.parser | Канал mestnyitemchik недоступен или не является каналом!
+2025-11-21 13:39:14 | INFO | tg_app.parser | Старт парсинга канала: pswallet?startapp=REF-JuEvaXJ5v0
+2025-11-21 13:39:15 | INFO | tg_app.parser | Канал pswallet?startapp=REF-JuEvaXJ5v0 недоступен или не является каналом!
+2025-11-21 13:39:15 | INFO | tg_app.parser | Старт парсинга канала: hak1dar
+2025-11-21 13:39:15 | INFO | tg_app.parser | Канал hak1dar недоступен или не является каналом!
+2025-11-21 13:39:15 | INFO | tg_app.parser | Старт парсинга канала: adsburnerofficial
+2025-11-21 13:39:16 | INFO | tg_app.parser | Канал adsburnerofficial недоступен или не является каналом!
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: trafficc_HR
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: InsideFamHR
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: sofia_karimova
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: Olia_Deee
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: HR_VALHALLA
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: katy_babich
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: Arkana_78
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: dyqejjj
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: pumpapup
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: simona_moon
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: Nana_t07
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: mebtcoin
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: bvista_job
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: hr_hiring_aff
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: inulyao
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: evgeni_hrm
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: AffMariiiaHR
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: AnvicHR
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: traffHRhub
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: IGAMING_OS
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: Alena_Megapari
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: hrsaiditeam
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: Mary_Recruit
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: nattyrecruit
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: HR_teammNasty
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: irakargo
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: gleb_starleads
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: HRInsideFam
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: hr_saiditeam
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: polak_talenthunter
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: funtikhr
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: investprop
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: hr_victoria_pl
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: ribamechh
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: secretetraffic_hr
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: MariaSh_recruter
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: hr_departamentc
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: poli_digital
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: rewfeesh1
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: alice_hhrr
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: yyyyiuan
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: natatatas
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: Hrtraffik0
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: HR_NNl
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: zanyyda
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: sara_ssshr
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: ivanenko_valeria
+2025-11-21 13:39:16 | INFO | tg_app.parser | Найден новый канал: NextGen_Karina
+2025-11-21 13:39:16 | INFO | tg_app.parser | Старт парсинга канала: trafficc_HR
+2025-11-21 13:39:17 | INFO | tg_app.parser | Канал trafficc_HR недоступен или не является каналом!
+2025-11-21 13:39:17 | INFO | tg_app.parser | Старт парсинга канала: InsideFamHR
+2025-11-21 13:39:17 | INFO | tg_app.parser | Канал InsideFamHR недоступен или не является каналом!
+2025-11-21 13:39:17 | INFO | tg_app.parser | Старт парсинга канала: sofia_karimova
+2025-11-21 13:39:18 | INFO | tg_app.parser | Канал sofia_karimova недоступен или не является каналом!
+2025-11-21 13:39:18 | INFO | tg_app.parser | Старт парсинга канала: Olia_Deee
+2025-11-21 13:39:19 | INFO | tg_app.parser | Канал Olia_Deee недоступен или не является каналом!
+2025-11-21 13:39:19 | INFO | tg_app.parser | Старт парсинга канала: HR_VALHALLA
+2025-11-21 13:39:19 | INFO | tg_app.parser | Канал HR_VALHALLA недоступен или не является каналом!
+2025-11-21 13:39:19 | INFO | tg_app.parser | Старт парсинга канала: katy_babich
+2025-11-21 13:39:20 | INFO | tg_app.parser | Канал katy_babich недоступен или не является каналом!
+2025-11-21 13:39:20 | INFO | tg_app.parser | Старт парсинга канала: Arkana_78
+2025-11-21 13:39:21 | INFO | tg_app.parser | Канал Arkana_78 недоступен или не является каналом!
+2025-11-21 13:39:21 | INFO | tg_app.parser | Старт парсинга канала: dyqejjj
+2025-11-21 13:39:21 | INFO | tg_app.parser | Канал dyqejjj недоступен или не является каналом!
+2025-11-21 13:39:21 | INFO | tg_app.parser | Старт парсинга канала: pumpapup
+2025-11-21 13:39:22 | INFO | tg_app.parser | Канал pumpapup недоступен или не является каналом!
+2025-11-21 13:39:22 | INFO | tg_app.parser | Старт парсинга канала: simona_moon
+2025-11-21 13:39:23 | INFO | tg_app.parser | Канал simona_moon недоступен или не является каналом!
+2025-11-21 13:39:23 | INFO | tg_app.parser | Старт парсинга канала: Nana_t07
+2025-11-21 13:39:24 | INFO | tg_app.parser | Канал Nana_t07 недоступен или не является каналом!
+2025-11-21 13:39:24 | INFO | tg_app.parser | Старт парсинга канала: mebtcoin
+2025-11-21 13:39:24 | INFO | tg_app.parser | Канал mebtcoin недоступен или не является каналом!
+2025-11-21 13:39:24 | INFO | tg_app.parser | Старт парсинга канала: bvista_job
+2025-11-21 13:39:25 | INFO | tg_app.parser | Канал bvista_job недоступен или не является каналом!
+2025-11-21 13:39:25 | INFO | tg_app.parser | Старт парсинга канала: hr_hiring_aff
+2025-11-21 13:39:26 | INFO | tg_app.parser | Канал hr_hiring_aff недоступен или не является каналом!
+2025-11-21 13:39:26 | INFO | tg_app.parser | Старт парсинга канала: inulyao
+2025-11-21 13:39:26 | INFO | tg_app.parser | Канал inulyao недоступен или не является каналом!
+2025-11-21 13:39:26 | INFO | tg_app.parser | Старт парсинга канала: evgeni_hrm
+2025-11-21 13:39:27 | INFO | tg_app.parser | Канал evgeni_hrm недоступен или не является каналом!
+2025-11-21 13:39:27 | INFO | tg_app.parser | Старт парсинга канала: AffMariiiaHR
+2025-11-21 13:39:28 | INFO | tg_app.parser | Канал AffMariiiaHR недоступен или не является каналом!
+2025-11-21 13:39:28 | INFO | tg_app.parser | Старт парсинга канала: AnvicHR
+2025-11-21 13:39:28 | INFO | tg_app.parser | Канал AnvicHR недоступен или не является каналом!
+2025-11-21 13:39:28 | INFO | tg_app.parser | Старт парсинга канала: traffHRhub
+2025-11-21 13:39:29 | INFO | tg_app.parser | Канал traffHRhub недоступен или не является каналом!
+2025-11-21 13:39:29 | INFO | tg_app.parser | Старт парсинга канала: IGAMING_OS
+2025-11-21 13:39:30 | INFO | tg_app.parser | Канал IGAMING_OS недоступен или не является каналом!
+2025-11-21 13:39:30 | INFO | tg_app.parser | Старт парсинга канала: Alena_Megapari
+2025-11-21 13:39:30 | INFO | tg_app.parser | Канал Alena_Megapari недоступен или не является каналом!
+2025-11-21 13:39:30 | INFO | tg_app.parser | Старт парсинга канала: hrsaiditeam
+2025-11-21 13:39:31 | INFO | tg_app.parser | Канал hrsaiditeam недоступен или не является каналом!
+2025-11-21 13:39:31 | INFO | tg_app.parser | Старт парсинга канала: Mary_Recruit
+2025-11-21 13:39:32 | INFO | tg_app.parser | Канал Mary_Recruit недоступен или не является каналом!
+2025-11-21 13:39:32 | INFO | tg_app.parser | Старт парсинга канала: nattyrecruit
+2025-11-21 13:39:32 | INFO | tg_app.parser | Канал nattyrecruit недоступен или не является каналом!
+2025-11-21 13:39:32 | INFO | tg_app.parser | Старт парсинга канала: HR_teammNasty
+2025-11-21 13:39:33 | INFO | tg_app.parser | Канал HR_teammNasty недоступен или не является каналом!
+2025-11-21 13:39:33 | INFO | tg_app.parser | Старт парсинга канала: irakargo
+2025-11-21 13:39:34 | INFO | tg_app.parser | Канал irakargo недоступен или не является каналом!
+2025-11-21 13:39:34 | INFO | tg_app.parser | Старт парсинга канала: gleb_starleads
+2025-11-21 13:39:35 | INFO | tg_app.parser | Канал gleb_starleads недоступен или не является каналом!
+2025-11-21 13:39:35 | INFO | tg_app.parser | Старт парсинга канала: HRInsideFam
+2025-11-21 13:39:35 | INFO | tg_app.parser | Канал HRInsideFam недоступен или не является каналом!
+2025-11-21 13:39:35 | INFO | tg_app.parser | Старт парсинга канала: hr_saiditeam
+2025-11-21 13:39:36 | INFO | tg_app.parser | Канал hr_saiditeam недоступен или не является каналом!
+2025-11-21 13:39:36 | INFO | tg_app.parser | Старт парсинга канала: polak_talenthunter
+2025-11-21 13:39:37 | INFO | tg_app.parser | Канал polak_talenthunter недоступен или не является каналом!
+2025-11-21 13:39:37 | INFO | tg_app.parser | Старт парсинга канала: funtikhr
+2025-11-21 13:39:37 | INFO | tg_app.parser | Канал funtikhr недоступен или не является каналом!
+2025-11-21 13:39:37 | INFO | tg_app.parser | Старт парсинга канала: investprop
+2025-11-21 13:39:38 | INFO | tg_app.parser | Канал investprop недоступен или не является каналом!
+2025-11-21 13:39:38 | INFO | tg_app.parser | Старт парсинга канала: hr_victoria_pl
+2025-11-21 13:39:39 | INFO | tg_app.parser | Канал hr_victoria_pl недоступен или не является каналом!
+2025-11-21 13:39:39 | INFO | tg_app.parser | Старт парсинга канала: ribamechh
+2025-11-21 13:39:39 | INFO | tg_app.parser | Канал ribamechh недоступен или не является каналом!
+2025-11-21 13:39:39 | INFO | tg_app.parser | Старт парсинга канала: secretetraffic_hr
+2025-11-21 13:39:40 | INFO | tg_app.parser | Канал secretetraffic_hr недоступен или не является каналом!
+2025-11-21 13:39:40 | INFO | tg_app.parser | Старт парсинга канала: MariaSh_recruter
+2025-11-21 13:39:41 | INFO | tg_app.parser | Канал MariaSh_recruter недоступен или не является каналом!
+2025-11-21 13:39:41 | INFO | tg_app.parser | Старт парсинга канала: hr_departamentc
+2025-11-21 13:39:42 | INFO | tg_app.parser | Канал hr_departamentc недоступен или не является каналом!
+2025-11-21 13:39:42 | INFO | tg_app.parser | Старт парсинга канала: poli_digital
+2025-11-21 13:39:42 | INFO | tg_app.parser | Канал poli_digital недоступен или не является каналом!
+2025-11-21 13:39:42 | INFO | tg_app.parser | Старт парсинга канала: rewfeesh1
+2025-11-21 13:39:43 | INFO | tg_app.parser | Канал rewfeesh1 недоступен или не является каналом!
+2025-11-21 13:39:43 | INFO | tg_app.parser | Старт парсинга канала: alice_hhrr
+2025-11-21 13:39:44 | INFO | tg_app.parser | Канал alice_hhrr недоступен или не является каналом!
+2025-11-21 13:39:44 | INFO | tg_app.parser | Старт парсинга канала: yyyyiuan
+2025-11-21 13:39:44 | INFO | tg_app.parser | Канал yyyyiuan недоступен или не является каналом!
+2025-11-21 13:39:44 | INFO | tg_app.parser | Старт парсинга канала: natatatas
+2025-11-21 13:39:45 | INFO | tg_app.parser | Канал natatatas недоступен или не является каналом!
+2025-11-21 13:39:45 | INFO | tg_app.parser | Старт парсинга канала: Hrtraffik0
+2025-11-21 13:39:46 | INFO | tg_app.parser | Канал Hrtraffik0 недоступен или не является каналом!
+2025-11-21 13:39:46 | INFO | tg_app.parser | Старт парсинга канала: HR_NNl
+2025-11-21 13:39:46 | INFO | tg_app.parser | Канал HR_NNl недоступен или не является каналом!
+2025-11-21 13:39:46 | INFO | tg_app.parser | Старт парсинга канала: zanyyda
+2025-11-21 13:39:47 | INFO | tg_app.parser | Канал zanyyda недоступен или не является каналом!
+2025-11-21 13:39:47 | INFO | tg_app.parser | Старт парсинга канала: sara_ssshr
+2025-11-21 13:39:48 | INFO | tg_app.parser | Канал sara_ssshr недоступен или не является каналом!
+2025-11-21 13:39:48 | INFO | tg_app.parser | Старт парсинга канала: ivanenko_valeria
+2025-11-21 13:39:48 | INFO | tg_app.parser | Канал ivanenko_valeria недоступен или не является каналом!
+2025-11-21 13:39:48 | INFO | tg_app.parser | Старт парсинга канала: NextGen_Karina
+2025-11-21 13:39:49 | INFO | tg_app.parser | Канал NextGen_Karina недоступен или не является каналом!
+2025-11-21 13:39:49 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:39:49 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:39:49 | INFO | tg_app.DB | Успешно добавлено/обновлено 2 постов
+2025-11-21 13:41:51 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:41:51 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:41:51 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:41:51 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:41:52 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:41:53 | INFO | tg_app.EmailSender | Успешное подключение к почте!
+2025-11-21 13:41:53 | INFO | tg_app.parser | Найдено каналов для парсинга: 26
+2025-11-21 13:41:53 | INFO | tg_app.parser | Старт парсинга канала: works_affiliate
+2025-11-21 13:41:55 | INFO | tg_app.parser | Посты канала works_affiliate спаршены!
+2025-11-21 13:41:55 | INFO | tg_app.parser | Получено постов: 0 | канал: works_affiliate
+2025-11-21 13:41:55 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:42:03 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-11-21 13:44:52 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:44:52 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:44:52 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:44:52 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:44:53 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:44:53 | INFO | tg_app.EmailSender | Успешное подключение к почте!
+2025-11-21 13:44:53 | INFO | tg_app.parser | Найдено каналов для парсинга: 26
+2025-11-21 13:44:53 | INFO | tg_app.parser | Старт парсинга канала: works_affiliate
+2025-11-21 13:44:55 | INFO | tg_app.parser | Посты канала works_affiliate спаршены!
+2025-11-21 13:44:56 | INFO | tg_app.parser | Получено постов: 0 | канал: works_affiliate
+2025-11-21 13:44:56 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:45:00 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-11-21 13:45:00 | INFO | tg_app.parser | Получено постов: 0 | канал: cpa_rumors
+2025-11-21 13:45:00 | INFO | tg_app.parser | Старт парсинга канала: bankiclub
+2025-11-21 13:45:04 | INFO | tg_app.parser | Посты канала bankiclub спаршены!
+2025-11-21 13:45:04 | INFO | tg_app.DB | Получено 27 постов!
+2025-11-21 13:45:04 | INFO | tg_app.parser | Данные успешно записаны в файл
+2025-11-21 13:45:05 | INFO | tg_app.EmailSender | Письмо успешно отправлено!
+2025-11-21 13:45:05 | CRITICAL | tg_app.DB | Ошибка при записи даты: Object of type datetime is not JSON serializable
+2025-11-21 13:45:05 | INFO | tg_app.DB | Соединение с БД закрыто
+2025-11-21 13:45:05 | INFO | tg_app.EmailSender | Завершение подключения к почте!
+2025-11-21 13:47:50 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:47:51 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:47:51 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:47:51 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:47:52 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:47:52 | INFO | tg_app.EmailSender | Успешное подключение к почте!
+2025-11-21 13:47:52 | INFO | tg_app.parser | Найдено каналов для парсинга: 26
+2025-11-21 13:47:52 | INFO | tg_app.parser | Старт парсинга канала: works_affiliate
+2025-11-21 13:47:54 | INFO | tg_app.parser | Посты канала works_affiliate спаршены!
+2025-11-21 13:47:54 | INFO | tg_app.parser | Получено постов: 0 | канал: works_affiliate
+2025-11-21 13:47:54 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:47:59 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-11-21 13:47:59 | INFO | tg_app.DB | Получено 27 постов!
+2025-11-21 13:47:59 | INFO | tg_app.parser | Данные успешно записаны в файл
+2025-11-21 13:48:00 | INFO | tg_app.EmailSender | Письмо успешно отправлено!
+2025-11-21 13:48:00 | INFO | tg_app.DB | Соединение с БД закрыто
+2025-11-21 13:48:00 | INFO | tg_app.EmailSender | Завершение подключения к почте!
+2025-11-21 13:49:59 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:49:59 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:49:59 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:49:59 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:50:00 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:50:01 | INFO | tg_app.EmailSender | Успешное подключение к почте!
+2025-11-21 13:50:01 | INFO | tg_app.parser | Найдено каналов для парсинга: 26
+2025-11-21 13:50:01 | INFO | tg_app.parser | Старт парсинга канала: works_affiliate
+2025-11-21 13:50:03 | INFO | tg_app.parser | Посты канала works_affiliate спаршены!
+2025-11-21 13:50:03 | INFO | tg_app.parser | Получено постов: 0 | канал: works_affiliate
+2025-11-21 13:50:03 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:51:00 | INFO | tg_app.DB | База данных telegram_posts уже существует
+2025-11-21 13:51:00 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:51:00 | INFO | tg_app.DB | Таблица 'posts' создана или уже существует
+2025-11-21 13:51:00 | INFO | tg_app.DB | Успешное подключение к БД
+2025-11-21 13:51:01 | INFO | tg_app.giga | Режим имитации проверки сообщений GigaChat!
+2025-11-21 13:51:01 | INFO | tg_app.EmailSender | Успешное подключение к почте!
+2025-11-21 13:51:01 | INFO | tg_app.parser | Найдено каналов для парсинга: 26
+2025-11-21 13:51:01 | INFO | tg_app.parser | Старт парсинга канала: works_affiliate
+2025-11-21 13:51:04 | INFO | tg_app.parser | Посты канала works_affiliate спаршены!
+2025-11-21 13:51:04 | INFO | tg_app.parser | Получено постов: 0 | канал: works_affiliate
+2025-11-21 13:51:04 | INFO | tg_app.parser | Старт парсинга канала: cpa_rumors
+2025-11-21 13:51:08 | INFO | tg_app.parser | Посты канала cpa_rumors спаршены!
+2025-11-21 13:51:08 | INFO | tg_app.parser | Получено постов: 0 | канал: cpa_rumors
+2025-11-21 13:51:08 | INFO | tg_app.parser | Старт парсинга канала: bankiclub
+2025-11-21 13:51:12 | INFO | tg_app.parser | Посты канала bankiclub спаршены!
+2025-11-21 13:51:12 | INFO | tg_app.parser | Получено постов: 0 | канал: bankiclub
+2025-11-21 13:51:12 | INFO | tg_app.parser | Старт парсинга канала: AbuzClubs
+2025-11-21 13:51:16 | INFO | tg_app.parser | Посты канала AbuzClubs спаршены!
+2025-11-21 13:51:16 | INFO | tg_app.parser | Получено постов: 0 | канал: AbuzClubs
+2025-11-21 13:51:16 | INFO | tg_app.parser | Старт парсинга канала: works_cpa
+2025-11-21 13:51:18 | INFO | tg_app.parser | Посты канала works_cpa спаршены!
+2025-11-21 13:51:18 | INFO | tg_app.parser | Получено постов: 0 | канал: works_cpa
+2025-11-21 13:51:18 | INFO | tg_app.parser | Старт парсинга канала: narodnyj_proekt
+2025-11-21 13:51:29 | INFO | tg_app.parser | Посты канала narodnyj_proekt спаршены!
+2025-11-21 13:51:29 | INFO | tg_app.parser | Получено постов: 0 | канал: narodnyj_proekt
+2025-11-21 13:51:29 | INFO | tg_app.parser | Старт парсинга канала: t_mamont
+2025-11-21 13:51:32 | INFO | tg_app.parser | Посты канала t_mamont спаршены!
+2025-11-21 13:51:32 | INFO | tg_app.parser | Получено постов: 0 | канал: t_mamont
+2025-11-21 13:51:32 | INFO | tg_app.parser | Старт парсинга канала: hr_affiliate
+2025-11-21 13:51:35 | INFO | tg_app.parser | Посты канала hr_affiliate спаршены!
+2025-11-21 13:51:35 | INFO | tg_app.parser | Получено постов: 0 | канал: hr_affiliate
+2025-11-21 13:51:35 | INFO | tg_app.parser | Старт парсинга канала: KapiKesh
+2025-11-21 13:51:37 | INFO | tg_app.parser | Посты канала KapiKesh спаршены!
+2025-11-21 13:51:37 | INFO | tg_app.parser | Получено постов: 0 | канал: KapiKesh
+2025-11-21 13:51:37 | INFO | tg_app.parser | Старт парсинга канала: blackbox_channel
+2025-11-21 13:51:40 | INFO | tg_app.parser | Посты канала blackbox_channel спаршены!
+2025-11-21 13:51:40 | INFO | tg_app.parser | Получено постов: 0 | канал: blackbox_channel
+2025-11-21 13:51:40 | INFO | tg_app.parser | Старт парсинга канала: n1partnersinsider
+2025-11-21 13:51:46 | INFO | tg_app.parser | Посты канала n1partnersinsider спаршены!
+2025-11-21 13:51:46 | INFO | tg_app.parser | Получено постов: 0 | канал: n1partnersinsider
+2025-11-21 13:51:46 | INFO | tg_app.parser | Старт парсинга канала: dengi202i35
+2025-11-21 13:51:49 | INFO | tg_app.parser | Посты канала dengi202i35 спаршены!
+2025-11-21 13:51:49 | INFO | tg_app.parser | Получено постов: 0 | канал: dengi202i35
+2025-11-21 13:51:49 | INFO | tg_app.parser | Старт парсинга канала: cpa_love
+2025-11-21 13:51:51 | INFO | tg_app.parser | Посты канала cpa_love спаршены!
+2025-11-21 13:51:51 | INFO | tg_app.parser | Получено постов: 0 | канал: cpa_love
+2025-11-21 13:51:51 | INFO | tg_app.parser | Старт парсинга канала: MonetkaVpn
+2025-11-21 13:51:55 | INFO | tg_app.parser | Посты канала MonetkaVpn спаршены!
+2025-11-21 13:51:55 | INFO | tg_app.parser | Получено постов: 0 | канал: MonetkaVpn
+2025-11-21 13:51:55 | INFO | tg_app.parser | Старт парсинга канала: NFT_frina
+2025-11-21 13:51:57 | INFO | tg_app.parser | Посты канала NFT_frina спаршены!
+2025-11-21 13:51:57 | INFO | tg_app.parser | Получено постов: 0 | канал: NFT_frina
+2025-11-21 13:51:57 | INFO | tg_app.parser | Старт парсинга канала: black_list_traffic
+2025-11-21 13:52:03 | INFO | tg_app.parser | Посты канала black_list_traffic спаршены!
+2025-11-21 13:52:03 | INFO | tg_app.parser | Получено постов: 0 | канал: black_list_traffic
+2025-11-21 13:52:03 | INFO | tg_app.parser | Старт парсинга канала: aff_job
+2025-11-21 13:52:05 | INFO | tg_app.parser | Посты канала aff_job спаршены!
+2025-11-21 13:52:05 | INFO | tg_app.parser | Получено постов: 0 | канал: aff_job
+2025-11-21 13:52:05 | INFO | tg_app.parser | Старт парсинга канала: imperator_stawit
+2025-11-21 13:52:08 | INFO | tg_app.parser | Посты канала imperator_stawit спаршены!
+2025-11-21 13:52:08 | INFO | tg_app.parser | Получено постов: 0 | канал: imperator_stawit
+2025-11-21 13:52:08 | INFO | tg_app.parser | Старт парсинга канала: izvestia
+2025-11-21 13:52:10 | INFO | tg_app.parser | Посты канала izvestia спаршены!
+2025-11-21 13:52:10 | INFO | tg_app.parser | Получено постов: 0 | канал: izvestia
+2025-11-21 13:52:10 | INFO | tg_app.parser | Старт парсинга канала: oblako_simvolov
+2025-11-21 13:52:13 | INFO | tg_app.parser | Посты канала oblako_simvolov спаршены!
+2025-11-21 13:52:13 | INFO | tg_app.parser | Получено постов: 0 | канал: oblako_simvolov
+2025-11-21 13:52:13 | INFO | tg_app.parser | Старт парсинга канала: abuzclubs
+2025-11-21 13:52:17 | INFO | tg_app.parser | Посты канала abuzclubs спаршены!
+2025-11-21 13:52:17 | INFO | tg_app.parser | Получено постов: 0 | канал: abuzclubs
+2025-11-21 13:52:17 | INFO | tg_app.parser | Старт парсинга канала: tmamont
+2025-11-21 13:52:20 | INFO | tg_app.parser | Посты канала tmamont спаршены!
+2025-11-21 13:52:20 | INFO | tg_app.parser | Получено постов: 0 | канал: tmamont
+2025-11-21 13:52:20 | INFO | tg_app.parser | Старт парсинга канала: tg_molot
+2025-11-21 13:52:23 | INFO | tg_app.parser | Посты канала tg_molot спаршены!
+2025-11-21 13:52:23 | INFO | tg_app.parser | Получено постов: 0 | канал: tg_molot
+2025-11-21 13:52:23 | INFO | tg_app.parser | Старт парсинга канала: temch_i_k
+2025-11-21 13:52:26 | INFO | tg_app.parser | Посты канала temch_i_k спаршены!
+2025-11-21 13:52:26 | INFO | tg_app.parser | Получено постов: 0 | канал: temch_i_k
+2025-11-21 13:52:26 | INFO | tg_app.parser | Старт парсинга канала: hranidengi
+2025-11-21 13:52:30 | INFO | tg_app.parser | Посты канала hranidengi спаршены!
+2025-11-21 13:52:30 | INFO | tg_app.parser | Получено постов: 1 | канал: hranidengi
+2025-11-21 13:52:30 | INFO | tg_app.parser | Старт парсинга канала: nft
+2025-11-21 13:52:45 | INFO | tg_app.parser | Посты канала nft спаршены!
+2025-11-21 13:52:45 | INFO | tg_app.parser | Получено постов: 0 | канал: nft
+2025-11-21 13:52:45 | INFO | tg_app.parser | Найден новый канал: gazprombank
+2025-11-21 13:52:45 | INFO | tg_app.parser | Найден новый канал: novikombank_official
+2025-11-21 13:52:45 | INFO | tg_app.parser | Найден новый канал: hdcomment
+2025-11-21 13:52:45 | INFO | tg_app.parser | Старт парсинга канала: gazprombank
+2025-11-21 13:52:51 | INFO | tg_app.parser | Посты канала gazprombank спаршены!
+2025-11-21 13:52:51 | INFO | tg_app.parser | Получено постов: 0 | канал: gazprombank
+2025-11-21 13:52:51 | INFO | tg_app.parser | Старт парсинга канала: novikombank_official
+2025-11-21 13:52:56 | INFO | tg_app.parser | Посты канала novikombank_official спаршены!
+2025-11-21 13:52:56 | INFO | tg_app.parser | Получено постов: 0 | канал: novikombank_official
+2025-11-21 13:52:56 | INFO | tg_app.parser | Старт парсинга канала: hdcomment
+2025-11-21 13:52:57 | INFO | tg_app.parser | Канал hdcomment недоступен или не является каналом!
+2025-11-21 13:52:57 | INFO | tg_app.parser | Завершение работы программы.....
+2025-11-21 13:52:57 | INFO | tg_app.giga | Имитация проверки текстов!
+2025-11-21 13:52:57 | INFO | tg_app.DB | Успешно добавлено/обновлено 1 постов
+2025-11-21 13:52:57 | INFO | tg_app.DB | Получено 28 постов!
+2025-11-21 13:52:57 | INFO | tg_app.parser | Данные успешно записаны в файл
+2025-11-21 13:52:58 | INFO | tg_app.EmailSender | Письмо успешно отправлено!
+2025-11-21 13:52:58 | INFO | tg_app.DB | Соединение с БД закрыто
+2025-11-21 13:52:58 | INFO | tg_app.EmailSender | Завершение подключения к почте!
